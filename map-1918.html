@@ -27,9 +27,23 @@ nav button[aria-pressed=true]{border-color:#171717;font-weight:bold}
 small,.mute{color:#555} .item{margin:0 0 8px} button.link{border:0;background:none;padding:0;font:inherit;color:#0645ad;text-decoration:underline;cursor:pointer;text-align:left}
 input[type=search]{width:100%;box-sizing:border-box;padding:6px;font:inherit;margin-bottom:8px}
 @media (max-width:760px){main{flex-direction:column}#map{min-height:55%}aside{width:auto;height:45%;border-left:0;border-top:1px solid #ccc}}
-</style></head><body>
+</style><style>.sitebar{flex:none;background:#f6f1e7;border-bottom:1px solid #ddd3c0;font:14px/1.2 Helvetica,Arial,sans-serif;letter-spacing:.02em}.sitebar nav{display:flex;flex-wrap:wrap;gap:0 22px;max-width:1040px;margin:0 auto;padding:4px 20px;border:0}.sitebar a{color:#1c1a17;text-decoration:none;padding:10px 0 8px;border-bottom:2px solid transparent;white-space:nowrap}.sitebar a:hover{color:#7f1010}.sitebar a[aria-current]{color:#7f1010;border-bottom-color:#7f1010;font-weight:bold}.sitebar a.send{margin-left:auto;color:#625c52}@media(max-width:600px){.sitebar{font-size:13px}.sitebar nav{gap:0 16px;padding:2px 12px}.sitebar a{padding:8px 0 6px}.sitebar a.send{margin-left:0}}</style><style>
+.sitebar nav{max-width:none}
+body{background:#fffdf8;color:#1c1a17;-webkit-font-smoothing:antialiased}
+header{background:#fffdf8;border-bottom:1px solid #ddd3c0;padding:10px 20px 12px}
+h1{font:bold 22px/1.2 Georgia,'Times New Roman',serif;margin:0 0 6px}
+header p,header details{margin:5px 0}a{color:#7f1010}
+aside,nav{border-color:#ddd3c0}
+#nav button[aria-pressed=true]{border-color:#7f1010;color:#7f1010}
+#panel h2,#panel h3{font-family:Georgia,'Times New Roman',serif}#panel td,#panel th{border-color:#e8e0d0}
+#panel button.link{color:#7f1010}
+@media(max-width:760px){
+html,body{height:auto}header{max-height:none;overflow:visible;padding:10px 12px}
+h1{font-size:19px}#years b{display:none}#years button{padding:7px 10px;margin-right:4px}
+.gap,.key{font-size:13px}
+main{display:block}#map{height:72vh;min-height:0}aside{height:auto}#panel{overflow:visible}}
+</style></head><body><div class="sitebar"><nav aria-label="Site"><a href="index.html">Home</a><a href="map-1918.html" aria-current=page>Map</a><a href="west-broad-1910.html">West Broad 1910</a><a href="institutions.html">Institution files</a><a href="updates.html">Updates</a><a class="send" href="https://github.com/brobin09/black-savannah/issues/new">Send a correction</a></nav></div>
 <header>
-<p style="margin:0"><a href="index.html">← Home</a> · <a href="https://github.com/brobin09/black-savannah/issues/new">Send a correction</a></p>
 <h1>Savannah, 1918–1942: where the directories put homes, businesses and institutions</h1>
 <p id="years" role="group" aria-label="Directory year"><b>Year:</b> </p>
 <p><b>Drafted by Claude (AI), unchecked.</b> Part of a project covering 1910 to about 1950.</p>
@@ -69,6 +83,8 @@ const tabs = {};
 function show(name, ...args) {
   for (const b of nav.children) b.setAttribute('aria-pressed', b.textContent === name);
   panel.textContent = ''; panel.scrollTop = 0;
+  // on a phone the panel sits below the map, so bring a tapped item into view
+  if (typeof name === 'function' && typeof window !== 'undefined' && window.innerWidth <= 760) setTimeout(() => panel.parentNode.scrollIntoView({behavior: 'smooth'}), 0);
   (tabs[name] || name)(...args);
 }
 
