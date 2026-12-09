@@ -9,8 +9,8 @@
 "Abercorn, S | President to York","Abercorn, S",President,York,14,0,0.0,0,0,0,block drawn,,32.077237,-81.08968,32.077025,-81.089758
 "Abercorn, S | York to Oglethorpe","Abercorn, S",York,Oglethorpe,5,0,0.0,0,0,0,block drawn,,32.077078,-81.090323,32.07631,-81.090483
 "Abercorn, S | Oglethorpe to Hull","Abercorn, S",Oglethorpe,Hull,1,0,0.0,0,0,0,block drawn,,32.07631,-81.090483,32.075491,-81.090783
-"Abercorn, S | Hull to McDonough and Perry","Abercorn, S",Hull,McDonough and Perry,25,0,0.0,2,0,0,one corner only,other cross street not found meeting it today,32.075491,-81.090783,,
-"Abercorn, S | McDonough and Perry to Liberty","Abercorn, S",McDonough and Perry,Liberty,9,0,0.0,1,0,0,one corner only,other cross street not found meeting it today,32.074118,-81.091288,,
+"Abercorn, S | Hull to McDonough and Perry","Abercorn, S",Hull,McDonough and Perry,25,0,0.0,2,0,0,block drawn,,32.075491,-81.090783,32.075024,-81.090962
+"Abercorn, S | McDonough and Perry to Liberty","Abercorn, S",McDonough and Perry,Liberty,9,0,0.0,1,0,0,block drawn,,32.075024,-81.090962,32.074118,-81.091288
 "Abercorn, S | Liberty to Harris","Abercorn, S",Liberty,Harris,14,0,0.0,0,0,0,block drawn,,32.074118,-81.091288,32.07333,-81.091871
 "Abercorn, S | Harris to Macon","Abercorn, S",Harris,Macon,0,0,,1,0,0,block drawn,,32.073143,-81.091254,32.072871,-81.091354
 "Abercorn, S | Macon to Charlton","Abercorn, S",Macon,Charlton,3,0,0.0,0,0,0,block drawn,,32.072871,-81.091354,32.072558,-81.091469
@@ -21,8 +21,8 @@
 "Abercorn, S | Gordon to Gaston","Abercorn, S",Gordon,Gaston,2,0,0.0,0,0,1,block drawn,,32.070401,-81.092639,32.069658,-81.093011
 "Abercorn, S | Gaston to Huntingdon","Abercorn, S",Gaston,Huntingdon,3,0,0.0,0,0,0,block drawn,,32.069658,-81.093011,32.068645,-81.093373
 "Abercorn, S | Huntingdon to Hall","Abercorn, S",Huntingdon,Hall,6,0,0.0,1,0,1,block drawn,,32.068645,-81.093373,32.067636,-81.09375
-"Abercorn, S | Hall to Gwinnett and Bolton","Abercorn, S",Hall,Gwinnett and Bolton,1,0,0.0,0,0,1,one corner only,other cross street not found meeting it today,32.067636,-81.09375,,
-"Abercorn, S | Gwinnett and Bolton to Waldburg","Abercorn, S",Gwinnett and Bolton,Waldburg,9,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.06506,-81.094698,,
+"Abercorn, S | Hall to Gwinnett and Bolton","Abercorn, S",Hall,Gwinnett and Bolton,1,0,0.0,0,0,1,block drawn,,32.067636,-81.09375,32.066254,-81.094258
+"Abercorn, S | Gwinnett and Bolton to Waldburg","Abercorn, S",Gwinnett and Bolton,Waldburg,9,0,0.0,0,0,0,block drawn,,32.066254,-81.094258,32.06506,-81.094698
 "Abercorn, S | Waldburg to Park","Abercorn, S",Waldburg,Park,14,0,0.0,2,0,0,block drawn,,32.06506,-81.094698,32.064248,-81.094997
 "Abercorn, S | Park to Duffy","Abercorn, S",Park,Duffy,4,0,0.0,0,0,0,block drawn,,32.064248,-81.094997,32.063493,-81.095275
 "Abercorn, S | Duffy to Henry","Abercorn, S",Duffy,Henry,2,1,0.5,1,1,2,block drawn,,32.063493,-81.095275,32.06266,-81.095599
@@ -56,10 +56,10 @@ Alice | Montgomery to end,Alice,Montgomery,end,13,13,1.0,0,0,0,one corner only,b
 "Anderson, E | Lincoln to Habersham","Anderson, E",Lincoln,Habersham,24,0,0.0,0,0,1,block drawn,,32.061567,-81.094751,32.061321,-81.093773
 "Anderson, E | Habersham to Price","Anderson, E",Habersham,Price,12,0,0.0,1,0,0,block drawn,,32.061321,-81.093773,32.061064,-81.09285
 "Anderson, E | Price to East Broad","Anderson, E",Price,East Broad,44,43,0.977,0,0,0,block drawn,,32.061064,-81.09285,32.060511,-81.090851
-"Anderson, E | East Broad to A. C. L. Ry","Anderson, E",East Broad,A. C. L. Ry,6,6,1.0,0,0,2,one corner only,other cross street not found meeting it today,32.060511,-81.090851,,
+"Anderson, E | East Broad to A. C. L. Ry","Anderson, E",East Broad,A. C. L. Ry,6,6,1.0,0,0,2,block drawn from 1916 map,,32.06053,-81.090899,32.060397,-81.090411
 "Anderson, E | A. C. L. Ry to Reynolds","Anderson, E",A. C. L. Ry,Reynolds,5,5,1.0,0,0,0,one corner only,other cross street not found meeting it today,32.060166,-81.089658,,
 "Anderson, E | Reynolds to Randolph","Anderson, E",Reynolds,Randolph,17,17,1.0,0,0,1,one corner only,other cross street not found meeting it today,32.060166,-81.089658,,
-"Anderson, E | Randolph to Atlantic","Anderson, E",Randolph,Atlantic,23,22,0.957,0,0,0,one corner only,other cross street not found meeting it today,32.059675,-81.087904,,
+"Anderson, E | Randolph to Atlantic","Anderson, E",Randolph,Atlantic,23,22,0.957,0,0,0,block drawn from 1916 map,,32.059962,-81.088807,32.059696,-81.087826
 "Anderson, E | Atlantic to Paulsen","Anderson, E",Atlantic,Paulsen,35,14,0.4,0,0,2,block drawn,,32.059675,-81.087904,32.059061,-81.085702
 "Anderson, E | Paulsen to Harmon","Anderson, E",Paulsen,Harmon,19,0,0.0,1,0,1,block drawn,,32.059061,-81.085702,32.058637,-81.084172
 "Anderson, E | Harmon to Ott","Anderson, E",Harmon,Ott,12,0,0.0,1,0,0,block drawn,,32.058637,-81.084172,32.058321,-81.082993
@@ -85,12 +85,12 @@ Arnold | start to President,Arnold,start,President,7,7,1.0,1,1,4,one corner only
 Arnold | President to Oglethorpe,Arnold,President,Oglethorpe,21,20,0.952,0,0,1,block drawn from 1916 map,,32.075473,-81.08352,32.07458,-81.08386
 Arnold | Oglethorpe to Jackson,Arnold,Oglethorpe,Jackson,6,6,1.0,1,1,1,one corner only,other cross street not found meeting it today (1916 map),32.07458,-81.08386,,
 Arnold | Jackson to Hull,Arnold,Jackson,Hull,7,7,1.0,0,0,1,one corner only,other cross street not found meeting it today (1916 map),32.073634,-81.08422,,
-Arnold | Hull to Perry and Wheaton,Arnold,Hull,Perry and Wheaton,8,7,0.875,0,0,4,one corner only,other cross street not found meeting it today (1916 map),32.073634,-81.08422,,
-Arnold | Perry and Wheaton to end,Arnold,Perry and Wheaton,end,5,5,1.0,1,0,1,not placed,neither cross street found meeting it today,,,,
+Arnold | Hull to Perry and Wheaton,Arnold,Hull,Perry and Wheaton,8,7,0.875,0,0,4,block drawn from 1916 map,,32.073634,-81.08422,32.073187,-81.08439
+Arnold | Perry and Wheaton to end,Arnold,Perry and Wheaton,end,5,5,1.0,1,0,1,one corner only,block runs to the start or end of the street (1916 map),32.073187,-81.08439,,
 Atlantic Avenue | start to Gwinnett,Atlantic Avenue,start,Gwinnett,11,11,1.0,0,0,2,one corner only,block runs to the start or end of the street,32.064582,-81.086107,,
 Atlantic Avenue | Gwinnett to Bolton,Atlantic Avenue,Gwinnett,Bolton,4,3,0.75,1,0,1,block drawn,,32.064582,-81.086107,32.063778,-81.086403
-"Atlantic Avenue | Bolton to Waldburg, Park and Duffy",Atlantic Avenue,Bolton,"Waldburg, Park and Duffy",1,1,1.0,0,0,0,one corner only,other cross street not found meeting it today,32.063778,-81.086403,,
-"Atlantic Avenue | Waldburg, Park and Duffy to Henry",Atlantic Avenue,"Waldburg, Park and Duffy",Henry,7,7,1.0,0,0,0,one corner only,other cross street not found meeting it today,32.060522,-81.087627,,
+"Atlantic Avenue | Bolton to Waldburg, Park and Duffy",Atlantic Avenue,Bolton,"Waldburg, Park and Duffy",1,1,1.0,0,0,0,block drawn,,32.063778,-81.086403,32.061354,-81.08729
+"Atlantic Avenue | Waldburg, Park and Duffy to Henry",Atlantic Avenue,"Waldburg, Park and Duffy",Henry,7,7,1.0,0,0,0,block drawn,,32.061354,-81.08729,32.060522,-81.087627
 Atlantic Avenue | Henry to Anderson,Atlantic Avenue,Henry,Anderson,0,0,,0,0,1,block drawn,,32.060522,-81.087627,32.059685,-81.087934
 Atlantic Avenue | Anderson to Thirty-fourth,Atlantic Avenue,Anderson,Thirty-fourth,6,0,0.0,0,0,0,block drawn,,32.059685,-81.087934,32.056884,-81.088926
 Atlantic Avenue | Thirty-fourth to Hamilton,Atlantic Avenue,Thirty-fourth,Hamilton,7,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.056884,-81.088926,,
@@ -141,8 +141,8 @@ Atlantic Avenue | Forty-fifth to end,Atlantic Avenue,Forty-fifth,end,5,0,0.0,0,0
 "Barnard, S | Thirty-eighth to Thirty-ninth","Barnard, S",Thirty-eighth,Thirty-ninth,18,0,0.0,0,0,0,block drawn,,32.056902,-81.102598,32.056044,-81.102918
 "Barnard, S | Thirty-ninth to Fortieth","Barnard, S",Thirty-ninth,Fortieth,23,0,0.0,0,0,0,block drawn,,32.056044,-81.102918,32.055201,-81.103214
 "Barnard, S | Fortieth to Forty-first","Barnard, S",Fortieth,Forty-first,4,0,0.0,0,0,0,block drawn,,32.055201,-81.103214,32.054379,-81.103514
-"Barnard, S | Forty-first to Best and Forty-second","Barnard, S",Forty-first,Best and Forty-second,9,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.054379,-81.103514,,
-"Barnard, S | Best and Forty-second to Victory","Barnard, S",Best and Forty-second,Victory,1,0,0.0,0,0,1,one corner only,other cross street not found meeting it today,32.052846,-81.104075,,
+"Barnard, S | Forty-first to Best and Forty-second","Barnard, S",Forty-first,Best and Forty-second,9,0,0.0,0,0,0,block drawn,,32.054379,-81.103514,32.05379,-81.10373
+"Barnard, S | Best and Forty-second to Victory","Barnard, S",Best and Forty-second,Victory,1,0,0.0,0,0,1,block drawn,,32.05379,-81.10373,32.052846,-81.104075
 "Barnard, S | Victory to end","Barnard, S",Victory,end,2,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.052846,-81.104075,,
 "Barnard, S | Victory to end | South of Forty-sixth","Barnard, S",Victory,end,2,0,0.0,1,0,1,one corner only,block runs to the start or end of the street,32.052846,-81.104075,,
 "Barnard, S | Victory to Fifty-seventh | South of Fifty-sixth","Barnard, S",Victory,Fifty-seventh,3,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.052846,-81.104075,,
@@ -184,8 +184,8 @@ Best | Jefferson to end,Best,Jefferson,end,14,0,0.0,0,0,0,not placed,street name
 "Bolton, E | Lincoln to Habersham","Bolton, E",Lincoln,Habersham,25,0,0.0,0,0,1,block drawn,,32.065551,-81.09327,32.065306,-81.09231
 "Bolton, E | Habersham to Price","Bolton, E",Habersham,Price,24,0,0.0,0,0,0,block drawn,,32.065306,-81.09231,32.065051,-81.091357
 "Bolton, E | Price to East Broad","Bolton, E",Price,East Broad,42,0,0.0,0,0,3,block drawn,,32.065051,-81.091357,32.064548,-81.089419
-"Bolton, E | East Broad to A C L Ry","Bolton, E",East Broad,A C L Ry,11,11,1.0,0,0,1,one corner only,other cross street not found meeting it today,32.064548,-81.089419,,
-"Bolton, E | A C L Ry to Atlantic","Bolton, E",A C L Ry,Atlantic,12,11,0.917,0,0,2,one corner only,other cross street not found meeting it today,32.063778,-81.086403,,
+"Bolton, E | East Broad to A C L Ry","Bolton, E",East Broad,A C L Ry,11,11,1.0,0,0,1,block drawn from 1916 map,,32.064606,-81.089382,32.064271,-81.088125
+"Bolton, E | A C L Ry to Atlantic","Bolton, E",A C L Ry,Atlantic,12,11,0.917,0,0,2,block drawn from 1916 map,,32.064271,-81.088125,32.063783,-81.086315
 "Bolton, E | Atlantic to end","Bolton, E",Atlantic,end,24,24,1.0,0,0,3,one corner only,block runs to the start or end of the street,32.063778,-81.086403,,
 "Bolton, E | Atlantic to Paulsen | Bolton Court Begins","Bolton, E",Atlantic,Paulsen,10,10,1.0,0,0,2,block drawn,,32.063778,-81.086403,32.063103,-81.083847
 "Bolton, E | Paulsen to Harmon","Bolton, E",Paulsen,Harmon,14,10,0.714,0,0,0,block drawn,,32.063103,-81.083847,32.06279,-81.082665
@@ -198,10 +198,10 @@ Best | Jefferson to end,Best,Jefferson,end,14,0,0.0,0,0,0,not placed,street name
 "Bolton, W | Barnard to Jefferson","Bolton, W",Barnard,Jefferson,35,0,0.0,0,0,0,block drawn,,32.066972,-81.098879,32.067274,-81.100023
 "Bolton, W | Jefferson to Montgomery","Bolton, W",Jefferson,Montgomery,20,0,0.0,1,0,0,block drawn,,32.067274,-81.100023,32.06755,-81.101066
 "Bolton, W | Montgomery to West Broad","Bolton, W",Montgomery,West Broad,11,5,0.455,1,1,0,block drawn,,32.06755,-81.101066,32.067776,-81.101902
-"Bolton, W | West Broad to Burroughs","Bolton, W",West Broad,Burroughs,27,27,1.0,0,0,0,block drawn from 1916 map,,32.067846,-81.101998,32.068144,-81.103127
-"Bolton, W | Burroughs to Cuyler","Bolton, W",Burroughs,Cuyler,30,30,1.0,0,0,0,block drawn from 1916 map,,32.068144,-81.103127,32.06844,-81.104251
-"Bolton, W | Cuyler to Magnolia","Bolton, W",Cuyler,Magnolia,19,18,0.947,0,0,0,block drawn from 1916 map,,32.06844,-81.104251,32.068691,-81.105201
-"Bolton, W | Magnolia to end","Bolton, W",Magnolia,end,11,11,1.0,0,0,1,one corner only,block runs to the start or end of the street (1916 map),32.068691,-81.105201,,
+"Bolton, W | West Broad to Burroughs","Bolton, W",West Broad,Burroughs,27,27,1.0,0,0,0,block drawn from 1916 map,,32.067813,-81.101963,32.06811,-81.103092
+"Bolton, W | Burroughs to Cuyler","Bolton, W",Burroughs,Cuyler,30,30,1.0,0,0,0,block drawn from 1916 map,,32.06811,-81.103092,32.068395,-81.104191
+"Bolton, W | Cuyler to Magnolia","Bolton, W",Cuyler,Magnolia,19,18,0.947,0,0,0,block drawn from 1916 map,,32.068395,-81.104191,32.068668,-81.105177
+"Bolton, W | Magnolia to end","Bolton, W",Magnolia,end,11,11,1.0,0,0,1,one corner only,block runs to the start or end of the street (1916 map),32.068668,-81.105177,,
 Bouhan Avenue | start to Riordan,Bouhan Avenue,start,Riordan,9,7,0.778,1,1,0,not placed,neither cross street found meeting it today,,,,
 Bouhan Avenue | Riordan to end,Bouhan Avenue,Riordan,end,2,1,0.5,0,0,0,not placed,neither cross street found meeting it today,,,,
 Bowen | start to Hartridge,Bowen,start,Hartridge,9,9,1.0,0,0,0,not placed,street name not found today,,,,
@@ -225,9 +225,9 @@ Brady | Whitaker to end,Brady,Whitaker,end,26,0,0.0,1,0,0,one corner only,block 
 "Broughton, W | Jefferson to Montgomery","Broughton, W",Jefferson,Montgomery,10,0,0.0,6,0,1,block drawn,,32.079839,-81.095322,32.080089,-81.096269
 "Broughton, W | Montgomery to West Broad","Broughton, W",Montgomery,West Broad,10,0,0.0,7,0,1,block drawn,,32.080089,-81.096269,32.080341,-81.097223
 "Broughton, W | West Broad to Walnut | Laurel Begins","Broughton, W",West Broad,Walnut,15,15,1.0,0,0,1,block drawn from 1916 map,,32.080227,-81.097367,32.080619,-81.098814
-"Broughton, W | Walnut to St Gaul","Broughton, W",Walnut,St Gaul,1,1,1.0,2,2,0,block drawn from 1916 map,,32.080619,-81.098814,32.08074,-81.099261
-"Broughton, W | St Gaul to end","Broughton, W",St Gaul,end,6,6,1.0,1,0,1,one corner only,block runs to the start or end of the street (1916 map),32.08074,-81.099261,,
-"Broughton, W | St Gaul to Farm | Poplar Begins","Broughton, W",St Gaul,Farm,6,6,1.0,0,0,1,block drawn from 1916 map,,32.08074,-81.099261,32.08099,-81.100185
+"Broughton, W | Walnut to St Gaul","Broughton, W",Walnut,St Gaul,1,1,1.0,2,2,0,block drawn from 1916 map,,32.080619,-81.098814,32.08074,-81.099263
+"Broughton, W | St Gaul to end","Broughton, W",St Gaul,end,6,6,1.0,1,0,1,one corner only,block runs to the start or end of the street (1916 map),32.08074,-81.099263,,
+"Broughton, W | St Gaul to Farm | Poplar Begins","Broughton, W",St Gaul,Farm,6,6,1.0,0,0,1,block drawn from 1916 map,,32.08074,-81.099263,32.08099,-81.100185
 "Broughton, W | Farm to Lumber","Broughton, W",Farm,Lumber,14,14,1.0,1,1,0,block drawn from 1916 map,,32.08099,-81.100185,32.081223,-81.101045
 "Broughton, W | Lumber to West Boundary","Broughton, W",Lumber,West Boundary,17,17,1.0,1,1,0,block drawn from 1916 map,,32.081223,-81.101045,32.081402,-81.101707
 "Broughton, W | West Boundary to end","Broughton, W",West Boundary,end,25,25,1.0,0,0,5,one corner only,block runs to the start or end of the street (1916 map),32.081402,-81.101707,,
@@ -270,7 +270,7 @@ Broughton Court | start to end,Broughton Court,start,end,2,0,0.0,0,0,0,not place
 "Bull, S | Taylor to Wayne","Bull, S",Taylor,Wayne,6,0,0.0,0,0,1,block drawn,,32.071541,-81.094292,32.07127,-81.094391
 "Bull, S | Wayne to Gordon","Bull, S",Wayne,Gordon,1,0,0.0,1,0,0,block drawn,,32.07127,-81.094391,32.070919,-81.09452
 "Bull, S | Gordon to Gaston","Bull, S",Gordon,Gaston,3,0,0.0,1,0,0,block drawn,,32.071057,-81.095059,32.070277,-81.095202
-"Bull, S | Gaston to Park","Bull, S",Gaston,Park,1,0,0.0,0,0,0,not placed,cross streets are more than 600 m apart today,,,,
+"Bull, S | Gaston to Park","Bull, S",Gaston,Park,1,0,0.0,0,0,0,one corner only,other cross street not found meeting it today (1916 map),32.064861,-81.097331,,
 "Bull, S | Park to Duffy","Bull, S",Park,Duffy,5,0,0.0,1,0,0,block drawn,,32.064813,-81.097255,32.06405,-81.097555
 "Bull, S | Duffy to Henry","Bull, S",Duffy,Henry,1,0,0.0,1,0,0,block drawn,,32.06405,-81.097555,32.063248,-81.097856
 "Bull, S | Henry to Anderson","Bull, S",Henry,Anderson,10,0,0.0,0,0,0,block drawn,,32.063248,-81.097856,32.062469,-81.098161
@@ -308,15 +308,15 @@ Broughton Court | start to end,Broughton Court,start,end,2,0,0.0,0,0,0,not place
 Bulloch | start to Thirty-seventh,Bulloch,start,Thirty-seventh,7,7,1.0,0,0,0,one corner only,block runs to the start or end of the street,32.059734,-81.110017,,
 Bulloch | Thirty-seventh to Fortieth,Bulloch,Thirty-seventh,Fortieth,13,12,0.923,0,0,1,block drawn,,32.059734,-81.110017,32.057253,-81.110989
 Bulloch | Fortieth to Forty-first & Forty-second,Bulloch,Fortieth,Forty-first & Forty-second,6,5,0.833,0,0,0,one corner only,other cross street not found meeting it today,32.057253,-81.110989,,
-Bulloch | Forty-first & Forty-second to Forty-third,Bulloch,Forty-first & Forty-second,Forty-third,1,1,1.0,0,0,0,not placed,neither cross street found meeting it today,,,,
-Bulloch | Forty-third to Forty-fourth,Bulloch,Forty-third,Forty-fourth,1,1,1.0,0,0,0,one corner only,other cross street not found meeting it today,32.05435,-81.112064,,
+Bulloch | Forty-first & Forty-second to Forty-third,Bulloch,Forty-first & Forty-second,Forty-third,1,1,1.0,0,0,0,one corner only,other cross street not found meeting it today (1916 map),32.05516,-81.111723,,
+Bulloch | Forty-third to Forty-fourth,Bulloch,Forty-third,Forty-fourth,1,1,1.0,0,0,0,block drawn from 1916 map,,32.05516,-81.111723,32.054507,-81.111964
 Bulloch | Forty-fourth to end,Bulloch,Forty-fourth,end,5,5,1.0,0,0,0,one corner only,block runs to the start or end of the street,32.05435,-81.112064,,
-Burroughs | start to Bolton,Burroughs,start,Bolton,13,13,1.0,1,0,0,one corner only,block runs to the start or end of the street (1916 map),32.068128,-81.10313,,
-Burroughs | Bolton to Waldburg,Burroughs,Bolton,Waldburg,14,14,1.0,1,1,0,block drawn from 1916 map,,32.068128,-81.10313,32.067354,-81.10342
-Burroughs | Waldburg to Park,Burroughs,Waldburg,Park,17,14,0.824,0,0,1,block drawn from 1916 map,,32.067354,-81.10342,32.066543,-81.103725
-Burroughs | Park to Duffy,Burroughs,Park,Duffy,11,11,1.0,0,0,0,block drawn from 1916 map,,32.066543,-81.103725,32.065747,-81.104024
-Burroughs | Duffy to Henry,Burroughs,Duffy,Henry,12,12,1.0,0,0,1,one corner only,other cross street not found meeting it today (1916 map),32.065747,-81.104024,,
-Burroughs | Henry to Anderson,Burroughs,Henry,Anderson,5,5,1.0,0,0,0,one corner only,other cross street not found meeting it today,32.064133,-81.104654,,
+Burroughs | start to Bolton,Burroughs,start,Bolton,13,13,1.0,1,0,0,one corner only,block runs to the start or end of the street (1916 map),32.068105,-81.103089,,
+Burroughs | Bolton to Waldburg,Burroughs,Bolton,Waldburg,14,14,1.0,1,1,0,block drawn from 1916 map,,32.068105,-81.103089,32.067323,-81.10338
+Burroughs | Waldburg to Park,Burroughs,Waldburg,Park,17,14,0.824,0,0,1,block drawn from 1916 map,,32.067323,-81.10338,32.066509,-81.103683
+Burroughs | Park to Duffy,Burroughs,Park,Duffy,11,11,1.0,0,0,0,block drawn from 1916 map,,32.066509,-81.103683,32.065698,-81.103977
+Burroughs | Duffy to Henry,Burroughs,Duffy,Henry,12,12,1.0,0,0,1,block drawn from 1916 map,,32.065698,-81.103977,32.064836,-81.104243
+Burroughs | Henry to Anderson,Burroughs,Henry,Anderson,5,5,1.0,0,0,0,block drawn from 1916 map,,32.064836,-81.104243,32.064076,-81.104522
 Burroughs | Anderson to second,Burroughs,Anderson,second,3,2,0.667,0,0,1,one corner only,other cross street not found meeting it today,32.064133,-81.104654,,
 Burroughs | second to end,Burroughs,second,end,22,21,0.955,1,1,0,not placed,neither cross street found meeting it today,,,,
 Burroughs | second to Thirty-fifth | Kline Ends,Burroughs,second,Thirty-fifth,2,2,1.0,0,0,0,one corner only,other cross street not found meeting it today,32.060433,-81.10599,,
@@ -324,8 +324,8 @@ Burroughs | Thirty-fifth to Thirty-eighth,Burroughs,Thirty-fifth,Thirty-eighth,9
 Burroughs | Thirty-eighth to Thirty-ninth,Burroughs,Thirty-eighth,Thirty-ninth,7,1,0.143,0,0,0,block drawn,,32.057959,-81.106901,32.057144,-81.1072
 Burroughs | Thirty-ninth to Fortieth,Burroughs,Thirty-ninth,Fortieth,4,2,0.5,1,0,0,block drawn,,32.057144,-81.1072,32.05633,-81.107483
 Burroughs | Fortieth to Forty-first & Forty-second,Burroughs,Fortieth,Forty-first & Forty-second,7,6,0.857,0,0,1,one corner only,other cross street not found meeting it today,32.05633,-81.107483,,
-Burroughs | Forty-first & Forty-second to Forty-third,Burroughs,Forty-first & Forty-second,Forty-third,3,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
-Burroughs | Forty-third to Forty-fourth,Burroughs,Forty-third,Forty-fourth,1,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.053441,-81.108533,,
+Burroughs | Forty-first & Forty-second to Forty-third,Burroughs,Forty-first & Forty-second,Forty-third,3,0,0.0,0,0,0,one corner only,other cross street not found meeting it today (1916 map),32.05435,-81.108184,,
+Burroughs | Forty-third to Forty-fourth,Burroughs,Forty-third,Forty-fourth,1,0,0.0,0,0,0,block drawn from 1916 map,,32.05435,-81.108184,32.053576,-81.10847
 Burroughs | Forty-fourth to Forty-fifth,Burroughs,Forty-fourth,Forty-fifth,1,0,0.0,0,0,0,block drawn,,32.053441,-81.108533,32.052693,-81.108816
 Burroughs | Forty-fifth to end,Burroughs,Forty-fifth,end,3,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.052693,-81.108816,,
 Burroughs | Forty-fifth to end | South of Forty-eighth,Burroughs,Forty-fifth,end,2,2,1.0,1,1,0,one corner only,block runs to the start or end of the street,32.052693,-81.108816,,
@@ -339,8 +339,8 @@ Charles | start to end,Charles,start,end,48,48,1.0,2,2,2,block drawn from 1916 m
 "Charlton, E | Price to end","Charlton, E",Price,end,32,32,1.0,0,0,7,one corner only,block runs to the start or end of the street,32.071857,-81.088815,,
 "Charlton, W | start to Whitaker","Charlton, W",start,Whitaker,9,0,0.0,1,0,1,one corner only,block runs to the start or end of the street,32.07357,-81.095293,,
 "Charlton, W | Whitaker to Barnard","Charlton, W",Whitaker,Barnard,16,0,0.0,0,0,0,block drawn,,32.07357,-81.095293,32.073747,-81.095938
-"Charlton, W | Barnard to Tattnall and Jefferson","Charlton, W",Barnard,Tattnall and Jefferson,12,0,0.0,0,0,0,not placed,"one cross street only, and it meets the street twice",,,,
-"Charlton, W | Tattnall and Jefferson to Montgomery","Charlton, W",Tattnall and Jefferson,Montgomery,12,2,0.167,0,0,1,one corner only,other cross street not found meeting it today,32.074369,-81.09849,,
+"Charlton, W | Barnard to Tattnall and Jefferson","Charlton, W",Barnard,Tattnall and Jefferson,12,0,0.0,0,0,0,block drawn,,32.073893,-81.096521,32.074097,-81.097293
+"Charlton, W | Tattnall and Jefferson to Montgomery","Charlton, W",Tattnall and Jefferson,Montgomery,12,2,0.167,0,0,1,block drawn,,32.074097,-81.097293,32.074369,-81.09849
 "Charlton, W | Montgomery to West Broad","Charlton, W",Montgomery,West Broad,7,0,0.0,0,0,0,block drawn,,32.074369,-81.09849,32.074668,-81.099401
 "Charlton, W | West Broad to end","Charlton, W",West Broad,end,25,24,0.96,0,0,2,one corner only,block runs to the start or end of the street,32.074668,-81.099401,,
 Chatham Crescent | start to end,Chatham Crescent,start,end,1,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
@@ -366,17 +366,17 @@ Collins | Hickory to end,Collins,Hickory,end,2,0,0.0,0,0,0,not placed,neither cr
 "Congress, W | Jefferson to Montgomery","Congress, W",Jefferson,Montgomery,4,0,0.0,6,0,3,block drawn,,32.08052,-81.095067,32.080773,-81.096032
 "Congress, W | Montgomery to West Broad","Congress, W",Montgomery,West Broad,6,0,0.0,4,0,3,block drawn,,32.080773,-81.096032,32.08102,-81.096966
 "Congress, W | West Broad to Ann","Congress, W",West Broad,Ann,8,6,0.75,0,0,1,block drawn from 1916 map,,32.081052,-81.097047,32.081328,-81.098067
-"Congress, W | Ann to St Gaul","Congress, W",Ann,St Gaul,12,11,0.917,0,0,1,one corner only,other cross street not found meeting it today (1916 map),32.081328,-81.098067,,
-"Congress, W | St Gaul to Farm","Congress, W",St Gaul,Farm,12,12,1.0,0,0,2,one corner only,other cross street not found meeting it today (1916 map),32.081821,-81.099889,,
+"Congress, W | Ann to St Gaul","Congress, W",Ann,St Gaul,12,11,0.917,0,0,1,block drawn from 1916 map,,32.081328,-81.098067,32.08157,-81.098962
+"Congress, W | St Gaul to Farm","Congress, W",St Gaul,Farm,12,12,1.0,0,0,2,block drawn from 1916 map,,32.08157,-81.098962,32.081821,-81.099889
 "Congress, W | Farm to Lumber","Congress, W",Farm,Lumber,7,7,1.0,0,0,1,block drawn from 1916 map,,32.081821,-81.099889,32.082043,-81.100709
 "Congress, W | Lumber to West Boundary","Congress, W",Lumber,West Boundary,2,2,1.0,0,0,0,block drawn from 1916 map,,32.082043,-81.100709,32.082228,-81.101393
 "Congress, W | West Boundary to end","Congress, W",West Boundary,end,7,7,1.0,0,0,3,one corner only,block runs to the start or end of the street (1916 map),32.082228,-81.101393,,
 Culver | start to end,Culver,start,end,15,15,1.0,0,0,2,not placed,neither cross street found meeting it today,,,,
-Cuyler | start to Bolton,Cuyler,start,Bolton,15,15,1.0,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.068423,-81.104249,,
-Cuyler | Bolton to Waldburg,Cuyler,Bolton,Waldburg,12,11,0.917,0,0,1,block drawn from 1916 map,,32.068423,-81.104249,32.067649,-81.10454
-Cuyler | Waldburg to Park,Cuyler,Waldburg,Park,11,11,1.0,0,0,0,block drawn from 1916 map,,32.067649,-81.10454,32.066838,-81.104844
-Cuyler | Park to Duffy,Cuyler,Park,Duffy,10,10,1.0,0,0,0,block drawn from 1916 map,,32.066838,-81.104844,32.066039,-81.105144
-Cuyler | Duffy to end,Cuyler,Duffy,end,8,8,1.0,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.066039,-81.105144,,
+Cuyler | start to Bolton,Cuyler,start,Bolton,15,15,1.0,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.068391,-81.104192,,
+Cuyler | Bolton to Waldburg,Cuyler,Bolton,Waldburg,12,11,0.917,0,0,1,block drawn from 1916 map,,32.068391,-81.104192,32.067609,-81.10448
+Cuyler | Waldburg to Park,Cuyler,Waldburg,Park,11,11,1.0,0,0,0,block drawn from 1916 map,,32.067609,-81.10448,32.066791,-81.104785
+Cuyler | Park to Duffy,Cuyler,Park,Duffy,10,10,1.0,0,0,0,block drawn from 1916 map,,32.066791,-81.104785,32.065981,-81.105075
+Cuyler | Duffy to end,Cuyler,Duffy,end,8,8,1.0,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.065981,-81.105075,,
 Decatur Avenue | start to end,Decatur Avenue,start,end,1,0,0.0,0,0,0,not placed,street name not found today,,,,
 "Decatur Avenue | start to end | south of Gwinnett, West",Decatur Avenue,start,end,1,0,0.0,0,0,0,not placed,street name not found today,,,,
 Demmond | start to end,Demmond,start,end,2,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
@@ -401,8 +401,8 @@ Drayton | Charlton to Jones,Drayton,Charlton,Jones,1,0,0.0,3,0,0,block drawn,,32
 Drayton | Jones to Taylor,Drayton,Jones,Taylor,8,0,0.0,2,0,0,block drawn,,32.072159,-81.093276,32.071384,-81.093561
 Drayton | Taylor to Wayne,Drayton,Taylor,Wayne,1,0,0.0,0,0,0,block drawn,,32.071384,-81.093561,32.071056,-81.093682
 Drayton | Wayne to Gordon,Drayton,Wayne,Gordon,1,0,0.0,0,0,0,block drawn,,32.071056,-81.093682,32.070729,-81.093802
-Drayton | Gordon to Gaston and Huntington,Drayton,Gordon,Gaston and Huntington,5,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.070729,-81.093802,,
-Drayton | Gaston and Huntington to Hall,Drayton,Gaston and Huntington,Hall,9,0,0.0,2,0,0,one corner only,other cross street not found meeting it today,32.067891,-81.094848,,
+Drayton | Gordon to Gaston and Huntington,Drayton,Gordon,Gaston and Huntington,5,0,0.0,0,0,0,block drawn,,32.070729,-81.093802,32.06995,-81.094088
+Drayton | Gaston and Huntington to Hall,Drayton,Gaston and Huntington,Hall,9,0,0.0,2,0,0,block drawn,,32.06995,-81.094088,32.067891,-81.094848
 Drayton | Hall to Gwinnett,Drayton,Hall,Gwinnett,3,0,0.0,0,0,0,block drawn,,32.067891,-81.094848,32.066924,-81.095231
 Drayton | Gwinnett to Bolton,Drayton,Gwinnett,Bolton,20,0,0.0,1,0,0,block drawn,,32.066924,-81.095231,32.06614,-81.095534
 Drayton | Bolton to Waldburg,Drayton,Bolton,Waldburg,0,0,,1,0,0,block drawn,,32.06614,-81.095534,32.065353,-81.09583
@@ -420,8 +420,8 @@ Drayton | Thirty-seventh to Fortieth,Drayton,Thirty-seventh,Fortieth,3,0,0.0,0,0
 Drayton | Fortieth to Maupas,Drayton,Fortieth,Maupas,1,0,0.0,0,0,0,block drawn,,32.054567,-81.099789,32.054021,-81.09999
 Drayton | Maupas to Forty-first,Drayton,Maupas,Forty-first,3,1,0.333,1,0,0,block drawn,,32.054021,-81.09999,32.05331,-81.100259
 Drayton | Forty-first to Forty-second,Drayton,Forty-first,Forty-second,1,1,1.0,0,0,0,block drawn,,32.05331,-81.100259,32.052686,-81.100498
-Drayton | Forty-second to Victory and Forty-fifth,Drayton,Forty-second,Victory and Forty-fifth,2,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.052686,-81.100498,,
-Drayton | Victory and Forty-fifth to Forty-ninth,Drayton,Victory and Forty-fifth,Forty-ninth,2,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
+Drayton | Forty-second to Victory and Forty-fifth,Drayton,Forty-second,Victory and Forty-fifth,2,0,0.0,0,0,0,block drawn,,32.052686,-81.100498,32.052322,-81.100636
+Drayton | Victory and Forty-fifth to Forty-ninth,Drayton,Victory and Forty-fifth,Forty-ninth,2,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.052322,-81.100636,,
 Drayton | Forty-ninth to Fifty-fourth,Drayton,Forty-ninth,Fifty-fourth,1,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
 Drayton | Fifty-fourth to end,Drayton,Fifty-fourth,end,1,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
 "Duffy, E | start to Drayton","Duffy, E",start,Drayton,23,0,0.0,2,0,1,one corner only,block runs to the start or end of the street,32.063759,-81.09646,,
@@ -431,8 +431,8 @@ Drayton | Fifty-fourth to end,Drayton,Fifty-fourth,end,1,0,0.0,0,0,0,not placed,
 "Duffy, E | Habersham to Price","Duffy, E",Habersham,Price,20,0,0.0,0,0,2,block drawn,,32.062921,-81.093273,32.062651,-81.09223
 "Duffy, E | Price to Houston","Duffy, E",Price,Houston,17,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.062651,-81.09223,,
 "Duffy, E | Houston to East Broad","Duffy, E",Houston,East Broad,22,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.062172,-81.090335,,
-"Duffy, E | East Broad to A. C. L. Ry","Duffy, E",East Broad,A. C. L. Ry,21,20,0.952,0,0,1,one corner only,other cross street not found meeting it today,32.062172,-81.090335,,
-"Duffy, E | A. C. L. Ry to Atlantic","Duffy, E",A. C. L. Ry,Atlantic,6,6,1.0,0,0,3,one corner only,other cross street not found meeting it today,32.061354,-81.08729,,
+"Duffy, E | East Broad to A. C. L. Ry","Duffy, E",East Broad,A. C. L. Ry,21,20,0.952,0,0,1,block drawn from 1916 map,,32.062123,-81.09032,32.061854,-81.089327
+"Duffy, E | A. C. L. Ry to Atlantic","Duffy, E",A. C. L. Ry,Atlantic,6,6,1.0,0,0,3,block drawn from 1916 map,,32.061854,-81.089327,32.06129,-81.08725
 "Duffy, E | Atlantic to Paulsen","Duffy, E",Atlantic,Paulsen,22,0,0.0,1,0,0,block drawn,,32.061354,-81.08729,32.060767,-81.085111
 "Duffy, E | Paulsen to Harmon","Duffy, E",Paulsen,Harmon,25,0,0.0,0,0,0,block drawn,,32.060767,-81.085111,32.060347,-81.08355
 "Duffy, E | Harmon to Ott","Duffy, E",Harmon,Ott,10,0,0.0,0,0,0,block drawn,,32.060347,-81.08355,32.060033,-81.082385
@@ -445,15 +445,15 @@ Drayton | Fifty-fourth to end,Drayton,Fifty-fourth,end,1,0,0.0,0,0,0,not placed,
 "Duffy, W | Whitaker to JefFerson","Duffy, W",Whitaker,JefFerson,57,0,0.0,6,0,4,block drawn,,32.06434,-81.098641,32.064932,-81.100885
 "Duffy, W | JefFerson to Montgomery","Duffy, W",JefFerson,Montgomery,22,0,0.0,1,0,0,block drawn,,32.064932,-81.100885,32.065186,-81.101845
 "Duffy, W | Montgomery to West Broad","Duffy, W",Montgomery,West Broad,21,20,0.952,0,0,0,block drawn,,32.065186,-81.101845,32.065437,-81.102776
-"Duffy, W | West Broad to Burroughs","Duffy, W",West Broad,Burroughs,19,19,1.0,0,0,1,block drawn from 1916 map,,32.065423,-81.102906,32.065721,-81.104037
-"Duffy, W | Burroughs to Cuyler","Duffy, W",Burroughs,Cuyler,23,23,1.0,3,3,0,block drawn from 1916 map,,32.065721,-81.104037,32.066016,-81.105157
-"Duffy, W | Cuyler to end","Duffy, W",Cuyler,end,20,19,0.95,0,0,2,one corner only,block runs to the start or end of the street (1916 map),32.066016,-81.105157,,
-"Duffy, W | Cuyler to end | In West Savannah","Duffy, W",Cuyler,end,7,7,1.0,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.066016,-81.105157,,
+"Duffy, W | West Broad to Burroughs","Duffy, W",West Broad,Burroughs,19,19,1.0,0,0,1,block drawn from 1916 map,,32.065383,-81.102881,32.065675,-81.103982
+"Duffy, W | Burroughs to Cuyler","Duffy, W",Burroughs,Cuyler,23,23,1.0,3,3,0,block drawn from 1916 map,,32.065675,-81.103982,32.06596,-81.105079
+"Duffy, W | Cuyler to end","Duffy, W",Cuyler,end,20,19,0.95,0,0,2,one corner only,block runs to the start or end of the street (1916 map),32.06596,-81.105079,,
+"Duffy, W | Cuyler to end | In West Savannah","Duffy, W",Cuyler,end,7,7,1.0,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.06596,-81.105079,,
 East Boundary | start to Broughton,East Boundary,start,Broughton,1,1,1.0,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.076793,-81.084191,,
 East Boundary | Broughton to President,East Boundary,Broughton,President,15,13,0.867,1,1,2,block drawn from 1916 map,,32.076793,-81.084191,32.075781,-81.084576
 East Boundary | President to Oglethorpe,East Boundary,President,Oglethorpe,21,21,1.0,1,1,2,block drawn from 1916 map,,32.075781,-81.084576,32.074892,-81.084914
-East Boundary | Oglethorpe to Hull and Wheaton,East Boundary,Oglethorpe,Hull and Wheaton,24,24,1.0,1,1,1,one corner only,other cross street not found meeting it today (1916 map),32.074892,-81.084914,,
-East Boundary | Hull and Wheaton to McDonough,East Boundary,Hull and Wheaton,McDonough,2,2,1.0,0,0,1,not placed,neither cross street found meeting it today,,,,
+East Boundary | Oglethorpe to Hull and Wheaton,East Boundary,Oglethorpe,Hull and Wheaton,24,24,1.0,1,1,1,block drawn from 1916 map,,32.074892,-81.084914,32.073947,-81.085274
+East Boundary | Hull and Wheaton to McDonough,East Boundary,Hull and Wheaton,McDonough,2,2,1.0,0,0,1,one corner only,other cross street not found meeting it today (1916 map),32.073947,-81.085274,,
 East Boundary | McDonough to Perry,East Boundary,McDonough,Perry,6,6,1.0,0,0,2,one corner only,other cross street not found meeting it today (1916 map),32.073497,-81.085446,,
 East Boundary | Perry to end,East Boundary,Perry,end,6,5,0.833,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.073497,-81.085446,,
 "East Broad, N | start to end","East Broad, N",start,end,0,0,,0,0,1,not placed,neither cross street found meeting it today,,,,
@@ -481,7 +481,7 @@ East Boundary | Perry to end,East Boundary,Perry,end,6,5,0.833,0,0,0,one corner 
 "East Broad, S | Liberty to end | Hartridge Ends","East Broad, S",Liberty,end,15,11,0.733,0,0,0,one corner only,block runs to the start or end of the street,32.0728,-81.086317,,
 "East Broad, S | Liberty to end | Huntingdon Ends","East Broad, S",Liberty,end,6,6,1.0,2,1,1,one corner only,block runs to the start or end of the street,32.0728,-81.086317,,
 "East Broad, S | Liberty to end | Nicoll Ends","East Broad, S",Liberty,end,3,3,1.0,1,0,1,one corner only,block runs to the start or end of the street,32.0728,-81.086317,,
-"East Broad, S | Liberty to Gwinnett | Herndon Ends","East Broad, S",Liberty,Gwinnett,10,7,0.7,5,0,0,not placed,cross streets are more than 600 m apart today,,,,
+"East Broad, S | Liberty to Gwinnett | Herndon Ends","East Broad, S",Liberty,Gwinnett,10,7,0.7,5,0,0,one corner only,other cross street not found meeting it today (1916 map),32.065392,-81.089073,,
 "East Broad, S | Gwinnett to Bolton","East Broad, S",Gwinnett,Bolton,15,7,0.467,3,2,3,block drawn,,32.065376,-81.089114,32.064548,-81.089419
 "East Broad, S | Bolton to Waldburg","East Broad, S",Bolton,Waldburg,5,1,0.2,1,0,1,block drawn,,32.064548,-81.089419,32.063736,-81.08972
 "East Broad, S | Waldburg to Park","East Broad, S",Waldburg,Park,3,3,1.0,2,0,0,block drawn,,32.063736,-81.08972,32.062935,-81.090015
@@ -509,8 +509,8 @@ Emerson | start to end,Emerson,start,end,2,0,0.0,0,0,0,not placed,street name no
 "Farm, S | Bryan to end | Congress Ends","Farm, S",Bryan,end,14,14,1.0,0,0,3,one corner only,block runs to the start or end of the street (1916 map),32.082442,-81.099687,,
 "Farm, S | Bryan to Broughton | Orange Ends","Farm, S",Bryan,Broughton,6,6,1.0,0,0,0,block drawn from 1916 map,,32.082442,-81.099687,32.080996,-81.100193
 "Farm, S | Broughton to President","Farm, S",Broughton,President,28,28,1.0,0,0,0,block drawn from 1916 map,,32.080996,-81.100193,32.080217,-81.100478
-"Farm, S | President to York","Farm, S",President,York,7,6,0.857,1,0,0,block drawn from 1916 map,,32.080217,-81.100478,32.079851,-81.100612
-"Farm, S | York to Oglethorpe","Farm, S",York,Oglethorpe,8,7,0.875,2,2,2,block drawn from 1916 map,,32.079851,-81.100612,32.079183,-81.100856
+"Farm, S | President to York","Farm, S",President,York,7,6,0.857,1,0,0,block drawn from 1916 map,,32.080217,-81.100478,32.079844,-81.100615
+"Farm, S | York to Oglethorpe","Farm, S",York,Oglethorpe,8,7,0.875,2,2,2,block drawn from 1916 map,,32.079844,-81.100615,32.079183,-81.100856
 "Farm, S | Oglethorpe to end","Farm, S",Oglethorpe,end,24,24,1.0,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.079183,-81.100856,,
 Fifth | start to end,Fifth,start,end,9,9,1.0,0,0,4,not placed,neither cross street found meeting it today,,,,
 "Fiftieth, E | start to Abercorn","Fiftieth, E",start,Abercorn,11,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.04664,-81.101512,,
@@ -526,8 +526,8 @@ Fifth | start to end,Fifth,start,end,9,9,1.0,0,0,4,not placed,neither cross stre
 "Fiftieth, E | Cedar to Ash","Fiftieth, E",Cedar,Ash,12,0,0.0,0,0,0,block drawn,,32.041849,-81.083612,32.041314,-81.08178
 "Fiftieth, E | Ash to Hickory","Fiftieth, E",Ash,Hickory,3,0,0.0,0,0,0,block drawn,,32.041314,-81.08178,32.040912,-81.08034
 "Fiftieth, E | Hickory to end","Fiftieth, E",Hickory,end,7,0,0.0,1,0,0,one corner only,block runs to the start or end of the street,32.040912,-81.08034,,
-"Fiftieth, W | start to Whitaker","Fiftieth, W",start,Whitaker,5,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
-"Fiftieth, W | Whitaker to end","Fiftieth, W",Whitaker,end,4,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
+"Fiftieth, W | start to Whitaker","Fiftieth, W",start,Whitaker,5,0,0.0,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.047453,-81.104913,,
+"Fiftieth, W | Whitaker to end","Fiftieth, W",Whitaker,end,4,0,0.0,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.047453,-81.104913,,
 "Fifty-Eighth, W | start to Whitaker","Fifty-Eighth, W",start,Whitaker,6,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
 "Fifty-Eighth, W | Whitaker to Barnard","Fifty-Eighth, W",Whitaker,Barnard,2,1,0.5,0,0,0,not placed,neither cross street found meeting it today,,,,
 "Fifty-Eighth, W | Barnard to end","Fifty-Eighth, W",Barnard,end,8,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
@@ -554,8 +554,8 @@ Fifth | start to end,Fifth,start,end,9,9,1.0,0,0,4,not placed,neither cross stre
 "Fifty-First, E | Cedar to Ash","Fifty-First, E",Cedar,Ash,4,0,0.0,0,0,0,block drawn,,32.041105,-81.083887,32.040572,-81.082058
 "Fifty-First, E | Ash to Hickory","Fifty-First, E",Ash,Hickory,5,0,0.0,0,0,0,block drawn,,32.040572,-81.082058,32.040166,-81.080613
 "Fifty-First, E | Hickory to end","Fifty-First, E",Hickory,end,2,0,0.0,0,0,1,one corner only,block runs to the start or end of the street,32.040166,-81.080613,,
-"Fifty-First, W | start to Whitaker","Fifty-First, W",start,Whitaker,4,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
-"Fifty-First, W | Whitaker to A C L By","Fifty-First, W",Whitaker,A C L By,8,0,0.0,0,0,1,not placed,neither cross street found meeting it today,,,,
+"Fifty-First, W | start to Whitaker","Fifty-First, W",start,Whitaker,4,0,0.0,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.046735,-81.10517,,
+"Fifty-First, W | Whitaker to A C L By","Fifty-First, W",Whitaker,A C L By,8,0,0.0,0,0,1,one corner only,other cross street not found meeting it today (1916 map),32.046735,-81.10517,,
 "Fifty-First, W | A C L By to Bulloch","Fifty-First, W",A C L By,Bulloch,4,4,1.0,0,0,0,one corner only,other cross street not found meeting it today,32.049087,-81.11396,,
 "Fifty-First, W | Bulloch to Stevens","Fifty-First, W",Bulloch,Stevens,2,2,1.0,0,0,0,block drawn,,32.049087,-81.11396,32.049478,-81.115453
 "Fifty-First, W | Stevens to Hopkins","Fifty-First, W",Stevens,Hopkins,2,2,1.0,0,0,0,block drawn,,32.049478,-81.115453,32.049887,-81.116825
@@ -570,10 +570,10 @@ Fifth | start to end,Fifth,start,end,9,9,1.0,0,0,4,not placed,neither cross stre
 "Fifty-Fourth, E | Harmon to Ott","Fifty-Fourth, E",Harmon,Ott,2,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.040411,-81.090276,,
 "Fifty-Fourth, E | Ott to end","Fifty-Fourth, E",Ott,end,1,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
 "Fifty-Fourth, W | start to Whitaker","Fifty-Fourth, W",start,Whitaker,19,2,0.105,0,0,0,not placed,neither cross street found meeting it today,,,,
-"Fifty-Fourth, W | Whitaker to Barnard and Jefferson","Fifty-Fourth, W",Whitaker,Barnard and Jefferson,5,1,0.2,0,0,0,not placed,neither cross street found meeting it today,,,,
-"Fifty-Fourth, W | Barnard and Jefferson to end","Fifty-Fourth, W",Barnard and Jefferson,end,3,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
-"Fifty-Fourth, W | Barnard and Jefferson to end | West of Stevens","Fifty-Fourth, W",Barnard and Jefferson,end,1,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
-"Fifty-Fourth, W | Barnard and Jefferson to end | West of Hopkins","Fifty-Fourth, W",Barnard and Jefferson,end,1,1,1.0,0,0,0,not placed,neither cross street found meeting it today,,,,
+"Fifty-Fourth, W | Whitaker to Barnard and Jefferson","Fifty-Fourth, W",Whitaker,Barnard and Jefferson,5,1,0.2,0,0,0,one corner only,other cross street not found meeting it today,32.044985,-81.107421,,
+"Fifty-Fourth, W | Barnard and Jefferson to end","Fifty-Fourth, W",Barnard and Jefferson,end,3,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.044985,-81.107421,,
+"Fifty-Fourth, W | Barnard and Jefferson to end | West of Stevens","Fifty-Fourth, W",Barnard and Jefferson,end,1,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.044985,-81.107421,,
+"Fifty-Fourth, W | Barnard and Jefferson to end | West of Hopkins","Fifty-Fourth, W",Barnard and Jefferson,end,1,1,1.0,0,0,0,one corner only,block runs to the start or end of the street,32.044985,-81.107421,,
 "Fifty-Ninth, E | start to end","Fifty-Ninth, E",start,end,5,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
 "Fifty-Ninth, W | start to Whitaker","Fifty-Ninth, W",start,Whitaker,1,0,0.0,1,0,0,not placed,neither cross street found meeting it today,,,,
 "Fifty-Ninth, W | Whitaker to Barnard","Fifty-Ninth, W",Whitaker,Barnard,8,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
@@ -607,7 +607,7 @@ Fifth | start to end,Fifth,start,end,9,9,1.0,0,0,4,not placed,neither cross stre
 "Fifty-Third, E | Abercorn to Habersham","Fifty-Third, E",Abercorn,Habersham,11,0,0.0,0,0,1,block drawn,,32.044401,-81.102301,32.043845,-81.100123
 "Fifty-Third, E | Habersham to Battey","Fifty-Third, E",Habersham,Battey,10,0,0.0,0,0,0,block drawn,,32.043845,-81.100123,32.043313,-81.098163
 "Fifty-Third, E | Battey to Reynolds","Fifty-Third, E",Battey,Reynolds,9,0,0.0,0,0,0,block drawn,,32.043313,-81.098163,32.042786,-81.09616
-"Fifty-Third, E | Reynolds to Harmon","Fifty-Third, E",Reynolds,Harmon,5,0,0.0,0,0,0,one corner only,other cross street not found meeting it today (1916 map),32.041108,-81.09003,,
+"Fifty-Third, E | Reynolds to Harmon","Fifty-Third, E",Reynolds,Harmon,5,0,0.0,0,0,0,not placed,cross streets are more than 600 m apart today,,,,
 "Fifty-Third, E | Harmon to end","Fifty-Third, E",Harmon,end,2,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.041108,-81.09003,,
 "Fifty-Third, W | start to Whitaker","Fifty-Third, W",start,Whitaker,3,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
 "Fifty-Third, W | Whitaker to end","Fifty-Third, W",Whitaker,end,2,1,0.5,0,0,2,not placed,neither cross street found meeting it today,,,,
@@ -620,12 +620,12 @@ Florence | start to Thirty-fifth | Nichols Ends,Florence,start,Thirty-fifth,7,7,
 Florence | Thirty-fifth to Thirty-sixth,Florence,Thirty-fifth,Thirty-sixth,4,4,1.0,1,1,0,one corner only,other cross street not found meeting it today (1916 map),32.060194,-81.108397,,
 Florence | Thirty-sixth to Thirty-seventh,Florence,Thirty-sixth,Thirty-seventh,6,5,0.833,1,0,1,block drawn from 1916 map,,32.060194,-81.108397,32.05939,-81.108699
 Florence | Thirty-seventh to Thirtv-eighth,Florence,Thirty-seventh,Thirtv-eighth,18,17,0.944,0,0,0,one corner only,other cross street not found meeting it today (1916 map),32.05939,-81.108699,,
-Florence | Thirtv-eighth to Thirty-ninth,Florence,Thirtv-eighth,Thirty-ninth,7,7,1.0,1,1,0,one corner only,other cross street not found meeting it today (1916 map),32.057727,-81.109324,,
-Florence | Thirty-ninth to Fortieth,Florence,Thirty-ninth,Fortieth,10,9,0.9,1,0,0,block drawn from 1916 map,,32.057727,-81.109324,32.056878,-81.109643
-Florence | Fortieth to Forty-first,Florence,Fortieth,Forty-first,8,8,1.0,0,0,1,one corner only,other cross street not found meeting it today (1916 map),32.056878,-81.109643,,
-Florence | Forty-first to Forty-second,Florence,Forty-first,Forty-second,7,5,0.714,0,0,1,not placed,street name not found today,,,,
-Florence | Forty-second to Victory and Forty-fourth,Florence,Forty-second,Victory and Forty-fourth,2,2,1.0,1,1,0,not placed,street name not found today,,,,
-Florence | Victory and Forty-fourth to end,Florence,Victory and Forty-fourth,end,2,2,1.0,0,0,1,not placed,street name not found today,,,,
+Florence | Thirtv-eighth to Thirty-ninth,Florence,Thirtv-eighth,Thirty-ninth,7,7,1.0,1,1,0,one corner only,other cross street not found meeting it today (1916 map),32.057754,-81.109255,,
+Florence | Thirty-ninth to Fortieth,Florence,Thirty-ninth,Fortieth,10,9,0.9,1,0,0,block drawn from 1916 map,,32.057754,-81.109255,32.056915,-81.109568
+Florence | Fortieth to Forty-first,Florence,Fortieth,Forty-first,8,8,1.0,0,0,1,block drawn from 1916 map,,32.056915,-81.109568,32.056184,-81.109777
+Florence | Forty-first to Forty-second,Florence,Forty-first,Forty-second,7,5,0.714,0,0,1,block drawn from 1916 map,,32.056184,-81.109777,32.055596,-81.109994
+Florence | Forty-second to Victory and Forty-fourth,Florence,Forty-second,Victory and Forty-fourth,2,2,1.0,1,1,0,block drawn from 1916 map,,32.055596,-81.109994,32.05488,-81.110259
+Florence | Victory and Forty-fourth to end,Florence,Victory and Forty-fourth,end,2,2,1.0,0,0,1,one corner only,block runs to the start or end of the street (1916 map),32.05488,-81.110259,,
 Floyd | start to end,Floyd,start,end,4,0,0.0,1,0,2,not placed,neither cross street found meeting it today,,,,
 "Fortieth, E | start to Drayton","Fortieth, E",start,Drayton,23,0,0.0,0,0,1,one corner only,block runs to the start or end of the street,32.054574,-81.099816,,
 "Fortieth, E | Drayton to Abercorn","Fortieth, E",Drayton,Abercorn,14,0,0.0,0,0,0,block drawn,,32.054574,-81.099816,32.054255,-81.098655
@@ -648,8 +648,8 @@ Floyd | start to end,Floyd,start,end,4,0,0.0,1,0,2,not placed,neither cross stre
 "Fortieth, W | Jefferson to Montgomery","Fortieth, W",Jefferson,Montgomery,13,0,0.0,0,0,2,block drawn,,32.055501,-81.104356,32.05574,-81.105259
 "Fortieth, W | Montgomery to West Broad","Fortieth, W",Montgomery,West Broad,29,11,0.379,1,1,1,block drawn,,32.05574,-81.105259,32.056021,-81.106311
 "Fortieth, W | West Broad to Burroughs","Fortieth, W",West Broad,Burroughs,33,32,0.97,0,0,1,block drawn,,32.056021,-81.106311,32.05633,-81.107483
-"Fortieth, W | Burroughs to Florence","Fortieth, W",Burroughs,Florence,40,38,0.95,0,0,1,block drawn from 1916 map,,32.056319,-81.107513,32.056879,-81.10964
-"Fortieth, W | Florence to Harden","Fortieth, W",Florence,Harden,10,9,0.9,0,0,0,block drawn from 1916 map,,32.056879,-81.10964,32.057038,-81.110242
+"Fortieth, W | Burroughs to Florence","Fortieth, W",Burroughs,Florence,40,38,0.95,0,0,1,block drawn from 1916 map,,32.056348,-81.107449,32.056913,-81.109564
+"Fortieth, W | Florence to Harden","Fortieth, W",Florence,Harden,10,9,0.9,0,0,0,block drawn from 1916 map,,32.056913,-81.109564,32.057093,-81.110241
 "Fortieth, W | Harden to Bulloch","Fortieth, W",Harden,Bulloch,2,2,1.0,0,0,0,block drawn,,32.057057,-81.110245,32.057281,-81.111089
 "Fortieth, W | Bulloch to Stevens","Fortieth, W",Bulloch,Stevens,8,8,1.0,1,1,0,block drawn,,32.057281,-81.111089,32.057647,-81.112476
 "Fortieth, W | Stevens to end","Fortieth, W",Stevens,end,4,3,0.75,0,0,0,one corner only,block runs to the start or end of the street,32.057647,-81.112476,,
@@ -676,8 +676,8 @@ Floyd | start to end,Floyd,start,end,4,0,0.0,1,0,2,not placed,neither cross stre
 "Forty-Fifth, E | Paulsen to Harmon","Forty-Fifth, E",Paulsen,Harmon,5,0,0.0,0,0,0,block drawn,,32.047672,-81.089808,32.047288,-81.088387
 "Forty-Fifth, E | Harmon to Ott","Forty-Fifth, E",Harmon,Ott,6,0,0.0,0,0,0,not placed,"one cross street only, and it meets the street twice",,,,
 "Forty-Fifth, E | Ott to end","Forty-Fifth, E",Ott,end,8,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
-"Forty-Fifth, W | start to Whitaker and A C L Ry","Forty-Fifth, W",start,Whitaker and A C L Ry,6,6,1.0,1,0,0,not placed,neither cross street found meeting it today,,,,
-"Forty-Fifth, W | Whitaker and A C L Ry to Jefferson","Forty-Fifth, W",Whitaker and A C L Ry,Jefferson,7,7,1.0,1,1,0,not placed,neither cross street found meeting it today,,,,
+"Forty-Fifth, W | start to Whitaker and A C L Ry","Forty-Fifth, W",start,Whitaker and A C L Ry,6,6,1.0,1,0,0,one corner only,block runs to the start or end of the street (1916 map),32.051396,-81.103369,,
+"Forty-Fifth, W | Whitaker and A C L Ry to Jefferson","Forty-Fifth, W",Whitaker and A C L Ry,Jefferson,7,7,1.0,1,1,0,one corner only,other cross street not found meeting it today (1916 map),32.051396,-81.103369,,
 "Forty-Fifth, W | Jefferson to West Broad","Forty-Fifth, W",Jefferson,West Broad,5,5,1.0,0,0,1,one corner only,other cross street not found meeting it today,32.052366,-81.107631,,
 "Forty-Fifth, W | West Broad to Burroughs","Forty-Fifth, W",West Broad,Burroughs,4,0,0.0,0,0,0,block drawn,,32.052366,-81.107631,32.052693,-81.108816
 "Forty-Fifth, W | Burroughs to Florence","Forty-Fifth, W",Burroughs,Florence,16,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.052693,-81.108816,,
@@ -705,8 +705,8 @@ Floyd | start to end,Floyd,start,end,4,0,0.0,1,0,2,not placed,neither cross stre
 "Forty-First, W | Jefferson to Montgomery","Forty-First, W",Jefferson,Montgomery,16,0,0.0,0,0,0,block drawn,,32.054681,-81.104658,32.054921,-81.105566
 "Forty-First, W | Montgomery to West Broad","Forty-First, W",Montgomery,West Broad,18,0,0.0,1,0,0,block drawn,,32.054921,-81.105566,32.0552,-81.106604
 "Forty-First, W | West Broad to Burroughs","Forty-First, W",West Broad,Burroughs,23,0,0.0,1,0,0,block drawn,,32.0552,-81.106604,32.055507,-81.107785
-"Forty-First, W | Burroughs to Florence","Forty-First, W",Burroughs,Florence,35,32,0.914,0,0,1,one corner only,other cross street not found meeting it today,32.055507,-81.107785,,
-"Forty-First, W | Florence to Harden","Forty-First, W",Florence,Harden,2,2,1.0,0,0,0,one corner only,other cross street not found meeting it today,32.056239,-81.110552,,
+"Forty-First, W | Burroughs to Florence","Forty-First, W",Burroughs,Florence,35,32,0.914,0,0,1,block drawn from 1916 map,,32.055638,-81.107705,32.056188,-81.109783
+"Forty-First, W | Florence to Harden","Forty-First, W",Florence,Harden,2,2,1.0,0,0,0,block drawn from 1916 map,,32.056188,-81.109783,32.056377,-81.110499
 "Forty-First, W | Harden to Bulloch","Forty-First, W",Harden,Bulloch,4,4,1.0,0,0,0,block drawn,,32.056239,-81.110552,32.05644,-81.111311
 "Forty-First, W | Bulloch to Stevens","Forty-First, W",Bulloch,Stevens,2,2,1.0,0,0,0,block drawn,,32.05644,-81.111311,32.056826,-81.112773
 "Forty-First, W | Stevens to end","Forty-First, W",Stevens,end,18,18,1.0,0,0,0,one corner only,block runs to the start or end of the street,32.056826,-81.112773,,
@@ -718,8 +718,8 @@ Floyd | start to end,Floyd,start,end,4,0,0.0,1,0,2,not placed,neither cross stre
 "Forty-Fourth, E | Atlantic to Paulsen","Forty-Fourth, E",Atlantic,Paulsen,5,0,0.0,0,0,1,block drawn,,32.049033,-81.091767,32.048439,-81.089533
 "Forty-Fourth, E | Paulsen to Harmon","Forty-Fourth, E",Paulsen,Harmon,9,0,0.0,0,0,0,block drawn,,32.048439,-81.089533,32.048037,-81.088009
 "Forty-Fourth, E | Harmon to end","Forty-Fourth, E",Harmon,end,11,0,0.0,1,0,0,one corner only,block runs to the start or end of the street,32.048037,-81.088009,,
-"Forty-Fourth, W | start to Barnard","Forty-Fourth, W",start,Barnard,5,0,0.0,2,0,0,not placed,neither cross street found meeting it today,,,,
-"Forty-Fourth, W | Barnard to Jefferson","Forty-Fourth, W",Barnard,Jefferson,17,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
+"Forty-Fourth, W | start to Barnard","Forty-Fourth, W",start,Barnard,5,0,0.0,2,0,0,one corner only,block runs to the start or end of the street (1916 map),32.052457,-81.104207,,
+"Forty-Fourth, W | Barnard to Jefferson","Forty-Fourth, W",Barnard,Jefferson,17,0,0.0,0,0,0,one corner only,other cross street not found meeting it today (1916 map),32.052457,-81.104207,,
 "Forty-Fourth, W | Jefferson to Montgomery","Forty-Fourth, W",Jefferson,Montgomery,5,0,0.0,0,0,1,one corner only,other cross street not found meeting it today,32.052832,-81.106492,,
 "Forty-Fourth, W | Montgomery to West Broad","Forty-Fourth, W",Montgomery,West Broad,3,0,0.0,0,0,0,block drawn,,32.052832,-81.106492,32.053088,-81.107358
 "Forty-Fourth, W | West Broad to Burroughs","Forty-Fourth, W",West Broad,Burroughs,10,0,0.0,1,0,0,block drawn,,32.053088,-81.107358,32.053441,-81.108533
@@ -750,7 +750,7 @@ Forty-Second | start to end,Forty-Second,start,end,1,0,0.0,0,0,0,not placed,neit
 "Forty-Second, E | start to Drayton","Forty-Second, E",start,Drayton,6,1,0.167,0,0,1,one corner only,block runs to the start or end of the street,32.0527,-81.100565,,
 "Forty-Second, E | Drayton to Abercorn","Forty-Second, E",Drayton,Abercorn,16,13,0.812,0,0,1,block drawn,,32.0527,-81.100565,32.052434,-81.099564
 "Forty-Second, E | Abercorn to end","Forty-Second, E",Abercorn,end,4,2,0.5,0,0,1,one corner only,block runs to the start or end of the street,32.052434,-81.099564,,
-"Forty-Second, E | Abercorn to Live Oak | East of Waters","Forty-Second, E",Abercorn,Live Oak,17,0,0.0,0,0,0,not placed,cross streets are more than 600 m apart today,,,,
+"Forty-Second, E | Abercorn to Live Oak | East of Waters","Forty-Second, E",Abercorn,Live Oak,17,0,0.0,0,0,0,one corner only,other cross street not found meeting it today (1916 map),32.052728,-81.099192,,
 "Forty-Second, E | Live Oak to Cedar","Forty-Second, E",Live Oak,Cedar,11,0,0.0,0,0,0,block drawn,,32.048531,-81.08324,32.048012,-81.081364
 "Forty-Second, E | Cedar to Ash","Forty-Second, E",Cedar,Ash,0,0,,0,0,1,block drawn,,32.048012,-81.081364,32.047505,-81.079532
 "Forty-Second, E | Ash to end","Forty-Second, E",Ash,end,1,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.047505,-81.079532,,
@@ -760,7 +760,7 @@ Forty-Second | start to end,Forty-Second,start,end,1,0,0.0,0,0,0,not placed,neit
 "Forty-Second, W | Jefferson to Montgomery","Forty-Second, W",Jefferson,Montgomery,7,0,0.0,0,0,1,block drawn,,32.054092,-81.104874,32.054332,-81.105781
 "Forty-Second, W | Montgomery to end","Forty-Second, W",Montgomery,end,9,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.054332,-81.105781,,
 "Forty-Second, W | Montgomery to Burroughs | West Broad","Forty-Second, W",Montgomery,Burroughs,13,0,0.0,1,0,1,block drawn,,32.054332,-81.105781,32.054906,-81.108001
-"Forty-Second, W | Burroughs to Florence","Forty-Second, W",Burroughs,Florence,31,7,0.226,0,0,4,one corner only,other cross street not found meeting it today,32.054906,-81.108001,,
+"Forty-Second, W | Burroughs to Florence","Forty-Second, W",Burroughs,Florence,31,7,0.226,0,0,4,block drawn from 1916 map,,32.055042,-81.107929,32.055591,-81.110002
 "Forty-Second, W | Florence to Bulloch","Forty-Second, W",Florence,Bulloch,4,4,1.0,0,0,0,one corner only,other cross street not found meeting it today,32.055855,-81.111544,,
 "Forty-Second, W | Bulloch to Harden","Forty-Second, W",Bulloch,Harden,1,1,1.0,0,0,0,block drawn,,32.055855,-81.111544,32.055651,-81.110772
 "Forty-Second, W | Harden to Stevens","Forty-Second, W",Harden,Stevens,11,11,1.0,0,0,1,block drawn,,32.055651,-81.110772,32.05624,-81.113002
@@ -777,9 +777,9 @@ Forty-Second | start to end,Forty-Second,start,end,1,0,0.0,0,0,0,not placed,neit
 "Forty-Sixth, E | Chatham Crescent to Harmon","Forty-Sixth, E",Chatham Crescent,Harmon,2,0,0.0,0,0,0,block drawn,,32.046722,-81.089279,32.046428,-81.088109
 "Forty-Sixth, E | Harmon to Ott","Forty-Sixth, E",Harmon,Ott,6,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.046428,-81.088109,,
 "Forty-Sixth, E | Ott to end","Forty-Sixth, E",Ott,end,4,0,0.0,0,0,1,not placed,neither cross street found meeting it today,,,,
-"Forty-Sixth, W | start to Whitaker","Forty-Sixth, W",start,Whitaker,17,17,1.0,1,1,1,not placed,neither cross street found meeting it today,,,,
-"Forty-Sixth, W | Whitaker to Barnard and A C L Ry","Forty-Sixth, W",Whitaker,Barnard and A C L Ry,12,11,0.917,0,0,0,not placed,neither cross street found meeting it today,,,,
-"Forty-Sixth, W | Barnard and A C L Ry to Jefferson","Forty-Sixth, W",Barnard and A C L Ry,Jefferson,20,20,1.0,0,0,0,not placed,neither cross street found meeting it today,,,,
+"Forty-Sixth, W | start to Whitaker","Forty-Sixth, W",start,Whitaker,17,17,1.0,1,1,1,one corner only,block runs to the start or end of the street (1916 map),32.050628,-81.103737,,
+"Forty-Sixth, W | Whitaker to Barnard and A C L Ry","Forty-Sixth, W",Whitaker,Barnard and A C L Ry,12,11,0.917,0,0,0,block drawn from 1916 map,,32.050628,-81.103737,32.050839,-81.104534
+"Forty-Sixth, W | Barnard and A C L Ry to Jefferson","Forty-Sixth, W",Barnard and A C L Ry,Jefferson,20,20,1.0,0,0,0,one corner only,other cross street not found meeting it today (1916 map),32.050839,-81.104534,,
 "Forty-Sixth, W | Jefferson to end","Forty-Sixth, W",Jefferson,end,11,11,1.0,0,0,1,not placed,neither cross street found meeting it today,,,,
 "Forty-Sixth, W | Jefferson to end | West of Burroughs","Forty-Sixth, W",Jefferson,end,12,0,0.0,0,0,1,not placed,neither cross street found meeting it today,,,,
 "Forty-Sixth, W | Jefferson to end | West of Bulloch","Forty-Sixth, W",Jefferson,end,4,3,0.75,0,0,0,not placed,neither cross street found meeting it today,,,,
@@ -798,9 +798,9 @@ Garry | start to end,Garry,start,end,6,6,1.0,1,1,0,not placed,street name not fo
 "Gaston, W | Tattnall to Jefferson","Gaston, W",Tattnall,Jefferson,2,2,1.0,0,0,1,block drawn,,32.071001,-81.098236,32.071102,-81.098618
 "Gaston, W | Jefferson to Montgomery","Gaston, W",Jefferson,Montgomery,11,11,1.0,0,0,1,block drawn,,32.071102,-81.098618,32.071346,-81.099544
 "Gaston, W | Montgomery to West Broad","Gaston, W",Montgomery,West Broad,15,15,1.0,3,3,0,block drawn,,32.071346,-81.099544,32.071603,-81.100514
-"Gaston, W | West Broad to George","Gaston, W",West Broad,George,3,3,1.0,1,1,0,one corner only,other cross street not found meeting it today,32.071603,-81.100514,,
-"Gaston, W | George to end","Gaston, W",George,end,5,5,1.0,0,0,3,not placed,neither cross street found meeting it today,,,,
-"Gaston, W | George to end | West of Stiles Av","Gaston, W",George,end,9,9,1.0,0,0,2,not placed,neither cross street found meeting it today,,,,
+"Gaston, W | West Broad to George","Gaston, W",West Broad,George,3,3,1.0,1,1,0,block drawn from 1916 map,,32.07162,-81.100533,32.071741,-81.101001
+"Gaston, W | George to end","Gaston, W",George,end,5,5,1.0,0,0,3,one corner only,block runs to the start or end of the street (1916 map),32.071741,-81.101001,,
+"Gaston, W | George to end | West of Stiles Av","Gaston, W",George,end,9,9,1.0,0,0,2,one corner only,block runs to the start or end of the street (1916 map),32.071741,-81.101001,,
 George | start to end,George,start,end,3,3,1.0,0,0,1,not placed,neither cross street found meeting it today,,,,
 "Gordon, E | start to Drayton","Gordon, E",start,Drayton,15,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.070729,-81.093802,,
 "Gordon, E | Drayton to Ahercorn","Gordon, E",Drayton,Ahercorn,6,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.070729,-81.093802,,
@@ -827,11 +827,11 @@ Grove | Thirty-third to end,Grove,Thirty-third,end,6,6,1.0,0,0,1,one corner only
 "Gwinnett, E | Habersham to Price","Gwinnett, E",Habersham,Price,12,3,0.25,2,0,1,block drawn,,32.066122,-81.092012,32.065877,-81.091052
 "Gwinnett, E | Price to Rose Court","Gwinnett, E",Price,Rose Court,18,17,0.944,0,0,2,one corner only,other cross street not found meeting it today,32.065877,-81.091052,,
 "Gwinnett, E | Rose Court to East Broad","Gwinnett, E",Rose Court,East Broad,27,23,0.852,3,1,5,one corner only,other cross street not found meeting it today,32.065376,-81.089114,,
-"Gwinnett, E | East Broad to A. C. L. Ry","Gwinnett, E",East Broad,A. C. L. Ry,29,29,1.0,5,3,2,one corner only,other cross street not found meeting it today,32.065376,-81.089114,,
+"Gwinnett, E | East Broad to A. C. L. Ry","Gwinnett, E",East Broad,A. C. L. Ry,29,29,1.0,5,3,2,block drawn from 1916 map,,32.065421,-81.089057,32.065081,-81.087786
 "Gwinnett, E | A. C. L. Ry to end","Gwinnett, E",A. C. L. Ry,end,20,19,0.95,1,0,0,not placed,neither cross street found meeting it today,,,,
-"Gwinnett, E | A. C. L. Ry to Atlantic | Wilson Court Begins","Gwinnett, E",A. C. L. Ry,Atlantic,9,8,0.889,0,0,1,one corner only,other cross street not found meeting it today,32.064582,-81.086107,,
-"Gwinnett, E | Atlantic to Bilbo Canal","Gwinnett, E",Atlantic,Bilbo Canal,34,34,1.0,3,2,5,one corner only,other cross street not found meeting it today,32.064582,-81.086107,,
-"Gwinnett, E | Bilbo Canal to Paulsen","Gwinnett, E",Bilbo Canal,Paulsen,15,15,1.0,1,0,0,one corner only,other cross street not found meeting it today,32.063944,-81.08367,,
+"Gwinnett, E | A. C. L. Ry to Atlantic | Wilson Court Begins","Gwinnett, E",A. C. L. Ry,Atlantic,9,8,0.889,0,0,1,block drawn from 1916 map,,32.065022,-81.087453,32.064596,-81.085997
+"Gwinnett, E | Atlantic to Bilbo Canal","Gwinnett, E",Atlantic,Bilbo Canal,34,34,1.0,3,2,5,block drawn from 1916 map,,32.064596,-81.085997,32.064291,-81.084839
+"Gwinnett, E | Bilbo Canal to Paulsen","Gwinnett, E",Bilbo Canal,Paulsen,15,15,1.0,1,0,0,block drawn from 1916 map,,32.064291,-81.084839,32.06398,-81.083692
 "Gwinnett, E | Paulsen to Harmon","Gwinnett, E",Paulsen,Harmon,21,17,0.81,2,0,0,block drawn,,32.063944,-81.08367,32.063619,-81.082398
 "Gwinnett, E | Harmon to Ott","Gwinnett, E",Harmon,Ott,0,0,,2,0,0,block drawn,,32.063619,-81.082398,32.063336,-81.081209
 "Gwinnett, E | Ott to Waters","Gwinnett, E",Ott,Waters,14,5,0.357,1,0,1,block drawn,,32.063336,-81.081209,32.063048,-81.080014
@@ -842,12 +842,12 @@ Grove | Thirty-third to end,Grove,Thirty-third,end,6,6,1.0,0,0,1,one corner only
 "Gwinnett, W | start to end","Gwinnett, W",start,end,2,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
 "Gwinnett, W | start to Howard | Rooms","Gwinnett, W",start,Howard,54,0,0.0,1,0,0,one corner only,block runs to the start or end of the street,32.067641,-81.09798,,
 "Gwinnett, W | Howard to Barnard","Gwinnett, W",Howard,Barnard,3,0,0.0,0,0,0,block drawn,,32.067641,-81.09798,32.067799,-81.098575
-"Gwinnett, W | Barnard to Tattnall and Jefferson","Gwinnett, W",Barnard,Tattnall and Jefferson,18,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.067799,-81.098575,,
-"Gwinnett, W | Tattnall and Jefferson to Montgomery","Gwinnett, W",Tattnall and Jefferson,Montgomery,13,0,0.0,0,0,1,one corner only,other cross street not found meeting it today,32.068344,-81.100638,,
+"Gwinnett, W | Barnard to Tattnall and Jefferson","Gwinnett, W",Barnard,Tattnall and Jefferson,18,0,0.0,0,0,0,block drawn,,32.067799,-81.098575,32.068049,-81.099522
+"Gwinnett, W | Tattnall and Jefferson to Montgomery","Gwinnett, W",Tattnall and Jefferson,Montgomery,13,0,0.0,0,0,1,block drawn,,32.068049,-81.099522,32.068344,-81.100638
 "Gwinnett, W | Montgomery to West Broad","Gwinnett, W",Montgomery,West Broad,13,0,0.0,0,0,0,block drawn,,32.068344,-81.100638,32.068629,-81.10174
-"Gwinnett, W | West Broad to Burroughs","Gwinnett, W",West Broad,Burroughs,24,23,0.958,5,5,1,block drawn from 1916 map,,32.068642,-81.101741,32.068929,-81.10283
-"Gwinnett, W | Burroughs to Cuyler","Gwinnett, W",Burroughs,Cuyler,25,24,0.96,1,0,3,block drawn from 1916 map,,32.068929,-81.10283,32.069225,-81.103951
-"Gwinnett, W | Cuyler to Magnolia","Gwinnett, W",Cuyler,Magnolia,19,19,1.0,2,2,3,block drawn from 1916 map,,32.069225,-81.103951,32.069481,-81.104881
+"Gwinnett, W | West Broad to Burroughs","Gwinnett, W",West Broad,Burroughs,24,23,0.958,5,5,1,block drawn from 1916 map,,32.068637,-81.101711,32.068917,-81.102788
+"Gwinnett, W | Burroughs to Cuyler","Gwinnett, W",Burroughs,Cuyler,25,24,0.96,1,0,3,block drawn from 1916 map,,32.068917,-81.102788,32.069204,-81.103885
+"Gwinnett, W | Cuyler to Magnolia","Gwinnett, W",Cuyler,Magnolia,19,19,1.0,2,2,3,block drawn from 1916 map,,32.069204,-81.103885,32.069472,-81.104865
 "Gwinnett, W | Magnolia to West Boundary","Gwinnett, W",Magnolia,West Boundary,37,35,0.946,3,2,2,one corner only,other cross street not found meeting it today,32.070112,-81.107733,,
 "Gwinnett, W | West Boundary to end","Gwinnett, W",West Boundary,end,4,4,1.0,0,0,2,one corner only,block runs to the start or end of the street,32.070112,-81.107733,,
 "Gwinnett, W | West Boundary to end | Reppard Begins","Gwinnett, W",West Boundary,end,1,1,1.0,0,0,0,one corner only,block runs to the start or end of the street,32.070112,-81.107733,,
@@ -964,8 +964,8 @@ Henry | start to end,Henry,start,end,1,0,0.0,0,0,0,not placed,neither cross stre
 "Henry, E | Lincoln to Habersham","Henry, E",Lincoln,Habersham,23,0,0.0,0,0,1,block drawn,,32.062364,-81.094507,32.062093,-81.093495
 "Henry, E | Habersham to Price","Henry, E",Habersham,Price,18,0,0.0,1,0,1,block drawn,,32.062093,-81.093495,32.061845,-81.092544
 "Henry, E | Price to East Broad","Henry, E",Price,East Broad,27,27,1.0,1,0,0,block drawn,,32.061845,-81.092544,32.061348,-81.090601
-"Henry, E | East Broad to A. C. L. Ry","Henry, E",East Broad,A. C. L. Ry,16,13,0.812,1,1,2,one corner only,other cross street not found meeting it today,32.061348,-81.090601,,
-"Henry, E | A. C. L. Ry to Atlantic","Henry, E",A. C. L. Ry,Atlantic,37,0,0.0,2,0,0,one corner only,other cross street not found meeting it today,32.060492,-81.087522,,
+"Henry, E | East Broad to A. C. L. Ry","Henry, E",East Broad,A. C. L. Ry,16,13,0.812,1,1,2,block drawn from 1916 map,,32.061306,-81.090626,32.061074,-81.08977
+"Henry, E | A. C. L. Ry to Atlantic","Henry, E",A. C. L. Ry,Atlantic,37,0,0.0,2,0,0,block drawn from 1916 map,,32.061074,-81.08977,32.06047,-81.087547
 "Henry, E | Atlantic to Paulsen","Henry, E",Atlantic,Paulsen,40,0,0.0,2,0,0,block drawn,,32.060492,-81.087522,32.059935,-81.085409
 "Henry, E | Paulsen to Harmon","Henry, E",Paulsen,Harmon,29,0,0.0,0,0,0,block drawn,,32.059935,-81.085409,32.059459,-81.08387
 "Henry, E | Harmon to Ott","Henry, E",Harmon,Ott,16,0,0.0,1,0,1,block drawn,,32.059459,-81.08387,32.059176,-81.082766
@@ -983,9 +983,9 @@ Henry | start to end,Henry,start,end,1,0,0.0,0,0,0,not placed,neither cross stre
 "Henry, W | Jefferson to Montgomery","Henry, W",Jefferson,Montgomery,18,13,0.722,0,0,2,block drawn,,32.064124,-81.101213,32.064375,-81.102155
 "Henry, W | Montgomery to WestBroad","Henry, W",Montgomery,WestBroad,19,16,0.842,0,0,0,block drawn,,32.064375,-81.102155,32.064619,-81.103098
 "Henry, W | WestBroad to Burroughs","Henry, W",WestBroad,Burroughs,26,24,0.923,2,2,1,one corner only,other cross street not found meeting it today,32.064619,-81.103098,,
-"Henry, W | Burroughs to Cuyler","Henry, W",Burroughs,Cuyler,10,9,0.9,1,1,0,not placed,neither cross street found meeting it today,,,,
-"Henry, W | Cuyler to end","Henry, W",Cuyler,end,12,11,0.917,0,0,0,not placed,neither cross street found meeting it today,,,,
-"Henry, W | Cuyler to end | West of Springfield Canal","Henry, W",Cuyler,end,4,4,1.0,0,0,0,not placed,neither cross street found meeting it today,,,,
+"Henry, W | Burroughs to Cuyler","Henry, W",Burroughs,Cuyler,10,9,0.9,1,1,0,block drawn from 1916 map,,32.064847,-81.104238,32.065124,-81.105322
+"Henry, W | Cuyler to end","Henry, W",Cuyler,end,12,11,0.917,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.065124,-81.105322,,
+"Henry, W | Cuyler to end | West of Springfield Canal","Henry, W",Cuyler,end,4,4,1.0,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.065124,-81.105322,,
 Henry Avenue | start to Virginia Avenue,Henry Avenue,start,Virginia Avenue,2,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.05457,-81.064967,,
 Henry Avenue | Virginia Avenue to end,Henry Avenue,Virginia Avenue,end,3,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.05457,-81.064967,,
 Herndon | start to end,Herndon,start,end,23,21,0.913,1,1,1,not placed,street name not found today,,,,
@@ -1015,15 +1015,15 @@ Howard | Gwinnett to end | South of Thirty-eighth,Howard,Gwinnett,end,4,4,1.0,0,
 "Hull, E | Houston to East Broad","Hull, E",Houston,East Broad,8,8,1.0,0,0,2,block drawn,,32.074462,-81.086783,32.074214,-81.085844
 "Hull, E | East Broad to Arnold","Hull, E",East Broad,Arnold,5,4,0.8,0,0,0,block drawn from 1916 map,,32.074096,-81.085793,32.073635,-81.08422
 "Hull, E | Arnold to Randolph","Hull, E",Arnold,Randolph,3,3,1.0,0,0,0,block drawn from 1916 map,,32.073635,-81.08422,32.073464,-81.083638
-"Hull, E | Randolph to McAlister","Hull, E",Randolph,McAlister,28,28,1.0,0,0,3,one corner only,other cross street not found meeting it today (1916 map),32.073464,-81.083638,,
-"Hull, E | McAlister to end","Hull, E",McAlister,end,22,22,1.0,1,1,5,not placed,neither cross street found meeting it today,,,,
+"Hull, E | Randolph to McAlister","Hull, E",Randolph,McAlister,28,28,1.0,0,0,3,block drawn from 1916 map,,32.073464,-81.083638,32.073112,-81.082439
+"Hull, E | McAlister to end","Hull, E",McAlister,end,22,22,1.0,1,1,5,one corner only,block runs to the start or end of the street (1916 map),32.073112,-81.082439,,
 "Hull, W | start to Whitaker","Hull, W",start,Whitaker,14,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.076385,-81.094136,,
 "Hull, W | Whitaker to Barnard","Hull, W",Whitaker,Barnard,10,0,0.0,1,0,0,block drawn,,32.076385,-81.094136,32.076646,-81.095141
 "Hull, W | Barnard to Jefferson","Hull, W",Barnard,Jefferson,4,0,0.0,1,0,0,block drawn,,32.076781,-81.09565,32.076955,-81.096318
 "Hull, W | Jefferson to Montgomery","Hull, W",Jefferson,Montgomery,7,1,0.143,0,0,2,one corner only,other cross street not found meeting it today,32.076955,-81.096318,,
-"Hull, W | Montgomery to West Broad","Hull, W",Montgomery,West Broad,8,1,0.125,2,0,1,not placed,neither cross street found meeting it today,,,,
-"Hull, W | West Broad to Farm","Hull, W",West Broad,Farm,25,21,0.84,5,1,2,not placed,neither cross street found meeting it today,,,,
-"Hull, W | Farm to end","Hull, W",Farm,end,11,11,1.0,2,0,0,not placed,neither cross street found meeting it today,,,,
+"Hull, W | Montgomery to West Broad","Hull, W",Montgomery,West Broad,8,1,0.125,2,0,1,one corner only,other cross street not found meeting it today (1916 map),32.077572,-81.098402,,
+"Hull, W | West Broad to Farm","Hull, W",West Broad,Farm,25,21,0.84,5,1,2,block drawn from 1916 map,,32.077572,-81.098402,32.078326,-81.101189
+"Hull, W | Farm to end","Hull, W",Farm,end,11,11,1.0,2,0,0,one corner only,block runs to the start or end of the street (1916 map),32.078326,-81.101189,,
 Hull Courtn | start to end,Hull Courtn,start,end,2,0,0.0,0,0,0,not placed,street name not found today,,,,
 Hull Court | start to end,Hull Court,start,end,2,0,0.0,0,0,0,not placed,street name not found today,,,,
 "Huntingdon, E | start to Abercorn","Huntingdon, E",start,Abercorn,1,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.068642,-81.093335,,
@@ -1059,8 +1059,8 @@ Jackson | McAllister to end,Jackson,McAllister,end,8,8,1.0,0,0,5,one corner only
 "Jefferson, S | State to President","Jefferson, S",State,President,1,0,0.0,0,0,1,block drawn,,32.07915,-81.095573,32.078775,-81.095711
 "Jefferson, S | President to York","Jefferson, S",President,York,1,0,0.0,1,0,0,block drawn,,32.078775,-81.095711,32.078606,-81.095773
 "Jefferson, S | York to Oglethorpe","Jefferson, S",York,Oglethorpe,13,1,0.077,3,0,1,block drawn,,32.078606,-81.095773,32.077762,-81.096083
-"Jefferson, S | Oglethorpe to Hull and McDonough","Jefferson, S",Oglethorpe,Hull and McDonough,8,0,0.0,4,0,2,one corner only,other cross street not found meeting it today,32.077762,-81.096083,,
-"Jefferson, S | Hull and McDonough to Perry","Jefferson, S",Hull and McDonough,Perry,6,0,0.0,0,0,1,not placed,neither cross street found meeting it today,,,,
+"Jefferson, S | Oglethorpe to Hull and McDonough","Jefferson, S",Oglethorpe,Hull and McDonough,8,0,0.0,4,0,2,block drawn,,32.077762,-81.096083,32.076972,-81.096379
+"Jefferson, S | Hull and McDonough to Perry","Jefferson, S",Hull and McDonough,Perry,6,0,0.0,0,0,1,one corner only,other cross street not found meeting it today,32.076972,-81.096379,,
 "Jefferson, S | Perry to Liberty","Jefferson, S",Perry,Liberty,6,2,0.333,0,0,0,one corner only,other cross street not found meeting it today,32.075541,-81.096937,,
 "Jefferson, S | Liberty to Harris","Jefferson, S",Liberty,Harris,10,2,0.2,2,0,1,block drawn,,32.075541,-81.096937,32.074729,-81.097268
 "Jefferson, S | Harris to Charlton","Jefferson, S",Harris,Charlton,2,1,0.5,0,0,2,block drawn,,32.074729,-81.097268,32.074155,-81.09749
@@ -1128,25 +1128,25 @@ Lavinia | Florence to end | Harden Begins,Lavinia,Florence,end,4,4,1.0,0,0,0,not
 "Liberty, E | Price to Houston","Liberty, E",Price,Houston,12,11,0.917,1,0,0,block drawn,,32.073339,-81.08826,32.073092,-81.087321
 "Liberty, E | Houston to East Broad","Liberty, E",Houston,East Broad,5,0,0.0,3,0,0,block drawn,,32.073092,-81.087321,32.072806,-81.086322
 "Liberty, E | East Broad to East Boundary","Liberty, E",East Broad,East Boundary,5,3,0.6,0,0,1,one corner only,other cross street not found meeting it today,32.072806,-81.086322,,
-"Liberty, E | East Boundary to Reynolds","Liberty, E",East Boundary,Reynolds,5,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
-"Liberty, E | Reynolds to Arnold and Wheaton","Liberty, E",Reynolds,Arnold and Wheaton,8,2,0.25,3,1,0,not placed,neither cross street found meeting it today,,,,
-"Liberty, E | Arnold and Wheaton to end","Liberty, E",Arnold and Wheaton,end,2,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
-"Liberty, E | Arnold and Wheaton to end | East of Forest","Liberty, E",Arnold and Wheaton,end,6,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
+"Liberty, E | East Boundary to Reynolds","Liberty, E",East Boundary,Reynolds,5,0,0.0,0,0,0,one corner only,other cross street not found meeting it today (1916 map),32.072519,-81.085202,,
+"Liberty, E | Reynolds to Arnold and Wheaton","Liberty, E",Reynolds,Arnold and Wheaton,8,2,0.25,3,1,0,one corner only,other cross street not found meeting it today,32.072249,-81.084133,,
+"Liberty, E | Arnold and Wheaton to end","Liberty, E",Arnold and Wheaton,end,2,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.072249,-81.084133,,
+"Liberty, E | Arnold and Wheaton to end | East of Forest","Liberty, E",Arnold and Wheaton,end,6,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.072249,-81.084133,,
 "Liberty, W | start to Whitaker","Liberty, W",start,Whitaker,25,1,0.04,4,0,0,one corner only,block runs to the start or end of the street,32.074999,-81.09465,,
 "Liberty, W | Whitaker to Barnard","Liberty, W",Whitaker,Barnard,23,0,0.0,3,0,1,block drawn,,32.074999,-81.09465,32.07526,-81.095784
 "Liberty, W | Barnard to end","Liberty, W",Barnard,end,15,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.07526,-81.095784,,
 "Liberty, W | Barnard to Jefferson | Tattnall Begins","Liberty, W",Barnard,Jefferson,8,0,0.0,1,0,3,block drawn,,32.07526,-81.095784,32.075584,-81.097009
 "Liberty, W | Jefferson to Montgomery","Liberty, W",Jefferson,Montgomery,11,0,0.0,10,1,0,block drawn,,32.075584,-81.097009,32.075637,-81.097941
 "Liberty, W | Montgomery to end","Liberty, W",Montgomery,end,15,0,0.0,2,0,1,one corner only,block runs to the start or end of the street,32.075637,-81.097941,,
-Lincoln | start to Bryan and St Julian,Lincoln,start,Bryan and St Julian,1,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
-Lincoln | Bryan and St Julian to Congress,Lincoln,Bryan and St Julian,Congress,2,0,0.0,0,0,1,one corner only,other cross street not found meeting it today,32.078739,-81.088298,,
+Lincoln | start to Bryan and St Julian,Lincoln,start,Bryan and St Julian,1,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.079191,-81.088131,,
+Lincoln | Bryan and St Julian to Congress,Lincoln,Bryan and St Julian,Congress,2,0,0.0,0,0,1,block drawn,,32.079191,-81.088131,32.078739,-81.088298
 Lincoln | Congress to Broughton,Lincoln,Congress,Broughton,7,0,0.0,0,0,0,block drawn,,32.078739,-81.088298,32.078056,-81.088551
 Lincoln | Broughton to York,Lincoln,Broughton,York,21,1,0.048,0,0,1,block drawn,,32.078056,-81.088551,32.07676,-81.089028
 Lincoln | York to Oglethorpe,Lincoln,York,Oglethorpe,17,0,0.0,0,0,1,block drawn,,32.07676,-81.089028,32.076047,-81.08929
 Lincoln | Oglethorpe to Liberty,Lincoln,Oglethorpe,Liberty,8,0,0.0,1,0,0,block drawn,,32.076047,-81.08929,32.073803,-81.090143
 Lincoln | Liberty to Hands,Lincoln,Liberty,Hands,4,0,0.0,0,0,2,one corner only,other cross street not found meeting it today,32.073803,-81.090143,,
-Lincoln | Hands to Macon and Charlton,Lincoln,Hands,Macon and Charlton,3,1,0.333,0,0,0,not placed,neither cross street found meeting it today,,,,
-Lincoln | Macon and Charlton to Jones,Lincoln,Macon and Charlton,Jones,4,0,0.0,1,0,0,one corner only,other cross street not found meeting it today,32.071554,-81.090985,,
+Lincoln | Hands to Macon and Charlton,Lincoln,Hands,Macon and Charlton,3,1,0.333,0,0,0,one corner only,other cross street not found meeting it today,32.072513,-81.090625,,
+Lincoln | Macon and Charlton to Jones,Lincoln,Macon and Charlton,Jones,4,0,0.0,1,0,0,block drawn,,32.072513,-81.090625,32.071554,-81.090985
 Lincoln | Jones to Taylor,Lincoln,Jones,Taylor,1,0,0.0,1,0,0,block drawn,,32.071554,-81.090985,32.070798,-81.091268
 Lincoln | Taylor to Gordon,Lincoln,Taylor,Gordon,1,0,0.0,0,0,0,block drawn,,32.070798,-81.091268,32.070126,-81.09152
 Lincoln | Gordon to Gaston,Lincoln,Gordon,Gaston,8,1,0.125,0,0,0,block drawn,,32.070126,-81.09152,32.069324,-81.091821
@@ -1176,8 +1176,8 @@ Lorch | start to end,Lorch,start,end,21,21,1.0,0,0,0,block drawn from 1916 map,w
 "Lumber, S | Olive to Bryan","Lumber, S",Olive,Bryan,7,7,1.0,0,0,1,block drawn from 1916 map,,32.083054,-81.100283,32.082612,-81.100463
 "Lumber, S | Bryan to Congress","Lumber, S",Bryan,Congress,8,8,1.0,1,1,1,block drawn from 1916 map,,32.082612,-81.100463,32.082068,-81.100691
 "Lumber, S | Congress to Broughton","Lumber, S",Congress,Broughton,17,16,0.941,1,1,1,block drawn from 1916 map,,32.082068,-81.100691,32.081224,-81.101033
-"Lumber, S | Broughton to York","Lumber, S",Broughton,York,15,15,1.0,1,0,1,one corner only,other cross street not found meeting it today (1916 map),32.081224,-81.101033,,
-"Lumber, S | York to Oglethorpe","Lumber, S",York,Oglethorpe,6,6,1.0,0,0,0,one corner only,other cross street not found meeting it today (1916 map),32.079421,-81.101737,,
+"Lumber, S | Broughton to York","Lumber, S",Broughton,York,15,15,1.0,1,0,1,block drawn from 1916 map,,32.081224,-81.101033,32.080078,-81.101481
+"Lumber, S | York to Oglethorpe","Lumber, S",York,Oglethorpe,6,6,1.0,0,0,0,block drawn from 1916 map,,32.080078,-81.101481,32.079421,-81.101737
 "Lumber, S | Oglethorpe to C of G Yards","Lumber, S",Oglethorpe,C of G Yards,18,15,0.833,0,0,1,one corner only,other cross street not found meeting it today (1916 map),32.079421,-81.101737,,
 "Lumber, S | C of G Yards to Berrien","Lumber, S",C of G Yards,Berrien,7,5,0.714,1,0,1,one corner only,other cross street not found meeting it today (1916 map),32.074425,-81.103574,,
 "Lumber, S | Berrien to Walker","Lumber, S",Berrien,Walker,8,7,0.875,0,0,2,block drawn from 1916 map,,32.074425,-81.103574,32.073871,-81.10379
@@ -1210,17 +1210,17 @@ Magnolia | start to Oak,Magnolia,start,Oak,5,5,1.0,1,1,0,not placed,neither cros
 Magnolia | Oak to end,Magnolia,Oak,end,2,2,1.0,0,0,1,not placed,neither cross street found meeting it today,,,,
 Magnolia | Oak to Russell | Roberts Court Begins,Magnolia,Oak,Russell,4,4,1.0,0,0,2,one corner only,other cross street not found meeting it today (1916 map),32.070051,-81.104632,,
 Magnolia | Russell to Gwinnett,Magnolia,Russell,Gwinnett,11,11,1.0,0,0,1,block drawn from 1916 map,,32.070051,-81.104632,32.069487,-81.104902
-Magnolia | Gwinnett to Bolton,Magnolia,Gwinnett,Bolton,18,18,1.0,0,0,1,block drawn from 1916 map,,32.069487,-81.104902,32.068702,-81.105268
-Magnolia | Bolton to Waldburg,Magnolia,Bolton,Waldburg,3,3,1.0,0,0,0,block drawn from 1916 map,,32.068702,-81.105268,32.067918,-81.105563
-Magnolia | Waldburg to Duffy,Magnolia,Waldburg,Duffy,2,1,0.5,2,0,0,block drawn from 1916 map,,32.067918,-81.105563,32.066361,-81.106148
+Magnolia | Gwinnett to Bolton,Magnolia,Gwinnett,Bolton,18,18,1.0,0,0,1,block drawn from 1916 map,,32.069487,-81.104902,32.068691,-81.105272
+Magnolia | Bolton to Waldburg,Magnolia,Bolton,Waldburg,3,3,1.0,0,0,0,block drawn from 1916 map,,32.068691,-81.105272,32.067905,-81.105568
+Magnolia | Waldburg to Duffy,Magnolia,Waldburg,Duffy,2,1,0.5,2,0,0,block drawn from 1916 map,,32.067905,-81.105568,32.066361,-81.106148
 Magnolia | Duffy to Henry,Magnolia,Duffy,Henry,2,2,1.0,0,0,0,one corner only,other cross street not found meeting it today (1916 map),32.066361,-81.106148,,
 Magnolia | Henry to end,Magnolia,Henry,end,1,1,1.0,0,0,0,not placed,neither cross street found meeting it today,,,,
 "Maple | start to end | West Savannah, first sou",Maple,start,end,57,55,0.965,2,1,1,block drawn from 1916 map,whole street,32.069936,-81.10352,32.069386,-81.101402
 Mastick | start to Richardson,Mastick,start,Richardson,5,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.062559,-81.073326,,
 Mastick | Richardson to end,Mastick,Richardson,end,6,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.062559,-81.073326,,
 Maupas Avenue | start to Drayton,Maupas Avenue,start,Drayton,18,0,0.0,0,0,1,one corner only,block runs to the start or end of the street,32.05395,-81.100016,,
-Maupas Avenue | Drayton to Abereom and Lincoln,Maupas Avenue,Drayton,Abereom and Lincoln,9,9,1.0,0,0,1,one corner only,other cross street not found meeting it today,32.05395,-81.100016,,
-Maupas Avenue | Abereom and Lincoln to Habersham,Maupas Avenue,Abereom and Lincoln,Habersham,2,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.053053,-81.096782,,
+Maupas Avenue | Drayton to Abereom and Lincoln,Maupas Avenue,Drayton,Abereom and Lincoln,9,9,1.0,0,0,1,block drawn,,32.05395,-81.100016,32.053346,-81.097857
+Maupas Avenue | Abereom and Lincoln to Habersham,Maupas Avenue,Abereom and Lincoln,Habersham,2,0,0.0,0,0,0,block drawn,,32.053346,-81.097857,32.053053,-81.096782
 Maupas Avenue | Habersham to Price,Maupas Avenue,Habersham,Price,11,0,0.0,0,0,0,block drawn,,32.053053,-81.096782,32.052787,-81.095797
 Maupas Avenue | Price to East Broad,Maupas Avenue,Price,East Broad,18,0,0.0,0,0,0,block drawn,,32.052787,-81.095797,32.052265,-81.093867
 Maupas Avenue | East Broad to Reynolds,Maupas Avenue,East Broad,Reynolds,10,0,0.0,0,0,0,block drawn,,32.052265,-81.093867,32.051972,-81.092787
@@ -1232,8 +1232,8 @@ Maupas Avenue | Ott to end,Maupas Avenue,Ott,end,4,0,0.0,0,0,0,one corner only,b
 "Montgomery, N | start to Williamson","Montgomery, N",start,Williamson,6,2,0.333,0,0,1,one corner only,block runs to the start or end of the street,32.082638,-81.095314,,
 "Montgomery, N | Williamson to end","Montgomery, N",Williamson,end,2,2,1.0,0,0,0,one corner only,block runs to the start or end of the street,32.082638,-81.095314,,
 "Montgomery, S | start to Bryan","Montgomery, S",start,Bryan,8,4,0.5,4,1,0,one corner only,block runs to the start or end of the street,32.081357,-81.095784,,
-"Montgomery, S | Bryan to St Julian and Congress","Montgomery, S",Bryan,St Julian and Congress,0,0,,1,1,0,one corner only,other cross street not found meeting it today,32.081357,-81.095784,,
-"Montgomery, S | St Julian and Congress to Broughton","Montgomery, S",St Julian and Congress,Broughton,2,0,0.0,3,0,2,one corner only,other cross street not found meeting it today,32.080089,-81.096285,,
+"Montgomery, S | Bryan to St Julian and Congress","Montgomery, S",Bryan,St Julian and Congress,0,0,,1,1,0,block drawn,,32.081357,-81.095784,32.080928,-81.095975
+"Montgomery, S | St Julian and Congress to Broughton","Montgomery, S",St Julian and Congress,Broughton,2,0,0.0,3,0,2,block drawn,,32.080928,-81.095975,32.080089,-81.096285
 "Montgomery, S | Broughton to President","Montgomery, S",Broughton,President,7,0,0.0,2,0,0,one corner only,other cross street not found meeting it today,32.080089,-81.096285,,
 "Montgomery, S | President to Oglethorpe","Montgomery, S",President,Oglethorpe,10,1,0.1,1,0,2,one corner only,other cross street not found meeting it today,32.078039,-81.09704,,
 "Montgomery, S | Oglethorpe to Hull","Montgomery, S",Oglethorpe,Hull,4,0,0.0,2,0,0,one corner only,other cross street not found meeting it today,32.078039,-81.09704,,
@@ -1271,11 +1271,11 @@ Maupas Avenue | Ott to end,Maupas Avenue,Ott,end,4,0,0.0,0,0,0,one corner only,b
 "Montgomery, S | Fortieth to Forty-first","Montgomery, S",Fortieth,Forty-first,3,0,0.0,1,0,0,block drawn,,32.055755,-81.105316,32.054935,-81.105617
 "Montgomery, S | Forty-first to Forty-second","Montgomery, S",Forty-first,Forty-second,1,0,0.0,1,0,0,block drawn,,32.054935,-81.105617,32.054345,-81.105834
 "Montgomery, S | Forty-second to Best","Montgomery, S",Forty-second,Best,4,0,0.0,0,0,2,one corner only,other cross street not found meeting it today,32.054345,-81.105834,,
-"Montgomery, S | Best to Forty-third and Victory","Montgomery, S",Best,Forty-third and Victory,4,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
-"Montgomery, S | Forty-third and Victory to Forty-eighth","Montgomery, S",Forty-third and Victory,Forty-eighth,9,6,0.667,0,0,2,one corner only,other cross street not found meeting it today,32.049922,-81.107463,,
+"Montgomery, S | Best to Forty-third and Victory","Montgomery, S",Best,Forty-third and Victory,4,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.053694,-81.106052,,
+"Montgomery, S | Forty-third and Victory to Forty-eighth","Montgomery, S",Forty-third and Victory,Forty-eighth,9,6,0.667,0,0,2,block drawn,,32.053694,-81.106052,32.049922,-81.107463
 "Montgomery, S | Forty-eighth to Fifty-second","Montgomery, S",Forty-eighth,Fifty-second,7,6,0.857,0,0,0,block drawn,,32.049922,-81.107463,32.046921,-81.108646
 "Montgomery, S | Fifty-second to end","Montgomery, S",Fifty-second,end,3,0,0.0,2,0,0,one corner only,block runs to the start or end of the street,32.046921,-81.108646,,
-"Montgomery, S | Fifty-second to Fifty-ninth | South of Fifty-eighth","Montgomery, S",Fifty-second,Fifty-ninth,6,0,0.0,0,0,1,not placed,cross streets are more than 600 m apart today,,,,
+"Montgomery, S | Fifty-second to Fifty-ninth | South of Fifty-eighth","Montgomery, S",Fifty-second,Fifty-ninth,6,0,0.0,0,0,1,one corner only,other cross street not found meeting it today (1916 map),32.04705,-81.108515,,
 "Montgomery, S | Fifty-ninth to Sixtieth","Montgomery, S",Fifty-ninth,Sixtieth,1,0,0.0,0,0,0,block drawn,,32.041177,-81.110877,32.040575,-81.111109
 "Montgomery, S | Sixtieth to Sixty-third","Montgomery, S",Sixtieth,Sixty-third,0,0,,1,0,0,one corner only,other cross street not found meeting it today,32.040575,-81.111109,,
 "Montgomery, S | Sixty-third to end","Montgomery, S",Sixty-third,end,1,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
@@ -1298,8 +1298,8 @@ Ogeechee Avenue | Thirty-First to Thirty-Second,Ogeechee Avenue,Thirty-First,Thi
 Ogeechee Avenue | Thirty-Second to end,Ogeechee Avenue,Thirty-Second,end,7,6,0.857,0,0,0,one corner only,block runs to the start or end of the street,32.063342,-81.107202,,
 Ogeechee Avenue | Thirty-Second to Thirty-Fourth | Thirty-third Ends,Ogeechee Avenue,Thirty-Second,Thirty-Fourth,8,5,0.625,1,1,0,block drawn,,32.063342,-81.107202,32.062524,-81.10841
 Ogeechee Avenue | Thirty-Fourth to end,Ogeechee Avenue,Thirty-Fourth,end,14,14,1.0,0,0,0,one corner only,block runs to the start or end of the street,32.062524,-81.10841,,
-Ogeechee Avenue | Thirty-Fourth to Thirtv-Fifth | Center Begins,Ogeechee Avenue,Thirty-Fourth,Thirtv-Fifth,15,4,0.267,3,1,3,one corner only,other cross street not found meeting it today,32.062524,-81.10841,,
-Ogeechee Avenue | Thirtv-Fifth to Thirty-Sixth,Ogeechee Avenue,Thirtv-Fifth,Thirty-Sixth,23,22,0.957,1,1,1,one corner only,other cross street not found meeting it today,32.060708,-81.111074,,
+Ogeechee Avenue | Thirty-Fourth to Thirtv-Fifth | Center Begins,Ogeechee Avenue,Thirty-Fourth,Thirtv-Fifth,15,4,0.267,3,1,3,block drawn,,32.062524,-81.10841,32.061483,-81.109927
+Ogeechee Avenue | Thirtv-Fifth to Thirty-Sixth,Ogeechee Avenue,Thirtv-Fifth,Thirty-Sixth,23,22,0.957,1,1,1,block drawn,,32.061483,-81.109927,32.060708,-81.111074
 Ogeechee Avenue | Thirty-Sixth to Thirty-Seventh,Ogeechee Avenue,Thirty-Sixth,Thirty-Seventh,7,5,0.714,1,1,0,block drawn,,32.060708,-81.111074,32.060217,-81.111776
 Ogeechee Avenue | Thirty-Seventh to Thirty-Eighth,Ogeechee Avenue,Thirty-Seventh,Thirty-Eighth,4,2,0.5,0,0,0,block drawn,,32.060217,-81.111776,32.059677,-81.112558
 Ogeechee Avenue | Thirty-Eighth to Fortieth,Ogeechee Avenue,Thirty-Eighth,Fortieth,7,4,0.571,0,0,0,block drawn,,32.059423,-81.112917,32.058309,-81.114727
@@ -1313,8 +1313,8 @@ Ogeechee Avenue | Fortieth to end,Ogeechee Avenue,Fortieth,end,2,0,0.0,1,0,0,one
 "Oglethorpe Avenue, E | Price to Houston","Oglethorpe Avenue, E",Price,Houston,11,11,1.0,3,1,1,block drawn,,32.075503,-81.087448,32.075251,-81.086504
 "Oglethorpe Avenue, E | Houston to East Broad","Oglethorpe Avenue, E",Houston,East Broad,10,9,0.9,3,0,2,block drawn,,32.075251,-81.086504,32.074962,-81.085481
 "Oglethorpe Avenue, E | East Broad to East Boundary","Oglethorpe Avenue, E",East Broad,East Boundary,0,0,,1,0,0,block drawn from 1916 map,,32.075049,-81.085486,32.074885,-81.084924
-"Oglethorpe Avenue, E | East Boundary to Reynolds","Oglethorpe Avenue, E",East Boundary,Reynolds,6,6,1.0,1,1,0,block drawn from 1916 map,,32.074885,-81.084924,32.074735,-81.084414
-"Oglethorpe Avenue, E | Reynolds to Arnold","Oglethorpe Avenue, E",Reynolds,Arnold,6,6,1.0,0,0,1,block drawn from 1916 map,,32.074735,-81.084414,32.074573,-81.083861
+"Oglethorpe Avenue, E | East Boundary to Reynolds","Oglethorpe Avenue, E",East Boundary,Reynolds,6,6,1.0,1,1,0,block drawn from 1916 map,,32.074885,-81.084924,32.07473,-81.084399
+"Oglethorpe Avenue, E | Reynolds to Arnold","Oglethorpe Avenue, E",Reynolds,Arnold,6,6,1.0,0,0,1,block drawn from 1916 map,,32.07473,-81.084399,32.074573,-81.083861
 "Oglethorpe Avenue, E | Arnold to Randolph","Oglethorpe Avenue, E",Arnold,Randolph,5,5,1.0,0,0,1,block drawn from 1916 map,,32.074573,-81.083861,32.074404,-81.083286
 "Oglethorpe Avenue, E | Randolph to Clifford","Oglethorpe Avenue, E",Randolph,Clifford,6,6,1.0,0,0,1,block drawn from 1916 map,,32.074404,-81.083286,32.074251,-81.082764
 "Oglethorpe Avenue, E | Clifford to McAllister","Oglethorpe Avenue, E",Clifford,McAllister,5,5,1.0,1,1,1,one corner only,other cross street not found meeting it today (1916 map),32.074251,-81.082764,,
@@ -1333,12 +1333,12 @@ Orange | start to Ann,Orange,start,Ann,19,19,1.0,1,0,2,one corner only,block run
 Orange | Ann to end,Orange,Ann,end,14,14,1.0,0,0,2,one corner only,block runs to the start or end of the street,32.080837,-81.098399,,
 Ott | start to Rockefeller,Ott,start,Rockefeller,2,2,1.0,1,1,1,one corner only,block runs to the start or end of the street,32.065576,-81.080256,,
 Ott | Rockefeller to Frank,Ott,Rockefeller,Frank,3,1,0.333,0,0,0,one corner only,other cross street not found meeting it today,32.065576,-81.080256,,
-Ott | Frank to Joe,Ott,Frank,Joe,2,2,1.0,0,0,0,not placed,"one cross street only, and it meets the street twice",,,,
+Ott | Frank to Joe,Ott,Frank,Joe,2,2,1.0,0,0,0,one corner only,other cross street not found meeting it today (1916 map),32.064835,-81.080645,,
 Ott | Joe to Wolf,Ott,Joe,Wolf,6,6,1.0,0,0,3,block drawn,,32.06487,-81.080663,32.063922,-81.081001
 Ott | Wolf to Gwinnett,Ott,Wolf,Gwinnett,2,1,0.5,0,0,0,block drawn,,32.063922,-81.081001,32.063336,-81.081209
 Ott | Gwinnett to Bolton,Ott,Gwinnett,Bolton,4,2,0.5,0,0,0,block drawn,,32.063336,-81.081209,32.062486,-81.081512
-Ott | Bolton to Waldburg and Park,Ott,Bolton,Waldburg and Park,2,0,0.0,1,0,1,one corner only,other cross street not found meeting it today,32.062486,-81.081512,,
-Ott | Waldburg and Park to Dullv,Ott,Waldburg and Park,Dullv,1,0,0.0,0,0,1,not placed,neither cross street found meeting it today,,,,
+Ott | Bolton to Waldburg and Park,Ott,Bolton,Waldburg and Park,2,0,0.0,1,0,1,block drawn,,32.062486,-81.081512,32.061256,-81.081954
+Ott | Waldburg and Park to Dullv,Ott,Waldburg and Park,Dullv,1,0,0.0,0,0,1,one corner only,other cross street not found meeting it today,32.061256,-81.081954,,
 Ott | Dullv to Thirty-second,Ott,Dullv,Thirty-second,5,0,0.0,1,0,0,one corner only,other cross street not found meeting it today,32.056866,-81.083513,,
 Ott | Thirty-second to Thirty-third,Ott,Thirty-second,Thirty-third,3,0,0.0,0,0,0,block drawn,,32.056866,-81.083513,32.056181,-81.083753
 Ott | Thirty-third to Thirty-fourth,Ott,Thirty-third,Thirty-fourth,4,0,0.0,0,0,0,block drawn,,32.056181,-81.083753,32.055506,-81.083994
@@ -1365,9 +1365,9 @@ Papy | start to end,Papy,start,end,4,4,1.0,0,0,0,not placed,neither cross street
 "Park Avenue, W | Barnard to Jefferson","Park Avenue, W",Barnard,Jefferson,30,0,0.0,1,0,1,block drawn,,32.065429,-81.099465,32.065729,-81.100599
 "Park Avenue, W | Jefferson to Montgomery","Park Avenue, W",Jefferson,Montgomery,27,0,0.0,0,0,1,block drawn,,32.065729,-81.100599,32.065981,-81.101553
 "Park Avenue, W | Montgomery to West Broad","Park Avenue, W",Montgomery,West Broad,32,1,0.031,0,0,1,block drawn,,32.065981,-81.101553,32.066231,-81.102508
-"Park Avenue, W | West Broad to Burroughs","Park Avenue, W",West Broad,Burroughs,19,18,0.947,1,0,2,block drawn from 1916 map,,32.066246,-81.102592,32.066544,-81.103722
-"Park Avenue, W | Burroughs to Cuyler","Park Avenue, W",Burroughs,Cuyler,25,24,0.96,2,2,1,block drawn from 1916 map,,32.066544,-81.103722,32.06684,-81.104846
-"Park Avenue, W | Cuyler to Springfield Canal","Park Avenue, W",Cuyler,Springfield Canal,37,37,1.0,1,1,1,one corner only,other cross street not found meeting it today (1916 map),32.06684,-81.104846,,
+"Park Avenue, W | West Broad to Burroughs","Park Avenue, W",West Broad,Burroughs,19,18,0.947,1,0,2,block drawn from 1916 map,,32.066205,-81.102555,32.066503,-81.103686
+"Park Avenue, W | Burroughs to Cuyler","Park Avenue, W",Burroughs,Cuyler,25,24,0.96,2,2,1,block drawn from 1916 map,,32.066503,-81.103686,32.066788,-81.104785
+"Park Avenue, W | Cuyler to Springfield Canal","Park Avenue, W",Cuyler,Springfield Canal,37,37,1.0,1,1,1,one corner only,other cross street not found meeting it today (1916 map),32.066788,-81.104785,,
 "Park Avenue, W | Springfield Canal to Johnson","Park Avenue, W",Springfield Canal,Johnson,9,9,1.0,0,0,2,not placed,neither cross street found meeting it today,,,,
 "Park Avenue, W | Johnson to end","Park Avenue, W",Johnson,end,6,6,1.0,0,0,0,not placed,neither cross street found meeting it today,,,,
 Paulsen | start to Joe,Paulsen,start,Joe,1,1,1.0,0,0,0,one corner only,block runs to the start or end of the street,32.065512,-81.083095,,
@@ -1388,8 +1388,8 @@ Paulsen | Thirty-fifth to end | South of Thirty-eighth,Paulsen,Thirty-fifth,end,
 "Perry, E | Price to Houston","Perry, E",Price,Houston,8,8,1.0,0,0,2,block drawn,,32.074102,-81.087966,32.073858,-81.087035
 "Perry, E | Houston to East Broad","Perry, E",Houston,East Broad,6,6,1.0,0,0,2,block drawn,,32.073858,-81.087035,32.073605,-81.08609
 "Perry, E | East Broad to East Boundary","Perry, E",East Broad,East Boundary,0,0,,1,0,0,block drawn from 1916 map,,32.073467,-81.08603,32.073314,-81.085509
-"Perry, E | East Boundary to Wheaton and Reynolds","Perry, E",East Boundary,Wheaton and Reynolds,2,2,1.0,0,0,2,one corner only,other cross street not found meeting it today (1916 map),32.073314,-81.085509,,
-"Perry, E | Wheaton and Reynolds to Arnold","Perry, E",Wheaton and Reynolds,Arnold,3,3,1.0,0,0,1,one corner only,other cross street not found meeting it today (1916 map),32.073009,-81.084466,,
+"Perry, E | East Boundary to Wheaton and Reynolds","Perry, E",East Boundary,Wheaton and Reynolds,2,2,1.0,0,0,2,block drawn from 1916 map,,32.073314,-81.085509,32.073161,-81.084987
+"Perry, E | Wheaton and Reynolds to Arnold","Perry, E",Wheaton and Reynolds,Arnold,3,3,1.0,0,0,1,block drawn from 1916 map,,32.073161,-81.084987,32.073009,-81.084466
 "Perry, E | Arnold to Randolph","Perry, E",Arnold,Randolph,4,4,1.0,1,1,1,block drawn from 1916 map,,32.073009,-81.084466,32.072836,-81.083876
 "Perry, E | Randolph to McAllister","Perry, E",Randolph,McAllister,20,20,1.0,0,0,3,block drawn from 1916 map,,32.072836,-81.083876,32.072484,-81.082675
 "Perry, E | McAllister to end","Perry, E",McAllister,end,8,8,1.0,1,1,4,one corner only,block runs to the start or end of the street (1916 map),32.072484,-81.082675,,
@@ -1426,8 +1426,8 @@ Price | start to Bryan,Price,start,Bryan,7,0,0.0,0,0,3,one corner only,block run
 Price | Bryan to Congress,Price,Bryan,Congress,1,0,0.0,0,0,0,block drawn,,32.078831,-81.086188,32.078239,-81.08641
 Price | Congress to Broughton,Price,Congress,Broughton,7,2,0.286,0,0,1,block drawn,,32.078239,-81.08641,32.077555,-81.086664
 Price | Broughton to State,Price,Broughton,State,4,0,0.0,0,0,2,block drawn,,32.077555,-81.086664,32.076869,-81.08692
-Price | State to President and York,Price,State,President and York,5,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.076869,-81.08692,,
-Price | President and York to Oglethorpe,Price,President and York,Oglethorpe,8,6,0.75,3,1,2,one corner only,other cross street not found meeting it today,32.07549,-81.087433,,
+Price | State to President and York,Price,State,President and York,5,0,0.0,0,0,0,block drawn,,32.076869,-81.08692,32.076432,-81.087082
+Price | President and York to Oglethorpe,Price,President and York,Oglethorpe,8,6,0.75,3,1,2,block drawn,,32.076432,-81.087082,32.07549,-81.087433
 Price | Oglethorpe to Hull,Price,Oglethorpe,Hull,9,6,0.667,1,1,1,block drawn,,32.07549,-81.087433,32.074715,-81.087735
 Price | Hull to McDonough,Price,Hull,McDonough,1,0,0.0,1,0,0,block drawn,,32.074715,-81.087735,32.074406,-81.087851
 Price | McDonough to Perry,Price,McDonough,Perry,3,0,0.0,0,0,0,block drawn,,32.074406,-81.087851,32.074102,-81.087966
@@ -1471,20 +1471,20 @@ Randolph | Oglethorpe to Jackson,Randolph,Oglethorpe,Jackson,7,4,0.571,1,1,2,blo
 Randolph | Jackson to Hull,Randolph,Jackson,Hull,8,8,1.0,0,0,2,block drawn from 1916 map,,32.073884,-81.083486,32.073467,-81.083645
 Randolph | Hull to Perry,Randolph,Hull,Perry,6,5,0.833,1,1,2,block drawn from 1916 map,,32.073467,-81.083645,32.072832,-81.083887
 Randolph | Perry to A. C. L. Yards,Randolph,Perry,A. C. L. Yards,8,7,0.875,0,0,1,one corner only,other cross street not found meeting it today (1916 map),32.072832,-81.083887,,
-Randolph | A. C. L. Yards to Thirty-first | South of Anderson,Randolph,A. C. L. Yards,Thirty-first,5,4,0.8,0,0,0,not placed,neither cross street found meeting it today,,,,
-Randolph | Thirty-first to Thirty-second,Randolph,Thirty-first,Thirty-second,11,11,1.0,0,0,0,not placed,neither cross street found meeting it today,,,,
-Randolph | Thirty-second to Thirty-third,Randolph,Thirty-second,Thirty-third,13,13,1.0,0,0,1,not placed,neither cross street found meeting it today,,,,
-Randolph | Thirty-third to Tirthy-fourth,Randolph,Thirty-third,Tirthy-fourth,9,9,1.0,1,1,1,not placed,neither cross street found meeting it today,,,,
+Randolph | A. C. L. Yards to Thirty-first | South of Anderson,Randolph,A. C. L. Yards,Thirty-first,5,4,0.8,0,0,0,one corner only,other cross street not found meeting it today (1916 map),32.059223,-81.089082,,
+Randolph | Thirty-first to Thirty-second,Randolph,Thirty-first,Thirty-second,11,11,1.0,0,0,0,block drawn from 1916 map,,32.059223,-81.089082,32.058578,-81.089316
+Randolph | Thirty-second to Thirty-third,Randolph,Thirty-second,Thirty-third,13,13,1.0,0,0,1,block drawn from 1916 map,,32.058578,-81.089316,32.057857,-81.089579
+Randolph | Thirty-third to Tirthy-fourth,Randolph,Thirty-third,Tirthy-fourth,9,9,1.0,1,1,1,one corner only,other cross street not found meeting it today (1916 map),32.057857,-81.089579,,
 Randolph | Tirthy-fourth to end,Randolph,Tirthy-fourth,end,5,5,1.0,0,0,0,not placed,neither cross street found meeting it today,,,,
 Randolph Court | start to end,Randolph Court,start,end,1,0,0.0,0,0,0,not placed,street name not found today,,,,
 Read | start to end,Read,start,end,4,4,1.0,0,0,1,not placed,street name not found today,,,,
 Reid Avenue | start to end,Reid Avenue,start,end,3,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
 Reynolds | start to Broughton,Reynolds,start,Broughton,2,2,1.0,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.076737,-81.083649,,
 Reynolds | Broughton to President,Reynolds,Broughton,President,14,13,0.929,1,0,2,block drawn from 1916 map,,32.076737,-81.083649,32.075621,-81.084074
-Reynolds | President to Oglethorpe,Reynolds,President,Oglethorpe,19,18,0.947,0,0,1,block drawn from 1916 map,,32.075621,-81.084074,32.074806,-81.084384
-Reynolds | Oglethorpe to Jackson,Reynolds,Oglethorpe,Jackson,7,6,0.857,0,0,1,one corner only,other cross street not found meeting it today (1916 map),32.074806,-81.084384,,
-Reynolds | Jackson to Perry,Reynolds,Jackson,Perry,20,19,0.95,1,1,2,not placed,neither cross street found meeting it today,,,,
-Reynolds | Perry to Wheaton,Reynolds,Perry,Wheaton,1,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
+Reynolds | President to Oglethorpe,Reynolds,President,Oglethorpe,19,18,0.947,0,0,1,block drawn from 1916 map,,32.075621,-81.084074,32.074724,-81.084401
+Reynolds | Oglethorpe to Jackson,Reynolds,Oglethorpe,Jackson,7,6,0.857,0,0,1,one corner only,other cross street not found meeting it today (1916 map),32.074724,-81.084401,,
+Reynolds | Jackson to Perry,Reynolds,Jackson,Perry,20,19,0.95,1,1,2,one corner only,other cross street not found meeting it today (1916 map),32.073153,-81.084985,,
+Reynolds | Perry to Wheaton,Reynolds,Perry,Wheaton,1,0,0.0,0,0,0,one corner only,other cross street not found meeting it today (1916 map),32.073153,-81.084985,,
 Reynolds | Wheaton to A. C. L. Yards,Reynolds,Wheaton,A. C. L. Yards,0,0,,0,0,1,not placed,neither cross street found meeting it today,,,,
 Reynolds | A. C. L. Yards to Thirty-first,Reynolds,A. C. L. Yards,Thirty-first,8,7,0.875,0,0,1,one corner only,other cross street not found meeting it today,32.059454,-81.089936,,
 Reynolds | Thirty-first to Thirty-second,Reynolds,Thirty-first,Thirty-second,13,13,1.0,1,1,2,block drawn,,32.059454,-81.089936,32.058776,-81.090235
@@ -1493,8 +1493,8 @@ Reynolds | Thirty-third to Thirty-fourth,Reynolds,Thirty-third,Thirty-fourth,7,6
 Reynolds | Thirty-fourth to Thirty-fifth,Reynolds,Thirty-fourth,Thirty-fifth,10,9,0.9,0,0,0,block drawn,,32.057435,-81.090767,32.056722,-81.091044
 Reynolds | Thirty-fifth to Thirty-sixth,Reynolds,Thirty-fifth,Thirty-sixth,6,5,0.833,0,0,0,block drawn,,32.056722,-81.091044,32.05604,-81.091321
 Reynolds | Thirty-sixth to end,Reynolds,Thirty-sixth,end,7,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.05604,-81.091321,,
-Reynolds | Thirty-sixth to Fortieth and Maupas | South of Thirty-ninth,Reynolds,Thirty-sixth,Fortieth and Maupas,2,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.05604,-81.091321,,
-Reynolds | Fortieth and Maupas to end,Reynolds,Fortieth and Maupas,end,1,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
+Reynolds | Thirty-sixth to Fortieth and Maupas | South of Thirty-ninth,Reynolds,Thirty-sixth,Fortieth and Maupas,2,0,0.0,0,0,0,block drawn,,32.05604,-81.091321,32.052274,-81.092672
+Reynolds | Fortieth and Maupas to end,Reynolds,Fortieth and Maupas,end,1,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.052274,-81.092672,,
 Reynolds Court | start to end,Reynolds Court,start,end,1,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
 "River, E | start to end","River, E",start,end,4,0,0.0,0,0,3,not placed,neither cross street found meeting it today,,,,
 "River, E | start to end | Drayton North Ends","River, E",start,end,0,0,,0,0,1,not placed,neither cross street found meeting it today,,,,
@@ -1509,16 +1509,16 @@ Reynolds Court | start to end,Reynolds Court,start,end,1,0,0.0,0,0,0,not placed,
 "River, W | start to end | Montgomery North Ends","River, W",start,end,1,0,0.0,1,0,2,not placed,neither cross street found meeting it today,,,,
 "River, W | start to end | Wrest Broad North Ends","River, W",start,end,1,0,0.0,3,0,0,not placed,neither cross street found meeting it today,,,,
 "River, W | start to end | Farm North Ends","River, W",start,end,3,0,0.0,3,0,1,not placed,neither cross street found meeting it today,,,,
-Roberts | start to Gaston,Roberts,start,Gaston,15,14,0.933,0,0,1,not placed,neither cross street found meeting it today,,,,
-Roberts | Gaston to end,Roberts,Gaston,end,8,8,1.0,0,0,1,not placed,neither cross street found meeting it today,,,,
-Roberts | Gaston to Huntingdon | Roberts Court Ends,Roberts,Gaston,Huntingdon,18,18,1.0,0,0,1,not placed,neither cross street found meeting it today,,,,
-Roberts | Huntingdon to Magnolia,Roberts,Huntingdon,Magnolia,3,2,0.667,0,0,1,not placed,neither cross street found meeting it today,,,,
-Roberts | Magnolia to end,Roberts,Magnolia,end,20,20,1.0,0,0,1,not placed,neither cross street found meeting it today,,,,
+Roberts | start to Gaston,Roberts,start,Gaston,15,14,0.933,0,0,1,one corner only,block runs to the start or end of the street (1916 map),32.072012,-81.101852,,
+Roberts | Gaston to end,Roberts,Gaston,end,8,8,1.0,0,0,1,one corner only,block runs to the start or end of the street (1916 map),32.072012,-81.101852,,
+Roberts | Gaston to Huntingdon | Roberts Court Ends,Roberts,Gaston,Huntingdon,18,18,1.0,0,0,1,one corner only,other cross street not found meeting it today (1916 map),32.072012,-81.101852,,
+Roberts | Huntingdon to Magnolia,Roberts,Huntingdon,Magnolia,3,2,0.667,0,0,1,one corner only,other cross street not found meeting it today (1916 map),32.071121,-81.104116,,
+Roberts | Magnolia to end,Roberts,Magnolia,end,20,20,1.0,0,0,1,one corner only,block runs to the start or end of the street (1916 map),32.071121,-81.104116,,
 Roswell | start to end,Roswell,start,end,2,0,0.0,0,0,0,not placed,street name not found today,,,,
-St. Gaul | start to Congress,St. Gaul,start,Congress,2,2,1.0,0,0,0,not placed,street name not found today,,,,
-St. Gaul | Congress to Orange,St. Gaul,Congress,Orange,2,2,1.0,0,0,0,not placed,street name not found today,,,,
-St. Gaul | Orange to Broughton,St. Gaul,Orange,Broughton,2,2,1.0,0,0,1,one corner only,other cross street not found meeting it today (1916 map),32.080684,-81.099282,,
-St. Gaul | Broughton to end,St. Gaul,Broughton,end,18,18,1.0,0,0,1,one corner only,block runs to the start or end of the street (1916 map),32.080684,-81.099282,,
+St. Gaul | start to Congress,St. Gaul,start,Congress,2,2,1.0,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.081493,-81.098999,,
+St. Gaul | Congress to Orange,St. Gaul,Congress,Orange,2,2,1.0,0,0,0,block drawn from 1916 map,,32.081493,-81.098999,32.08115,-81.099118
+St. Gaul | Orange to Broughton,St. Gaul,Orange,Broughton,2,2,1.0,0,0,1,block drawn from 1916 map,,32.08115,-81.099118,32.08074,-81.099261
+St. Gaul | Broughton to end,St. Gaul,Broughton,end,18,18,1.0,0,0,1,one corner only,block runs to the start or end of the street (1916 map),32.08074,-81.099261,,
 "St. Julian, E | start to Drayton","St. Julian, E",start,Drayton,0,0,,1,0,0,one corner only,block runs to the start or end of the street,32.079642,-81.09046,,
 "St. Julian, E | Drayton to Abercorn","St. Julian, E",Drayton,Abercorn,2,1,0.5,2,0,1,block drawn,,32.079642,-81.09046,32.079456,-81.089753
 "St. Julian, E | Abercorn to Lincoln","St. Julian, E",Abercorn,Lincoln,11,1,0.091,0,0,0,block drawn,,32.0792,-81.088907,32.079022,-81.088242
@@ -1612,14 +1612,14 @@ Tattnall | Hall to end,Tattnall,Hall,end,5,0,0.0,0,0,0,one corner only,block run
 "Thirty-Eighth, W | Jefferson to Montgomery","Thirty-Eighth, W",Jefferson,Montgomery,11,0,0.0,0,0,0,block drawn,,32.057128,-81.103757,32.05738,-81.104713
 "Thirty-Eighth, W | Montgomery to West Broad","Thirty-Eighth, W",Montgomery,West Broad,7,0,0.0,0,0,0,block drawn,,32.05738,-81.104713,32.057645,-81.105731
 "Thirty-Eighth, W | West Broad to Burroughs","Thirty-Eighth, W",West Broad,Burroughs,28,0,0.0,0,0,0,block drawn,,32.057645,-81.105731,32.057959,-81.106901
-"Thirty-Eighth, W | Burroughs to Florence","Thirty-Eighth, W",Burroughs,Florence,27,0,0.0,0,0,0,block drawn from 1916 map,,32.05796,-81.106896,32.058521,-81.109024
+"Thirty-Eighth, W | Burroughs to Florence","Thirty-Eighth, W",Burroughs,Florence,27,0,0.0,0,0,0,block drawn from 1916 map,,32.057951,-81.10684,32.058521,-81.109024
 "Thirty-Eighth, W | Florence to Harden","Thirty-Eighth, W",Florence,Harden,9,8,0.889,0,0,0,block drawn from 1916 map,,32.058521,-81.109024,32.058679,-81.109625
 "Thirty-Eighth, W | Harden to Bulloch","Thirty-Eighth, W",Harden,Bulloch,8,4,0.5,0,0,1,block drawn,,32.058412,-81.109736,32.058698,-81.110419
 "Thirty-Eighth, W | Bulloch to Ogeechee","Thirty-Eighth, W",Bulloch,Ogeechee,32,29,0.906,0,0,1,block drawn,,32.058698,-81.110419,32.059621,-81.112588
 "Thirty-Eighth, W | Ogeechee to end","Thirty-Eighth, W",Ogeechee,end,5,5,1.0,0,0,0,one corner only,block runs to the start or end of the street,32.059621,-81.112588,,
 "Thirty-Fifth, E | start to Drayton","Thirty-Fifth, E",start,Drayton,1,0,0.0,1,0,0,one corner only,block runs to the start or end of the street,32.058503,-81.098421,,
-"Thirty-Fifth, E | Drayton to Abercorn and Lincoln","Thirty-Fifth, E",Drayton,Abercorn and Lincoln,8,0,0.0,0,0,1,one corner only,other cross street not found meeting it today,32.058503,-81.098421,,
-"Thirty-Fifth, E | Abercorn and Lincoln to Habersham","Thirty-Fifth, E",Abercorn and Lincoln,Habersham,2,0,0.0,0,0,1,one corner only,other cross street not found meeting it today,32.05784,-81.095116,,
+"Thirty-Fifth, E | Drayton to Abercorn and Lincoln","Thirty-Fifth, E",Drayton,Abercorn and Lincoln,8,0,0.0,0,0,1,block drawn,,32.058503,-81.098421,32.058067,-81.096609
+"Thirty-Fifth, E | Abercorn and Lincoln to Habersham","Thirty-Fifth, E",Abercorn and Lincoln,Habersham,2,0,0.0,0,0,1,block drawn,,32.058067,-81.096609,32.05784,-81.095116
 "Thirty-Fifth, E | Habersham to Price","Thirty-Fifth, E",Habersham,Price,14,0,0.0,0,0,0,block drawn,,32.05784,-81.095116,32.057556,-81.094074
 "Thirty-Fifth, E | Price to Plant, A. C. L. and Haines","Thirty-Fifth, E",Price,"Plant, A. C. L. and Haines",7,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.057556,-81.094074,,
 "Thirty-Fifth, E | Plant, A. C. L. and Haines to East Broad","Thirty-Fifth, E","Plant, A. C. L. and Haines",East Broad,10,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.057023,-81.092142,,
@@ -1645,16 +1645,16 @@ Tattnall | Hall to end,Tattnall,Hall,end,5,0,0.0,0,0,0,one corner only,block run
 "Thirty-First, E | Abercöm to Lincoln","Thirty-First, E",Abercöm,Lincoln,10,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.06081,-81.095034,,
 "Thirty-First, E | Lincoln to Habershaan","Thirty-First, E",Lincoln,Habershaan,16,0,0.0,0,0,3,one corner only,other cross street not found meeting it today,32.06081,-81.095034,,
 "Thirty-First, E | Habershaan to Price","Thirty-First, E",Habershaan,Price,24,2,0.083,1,0,1,one corner only,other cross street not found meeting it today,32.060307,-81.093112,,
-"Thirty-First, E | Price to East Broad and A C L Ry","Thirty-First, E",Price,East Broad and A C L Ry,27,25,0.926,1,1,1,one corner only,other cross street not found meeting it today,32.060307,-81.093112,,
-"Thirty-First, E | East Broad and A C L Ry to Atlantic","Thirty-First, E",East Broad and A C L Ry,Atlantic,1,0,0.0,0,0,1,one corner only,other cross street not found meeting it today,32.058941,-81.088173,,
-"Thirty-First, E | Atlantic to Grove and Paulsen","Thirty-First, E",Atlantic,Grove and Paulsen,3,3,1.0,0,0,0,one corner only,other cross street not found meeting it today,32.058941,-81.088173,,
-"Thirty-First, E | Grove and Paulsen to Harmon","Thirty-First, E",Grove and Paulsen,Harmon,17,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.057869,-81.08437,,
+"Thirty-First, E | Price to East Broad and A C L Ry","Thirty-First, E",Price,East Broad and A C L Ry,27,25,0.926,1,1,1,block drawn,,32.060307,-81.093112,32.059789,-81.091175
+"Thirty-First, E | East Broad and A C L Ry to Atlantic","Thirty-First, E",East Broad and A C L Ry,Atlantic,1,0,0.0,0,0,1,block drawn,,32.059789,-81.091175,32.058941,-81.088173
+"Thirty-First, E | Atlantic to Grove and Paulsen","Thirty-First, E",Atlantic,Grove and Paulsen,3,3,1.0,0,0,0,block drawn,,32.058941,-81.088173,32.058466,-81.086477
+"Thirty-First, E | Grove and Paulsen to Harmon","Thirty-First, E",Grove and Paulsen,Harmon,17,0,0.0,0,0,0,block drawn,,32.058466,-81.086477,32.057869,-81.08437
 "Thirty-First, E | Harmon to Ott","Thirty-First, E",Harmon,Ott,1,0,0.0,0,0,0,block drawn,,32.057869,-81.08437,32.057582,-81.083323
 "Thirty-First, E | Ott to Waters","Thirty-First, E",Ott,Waters,9,0,0.0,0,0,1,block drawn,,32.057582,-81.083323,32.057259,-81.082102
 "Thirty-First, E | Waters to Live Oak","Thirty-First, E",Waters,Live Oak,26,0,0.0,1,0,0,block drawn,,32.057259,-81.082102,32.056807,-81.080282
 "Thirty-First, E | Live Oak to Cedar","Thirty-First, E",Live Oak,Cedar,22,0,0.0,0,0,1,block drawn,,32.056807,-81.080282,32.056314,-81.078401
-"Thirty-First, E | Cedar to Hickory and Ash","Thirty-First, E",Cedar,Hickory and Ash,12,0,0.0,1,0,0,one corner only,other cross street not found meeting it today,32.056314,-81.078401,,
-"Thirty-First, E | Hickory and Ash to end","Thirty-First, E",Hickory and Ash,end,1,1,1.0,0,0,0,not placed,neither cross street found meeting it today,,,,
+"Thirty-First, E | Cedar to Hickory and Ash","Thirty-First, E",Cedar,Hickory and Ash,12,0,0.0,1,0,0,block drawn,,32.056314,-81.078401,32.055838,-81.076556
+"Thirty-First, E | Hickory and Ash to end","Thirty-First, E",Hickory and Ash,end,1,1,1.0,0,0,0,one corner only,block runs to the start or end of the street,32.055838,-81.076556,,
 "Thirty-First, W | start to Whitaker","Thirty-First, W",start,Whitaker,11,0,0.0,3,0,0,one corner only,block runs to the start or end of the street,32.06199,-81.099465,,
 "Thirty-First, W | Whitaker to Barnard","Thirty-First, W",Whitaker,Barnard,21,1,0.048,1,0,1,block drawn,,32.06199,-81.099465,32.062295,-81.100647
 "Thirty-First, W | Barnard to Jefferson","Thirty-First, W",Barnard,Jefferson,25,5,0.2,0,0,0,block drawn,,32.062295,-81.100647,32.062601,-81.101806
@@ -1667,8 +1667,8 @@ Tattnall | Hall to end,Tattnall,Hall,end,5,0,0.0,0,0,0,one corner only,block run
 "Thirty-Fourth, E | Abercorn to Lincoln","Thirty-Fourth, E",Abercorn,Lincoln,5,0,0.0,1,0,0,block drawn,,32.059063,-81.096983,32.058751,-81.095799
 "Thirty-Fourth, E | Lincoln to Habersham","Thirty-Fourth, E",Lincoln,Habersham,9,0,0.0,0,0,0,block drawn,,32.058751,-81.095799,32.05849,-81.09481
 "Thirty-Fourth, E | Habersham to Price","Thirty-Fourth, E",Habersham,Price,9,0,0.0,0,0,0,block drawn,,32.05849,-81.09481,32.058239,-81.09385
-"Thirty-Fourth, E | Price to A C L Ry","Thirty-Fourth, E",Price,A C L Ry,14,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.058239,-81.09385,,
-"Thirty-Fourth, E | A C L Ry to East Broad","Thirty-Fourth, E",A C L Ry,East Broad,4,4,1.0,0,0,0,one corner only,other cross street not found meeting it today,32.057729,-81.091881,,
+"Thirty-Fourth, E | Price to A C L Ry","Thirty-Fourth, E",Price,A C L Ry,14,0,0.0,0,0,0,block drawn from 1916 map,,32.058308,-81.093817,32.057958,-81.092761
+"Thirty-Fourth, E | A C L Ry to East Broad","Thirty-Fourth, E",A C L Ry,East Broad,4,4,1.0,0,0,0,block drawn from 1916 map,,32.057958,-81.092761,32.057731,-81.091923
 "Thirty-Fourth, E | East Broad to Reynolds","Thirty-Fourth, E",East Broad,Reynolds,8,8,1.0,0,0,0,block drawn,,32.057729,-81.091881,32.057445,-81.090794
 "Thirty-Fourth, E | Reynolds to Atlantic","Thirty-Fourth, E",Reynolds,Atlantic,9,2,0.222,0,0,0,block drawn,,32.057445,-81.090794,32.056884,-81.088926
 "Thirty-Fourth, E | Atlantic to end","Thirty-Fourth, E",Atlantic,end,4,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.056884,-81.088926,,
@@ -1712,8 +1712,8 @@ Tattnall | Hall to end,Tattnall,Hall,end,5,0,0.0,0,0,0,one corner only,block run
 "Thirty-Ninth, W | Jefferson to Montgomery","Thirty-Ninth, W",Jefferson,Montgomery,17,0,0.0,0,0,0,block drawn,,32.056306,-81.104028,32.056564,-81.105005
 "Thirty-Ninth, W | Montgomery to West Broad","Thirty-Ninth, W",Montgomery,West Broad,7,0,0.0,0,0,0,block drawn,,32.056564,-81.105005,32.056833,-81.106072
 "Thirty-Ninth, W | West Broad to Burroughs","Thirty-Ninth, W",West Broad,Burroughs,21,0,0.0,2,0,0,block drawn,,32.056833,-81.106072,32.057144,-81.1072
-"Thirty-Ninth, W | Burroughs to Florence","Thirty-Ninth, W",Burroughs,Florence,37,17,0.459,3,1,1,block drawn from 1916 map,,32.057157,-81.107198,32.057721,-81.109337
-"Thirty-Ninth, W | Florence to Harden","Thirty-Ninth, W",Florence,Harden,12,11,0.917,0,0,0,block drawn from 1916 map,,32.057721,-81.109337,32.057876,-81.109927
+"Thirty-Ninth, W | Burroughs to Florence","Thirty-Ninth, W",Burroughs,Florence,37,17,0.459,3,1,1,block drawn from 1916 map,,32.057169,-81.107134,32.05775,-81.109257
+"Thirty-Ninth, W | Florence to Harden","Thirty-Ninth, W",Florence,Harden,12,11,0.917,0,0,0,block drawn from 1916 map,,32.05775,-81.109257,32.057924,-81.10991
 "Thirty-Ninth, W | Harden to Bulloch","Thirty-Ninth, W",Harden,Bulloch,26,25,0.962,0,0,0,block drawn,,32.057868,-81.10994,32.058059,-81.110663
 "Thirty-Ninth, W | Bulloch to Ogeechee","Thirty-Ninth, W",Bulloch,Ogeechee,6,6,1.0,0,0,1,block drawn,,32.058059,-81.110663,32.058927,-81.113593
 "Thirty-Ninth, W | Ogeechee to end","Thirty-Ninth, W",Ogeechee,end,4,2,0.5,0,0,0,one corner only,block runs to the start or end of the street,32.058927,-81.113593,,
@@ -1725,9 +1725,9 @@ Tattnall | Hall to end,Tattnall,Hall,end,5,0,0.0,0,0,0,one corner only,block run
 "Thirty-Second, E | Price to East Broad","Thirty-Second, E",Price,East Broad,19,10,0.526,0,0,1,block drawn,,32.059611,-81.093366,32.059132,-81.091556
 "Thirty-Second, E | East Broad to Reynolds","Thirty-Second, E",East Broad,Reynolds,9,9,1.0,0,0,2,block drawn,,32.059132,-81.091556,32.058776,-81.090235
 "Thirty-Second, E | Reynolds to Randolph","Thirty-Second, E",Reynolds,Randolph,5,5,1.0,0,0,2,one corner only,other cross street not found meeting it today,32.058776,-81.090235,,
-"Thirty-Second, E | Randolph to Atlantic","Thirty-Second, E",Randolph,Atlantic,8,1,0.125,0,0,0,one corner only,other cross street not found meeting it today,32.058273,-81.088417,,
-"Thirty-Second, E | Atlantic to Vine and Paulsen","Thirty-Second, E",Atlantic,Vine and Paulsen,11,0,0.0,0,0,1,one corner only,other cross street not found meeting it today,32.058273,-81.088417,,
-"Thirty-Second, E | Vine and Paulsen to Ott","Thirty-Second, E",Vine and Paulsen,Ott,13,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.056866,-81.083513,,
+"Thirty-Second, E | Randolph to Atlantic","Thirty-Second, E",Randolph,Atlantic,8,1,0.125,0,0,0,block drawn from 1916 map,,32.058575,-81.089318,32.058306,-81.08833
+"Thirty-Second, E | Atlantic to Vine and Paulsen","Thirty-Second, E",Atlantic,Vine and Paulsen,11,0,0.0,0,0,1,block drawn,,32.058273,-81.088417,32.057691,-81.086361
+"Thirty-Second, E | Vine and Paulsen to Ott","Thirty-Second, E",Vine and Paulsen,Ott,13,0,0.0,0,0,0,block drawn,,32.057691,-81.086361,32.056866,-81.083513
 "Thirty-Second, E | Ott to Waters","Thirty-Second, E",Ott,Waters,6,0,0.0,0,0,0,block drawn,,32.056866,-81.083513,32.056563,-81.082347
 "Thirty-Second, E | Waters to Live Oak","Thirty-Second, E",Waters,Live Oak,28,0,0.0,0,0,0,block drawn,,32.056563,-81.082347,32.056075,-81.080542
 "Thirty-Second, E | Live Oak to Cedar","Thirty-Second, E",Live Oak,Cedar,20,0,0.0,0,0,0,block drawn,,32.056075,-81.080542,32.05559,-81.078672
@@ -1743,7 +1743,7 @@ Tattnall | Hall to end,Tattnall,Hall,end,5,0,0.0,0,0,0,one corner only,block run
 "Thirty-Seventh, E | Drayton to Atoercorn","Thirty-Seventh, E",Drayton,Atoercorn,9,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.056832,-81.09897,,
 "Thirty-Seventh, E | Atoercorn to Lincoln","Thirty-Seventh, E",Atoercorn,Lincoln,8,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.056223,-81.096696,,
 "Thirty-Seventh, E | Lincoln to Habersham","Thirty-Seventh, E",Lincoln,Habersham,9,0,0.0,1,0,0,block drawn,,32.056223,-81.096696,32.056001,-81.095702
-"Thirty-Seventh, E | Habersham to A C L Ry","Thirty-Seventh, E",Habersham,A C L Ry,3,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.056001,-81.095702,,
+"Thirty-Seventh, E | Habersham to A C L Ry","Thirty-Seventh, E",Habersham,A C L Ry,3,0,0.0,0,0,0,block drawn from 1916 map,,32.056061,-81.09576,32.055825,-81.094837
 "Thirty-Seventh, E | A C L Ry to Price","Thirty-Seventh, E",A C L Ry,Price,3,0,0.0,0,0,1,one corner only,other cross street not found meeting it today,32.055829,-81.0947,,
 "Thirty-Seventh, E | Price to East Broad","Thirty-Seventh, E",Price,East Broad,34,0,0.0,0,0,0,block drawn,,32.055829,-81.0947,32.055263,-81.092738
 "Thirty-Seventh, E | East Broad to Reynolds","Thirty-Seventh, E",East Broad,Reynolds,11,0,0.0,2,0,1,block drawn,,32.055263,-81.092738,32.054985,-81.091737
@@ -1761,20 +1761,20 @@ Tattnall | Hall to end,Tattnall,Hall,end,5,0,0.0,0,0,0,one corner only,block run
 "Thirty-Seventh, W | Jefferson to Montgomery","Thirty-Seventh, W",Jefferson,Montgomery,9,0,0.0,1,0,1,block drawn,,32.058,-81.103439,32.058237,-81.104381
 "Thirty-Seventh, W | Montgomery to West Broad","Thirty-Seventh, W",Montgomery,West Broad,7,0,0.0,0,0,0,block drawn,,32.058237,-81.104381,32.058509,-81.105364
 "Thirty-Seventh, W | West Broad to Burroughs","Thirty-Seventh, W",West Broad,Burroughs,18,0,0.0,1,0,1,block drawn,,32.058509,-81.105364,32.058822,-81.106569
-"Thirty-Seventh, W | Burroughs to Florence","Thirty-Seventh, W",Burroughs,Florence,35,0,0.0,1,0,0,block drawn from 1916 map,,32.058833,-81.106568,32.059394,-81.108696
+"Thirty-Seventh, W | Burroughs to Florence","Thirty-Seventh, W",Burroughs,Florence,35,0,0.0,1,0,0,block drawn from 1916 map,,32.058814,-81.106521,32.059394,-81.108696
 "Thirty-Seventh, W | Florence to Harden","Thirty-Seventh, W",Florence,Harden,8,6,0.75,0,0,1,block drawn from 1916 map,,32.059394,-81.108696,32.059553,-81.109297
 "Thirty-Seventh, W | Harden to Bulloch","Thirty-Seventh, W",Harden,Bulloch,5,5,1.0,0,0,1,block drawn,,32.059532,-81.109298,32.059749,-81.110066
 "Thirty-Seventh, W | Bulloch to Ogeechee","Thirty-Seventh, W",Bulloch,Ogeechee,18,18,1.0,1,0,1,block drawn,,32.059749,-81.110066,32.060189,-81.111733
 "Thirty-Seventh, W | Ogeechee to end","Thirty-Seventh, W",Ogeechee,end,21,20,0.952,0,0,0,one corner only,block runs to the start or end of the street,32.060189,-81.111733,,
 "Thirty-Sixth, E | start to Drayton","Thirty-Sixth, E",start,Drayton,5,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.057689,-81.098656,,
-"Thirty-Sixth, E | Drayton to Abercorn and Lincoln","Thirty-Sixth, E",Drayton,Abercorn and Lincoln,9,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.057689,-81.098656,,
-"Thirty-Sixth, E | Abercorn and Lincoln to Habersham","Thirty-Sixth, E",Abercorn and Lincoln,Habersham,11,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.056989,-81.095326,,
+"Thirty-Sixth, E | Drayton to Abercorn and Lincoln","Thirty-Sixth, E",Drayton,Abercorn and Lincoln,9,0,0.0,0,0,0,block drawn,,32.057689,-81.098656,32.057256,-81.096921
+"Thirty-Sixth, E | Abercorn and Lincoln to Habersham","Thirty-Sixth, E",Abercorn and Lincoln,Habersham,11,0,0.0,0,0,0,block drawn,,32.057256,-81.096921,32.056989,-81.095326
 "Thirty-Sixth, E | Habersham to Price","Thirty-Sixth, E",Habersham,Price,20,0,0.0,0,0,0,block drawn,,32.056989,-81.095326,32.056851,-81.094303
 "Thirty-Sixth, E | Price to East Broad","Thirty-Sixth, E",Price,East Broad,17,0,0.0,0,0,0,block drawn,,32.056851,-81.094303,32.056342,-81.092393
 "Thirty-Sixth, E | East Broad to Atlantic","Thirty-Sixth, E",East Broad,Atlantic,40,0,0.0,0,0,1,block drawn,,32.056342,-81.092393,32.055513,-81.089427
 "Thirty-Sixth, E | Atlantic to Paulsen","Thirty-Sixth, E",Atlantic,Paulsen,27,0,0.0,1,0,0,block drawn,,32.055513,-81.089427,32.054885,-81.087181
-"Thirty-Sixth, E | Paulsen to Harmon and Ott","Thirty-Sixth, E",Paulsen,Harmon and Ott,7,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.054885,-81.087181,,
-"Thirty-Sixth, E | Harmon and Ott to Waters","Thirty-Sixth, E",Harmon and Ott,Waters,4,1,0.25,0,0,0,one corner only,other cross street not found meeting it today,32.053905,-81.083281,,
+"Thirty-Sixth, E | Paulsen to Harmon and Ott","Thirty-Sixth, E",Paulsen,Harmon and Ott,7,0,0.0,0,0,0,block drawn,,32.054885,-81.087181,32.054298,-81.085083
+"Thirty-Sixth, E | Harmon and Ott to Waters","Thirty-Sixth, E",Harmon and Ott,Waters,4,1,0.25,0,0,0,block drawn,,32.054298,-81.085083,32.053905,-81.083281
 "Thirty-Sixth, E | Waters to Live Oak","Thirty-Sixth, E",Waters,Live Oak,22,0,0.0,0,0,0,block drawn,,32.053905,-81.083281,32.053523,-81.08145
 "Thirty-Sixth, E | Live Oak to Cedar","Thirty-Sixth, E",Live Oak,Cedar,4,0,0.0,0,0,1,block drawn,,32.053523,-81.08145,32.053016,-81.07959
 "Thirty-Sixth, E | Cedar to end","Thirty-Sixth, E",Cedar,end,6,0,0.0,0,0,0,one corner only,block runs to the start or end of the street,32.053016,-81.07959,,
@@ -1785,7 +1785,7 @@ Tattnall | Hall to end,Tattnall,Hall,end,5,0,0.0,0,0,0,one corner only,block run
 "Thirty-Sixth, W | Jefferson to Montgomery","Thirty-Sixth, W",Jefferson,Montgomery,12,0,0.0,0,0,1,block drawn,,32.058847,-81.103124,32.059096,-81.104078
 "Thirty-Sixth, W | Montgomery to West Broad","Thirty-Sixth, W",Montgomery,West Broad,14,0,0.0,0,0,0,block drawn,,32.059096,-81.104078,32.059378,-81.10511
 "Thirty-Sixth, W | West Broad to Burroughs","Thirty-Sixth, W",West Broad,Burroughs,9,1,0.111,0,0,0,block drawn,,32.059378,-81.10511,32.059694,-81.106258
-"Thirty-Sixth, W | Burroughs to Florence","Thirty-Sixth, W",Burroughs,Florence,40,39,0.975,2,2,0,block drawn from 1916 map,,32.059678,-81.106251,32.060239,-81.108378
+"Thirty-Sixth, W | Burroughs to Florence","Thirty-Sixth, W",Burroughs,Florence,40,39,0.975,2,2,0,block drawn from 1916 map,,32.059673,-81.106198,32.060239,-81.108378
 "Thirty-Sixth, W | Florence to Harden","Thirty-Sixth, W",Florence,Harden,10,10,1.0,0,0,0,block drawn from 1916 map,,32.060239,-81.108378,32.060398,-81.10898
 "Thirty-Sixth, W | Harden to Bulloch","Thirty-Sixth, W",Harden,Bulloch,1,1,1.0,1,1,0,block drawn,,32.060398,-81.108991,32.060585,-81.109697
 "Thirty-Sixth, W | Bulloch to Ogeechee","Thirty-Sixth, W",Bulloch,Ogeechee,9,8,0.889,2,2,0,block drawn,,32.060585,-81.109697,32.060689,-81.111139
@@ -1840,8 +1840,8 @@ Union | Lumber to end,Union,Lumber,end,6,6,1.0,0,0,3,not placed,neither cross st
 "Victory Drive, W | Jefferson to Montgomery","Victory Drive, W",Jefferson,Montgomery,11,0,0.0,1,0,0,block drawn,,32.053138,-81.105191,32.053411,-81.106205
 "Victory Drive, W | Montgomery to West Broad","Victory Drive, W",Montgomery,West Broad,2,0,0.0,0,0,0,block drawn,,32.053411,-81.106205,32.053867,-81.107062
 "Victory Drive, W | West Broad to Burroughs","Victory Drive, W",West Broad,Burroughs,13,0,0.0,2,0,1,block drawn,,32.053867,-81.107062,32.054182,-81.108252
-"Victory Drive, W | Burroughs to Florence","Victory Drive, W",Burroughs,Florence,8,0,0.0,0,0,0,one corner only,other cross street not found meeting it today,32.054182,-81.108252,,
-"Victory Drive, W | Florence to Harden","Victory Drive, W",Florence,Harden,13,13,1.0,1,1,0,not placed,neither cross street found meeting it today,,,,
+"Victory Drive, W | Burroughs to Florence","Victory Drive, W",Burroughs,Florence,8,0,0.0,0,0,0,block drawn from 1916 map,,32.054184,-81.108249,32.054746,-81.11031
+"Victory Drive, W | Florence to Harden","Victory Drive, W",Florence,Harden,13,13,1.0,1,1,0,one corner only,other cross street not found meeting it today (1916 map),32.054746,-81.11031,,
 "Victory Drive, W | Harden to Bulloch","Victory Drive, W",Harden,Bulloch,2,2,1.0,0,0,0,one corner only,other cross street not found meeting it today,32.055115,-81.111801,,
 "Victory Drive, W | Bulloch to Stevens","Victory Drive, W",Bulloch,Stevens,18,18,1.0,0,0,2,block drawn,,32.055115,-81.111801,32.055476,-81.113271
 "Victory Drive, W | Stevens to end","Victory Drive, W",Stevens,end,13,12,0.923,0,0,0,one corner only,block runs to the start or end of the street,32.055476,-81.113271,,
@@ -1859,8 +1859,8 @@ Waldburg | start to end,Waldburg,start,end,1,0,0.0,0,0,0,not placed,neither cros
 "Waldburg, E | Lincoln to Habersham","Waldburg, E",Lincoln,Habersham,25,0,0.0,0,0,0,block drawn,,32.06476,-81.093562,32.064506,-81.092601
 "Waldburg, E | Habersham to Price","Waldburg, E",Habersham,Price,23,0,0.0,0,0,1,block drawn,,32.064506,-81.092601,32.064261,-81.09165
 "Waldburg, E | Price to East Broad","Waldburg, E",Price,East Broad,46,0,0.0,0,0,0,block drawn,,32.064261,-81.09165,32.063736,-81.08972
-"Waldburg, E | East Broad to A C L Ry and Atlantic","Waldburg, E",East Broad,A C L Ry and Atlantic,2,1,0.5,0,0,1,one corner only,other cross street not found meeting it today,32.063736,-81.08972,,
-"Waldburg, E | A C L Ry and Atlantic to Paulsen","Waldburg, E",A C L Ry and Atlantic,Paulsen,31,30,0.968,0,0,5,one corner only,other cross street not found meeting it today,32.062299,-81.084249,,
+"Waldburg, E | East Broad to A C L Ry and Atlantic","Waldburg, E",East Broad,A C L Ry and Atlantic,2,1,0.5,0,0,1,block drawn,,32.063736,-81.08972,32.062948,-81.086706
+"Waldburg, E | A C L Ry and Atlantic to Paulsen","Waldburg, E",A C L Ry and Atlantic,Paulsen,31,30,0.968,0,0,5,block drawn,,32.062948,-81.086706,32.062299,-81.084249
 "Waldburg, E | Paulsen to Harmon","Waldburg, E",Paulsen,Harmon,1,1,1.0,1,1,0,block drawn,,32.062299,-81.084249,32.061959,-81.082966
 "Waldburg, E | Harmon to Ott","Waldburg, E",Harmon,Ott,9,0,0.0,0,0,0,block drawn,,32.061959,-81.082966,32.061682,-81.081806
 "Waldburg, E | Ott to Waters","Waldburg, E",Ott,Waters,16,0,0.0,1,0,0,block drawn,,32.061682,-81.081806,32.061491,-81.080613
@@ -1872,9 +1872,9 @@ Waldburg | start to end,Waldburg,start,end,1,0,0.0,0,0,0,not placed,neither cros
 "Waldburg, W | Barnard to Jefferson","Waldburg, W",Barnard,Jefferson,34,0,0.0,1,0,0,block drawn,,32.066211,-81.099159,32.066514,-81.100303
 "Waldburg, W | Jefferson to Montgomery","Waldburg, W",Jefferson,Montgomery,23,0,0.0,0,0,1,block drawn,,32.066514,-81.100303,32.066781,-81.101312
 "Waldburg, W | Montgomery to West Broad","Waldburg, W",Montgomery,West Broad,24,0,0.0,0,0,0,block drawn,,32.066781,-81.101312,32.067013,-81.102191
-"Waldburg, W | West Broad to Burroughs","Waldburg, W",West Broad,Burroughs,24,24,1.0,0,0,1,block drawn from 1916 map,,32.067056,-81.102288,32.067354,-81.103418
-"Waldburg, W | Burroughs to Cuyler","Waldburg, W",Burroughs,Cuyler,29,28,0.966,1,0,0,block drawn from 1916 map,,32.067354,-81.103418,32.06765,-81.104542
-"Waldburg, W | Cuyler to end","Waldburg, W",Cuyler,end,20,20,1.0,0,0,2,one corner only,block runs to the start or end of the street (1916 map),32.06765,-81.104542,,
+"Waldburg, W | West Broad to Burroughs","Waldburg, W",West Broad,Burroughs,24,24,1.0,0,0,1,block drawn from 1916 map,,32.067026,-81.10225,32.067323,-81.103383
+"Waldburg, W | Burroughs to Cuyler","Waldburg, W",Burroughs,Cuyler,29,28,0.966,1,0,0,block drawn from 1916 map,,32.067323,-81.103383,32.067607,-81.104478
+"Waldburg, W | Cuyler to end","Waldburg, W",Cuyler,end,20,20,1.0,0,0,2,one corner only,block runs to the start or end of the street (1916 map),32.067607,-81.104478,,
 Walnut | start to end,Walnut,start,end,17,17,1.0,1,1,2,block drawn from 1916 map,whole street,32.080654,-81.098803,32.079851,-81.099116
 Waring Court | start to end,Waring Court,start,end,1,0,0.0,0,0,0,not placed,street name not found today,,,,
 Washington Avenue | start to end,Washington Avenue,start,end,1,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
@@ -1897,8 +1897,8 @@ Washington Avenue | start to end,Washington Avenue,start,end,1,0,0.0,0,0,0,not p
 "Washington Avenue, W | Burroughs to end","Washington Avenue, W",Burroughs,end,9,9,1.0,0,0,0,not placed,neither cross street found meeting it today,,,,
 Waters Avenue | start to Rockefeller,Waters Avenue,start,Rockefeller,5,4,0.8,1,0,0,not placed,neither cross street found meeting it today,,,,
 Waters Avenue | Rockefeller to Hall,Waters Avenue,Rockefeller,Hall,1,1,1.0,1,1,1,not placed,neither cross street found meeting it today,,,,
-Waters Avenue | Hall to Joe,Waters Avenue,Hall,Joe,3,3,1.0,0,0,0,not placed,neither cross street found meeting it today,,,,
-Waters Avenue | Joe to Gwinnett,Waters Avenue,Joe,Gwinnett,12,11,0.917,0,0,0,one corner only,other cross street not found meeting it today,32.063097,-81.080048,,
+Waters Avenue | Hall to Joe,Waters Avenue,Hall,Joe,3,3,1.0,0,0,0,one corner only,other cross street not found meeting it today (1916 map),32.064499,-81.079396,,
+Waters Avenue | Joe to Gwinnett,Waters Avenue,Joe,Gwinnett,12,11,0.917,0,0,0,block drawn from 1916 map,,32.064499,-81.079396,32.06296,-81.080022
 Waters Avenue | Gwinnett to Bolton,Waters Avenue,Gwinnett,Bolton,16,11,0.688,0,0,1,block drawn,,32.063097,-81.080048,32.062163,-81.080377
 Waters Avenue | Bolton to Waldburg,Waters Avenue,Bolton,Waldburg,5,0,0.0,0,0,0,block drawn,,32.062163,-81.080377,32.061513,-81.080606
 Waters Avenue | Waldburg to Park | Collins Begins,Waters Avenue,Waldburg,Park,7,0,0.0,2,0,0,block drawn,,32.061513,-81.080606,32.060535,-81.08095
@@ -1924,8 +1924,8 @@ Waters Avenue | Forty-ninth to end,Waters Avenue,Forty-ninth,end,3,0,0.0,0,0,0,o
 "Wayne, E | start to end","Wayne, E",start,end,1,0,0.0,0,0,0,not placed,neither cross street found meeting it today,,,,
 "Wayne, W | start to Whitaker","Wayne, W",start,Whitaker,3,0,0.0,1,0,0,one corner only,block runs to the start or end of the street,32.071646,-81.095944,,
 "Wayne, W | Whitaker to Barnard","Wayne, W",Whitaker,Barnard,1,0,0.0,0,0,0,block drawn,,32.071646,-81.095944,32.071827,-81.096629
-"Wayne, W | Barnard to Tattnall and Jefferson","Wayne, W",Barnard,Tattnall and Jefferson,1,0,0.0,0,0,2,not placed,"one cross street only, and it meets the street twice",,,,
-"Wayne, W | Tattnall and Jefferson to Montgomery","Wayne, W",Tattnall and Jefferson,Montgomery,13,13,1.0,3,1,0,one corner only,other cross street not found meeting it today,32.072374,-81.099106,,
+"Wayne, W | Barnard to Tattnall and Jefferson","Wayne, W",Barnard,Tattnall and Jefferson,1,0,0.0,0,0,2,block drawn,,32.072054,-81.097411,32.072109,-81.098045
+"Wayne, W | Tattnall and Jefferson to Montgomery","Wayne, W",Tattnall and Jefferson,Montgomery,13,13,1.0,3,1,0,block drawn,,32.072109,-81.098045,32.072374,-81.099106
 "Wayne, W | Montgomery to end","Wayne, W",Montgomery,end,9,9,1.0,1,1,1,one corner only,block runs to the start or end of the street,32.072374,-81.099106,,
 "West Boundary, N | start to Joachim","West Boundary, N",start,Joachim,7,7,1.0,0,0,0,not placed,neither cross street found meeting it today,,,,
 "West Boundary, N | Joachim to end","West Boundary, N",Joachim,end,14,12,0.857,0,0,4,not placed,neither cross street found meeting it today,,,,
@@ -1937,7 +1937,7 @@ Waters Avenue | Forty-ninth to end,Waters Avenue,Forty-ninth,end,3,0,0.0,0,0,0,o
 "West Boundary, S | Broughton to Oglethorpe","West Boundary, S",Broughton,Oglethorpe,11,10,0.909,0,0,0,block drawn from 1916 map,,32.081415,-81.101739,32.07961,-81.102435
 "West Boundary, S | Oglethorpe to end","West Boundary, S",Oglethorpe,end,22,22,1.0,1,1,0,one corner only,block runs to the start or end of the street,32.07964,-81.102507,,
 "West Boundary, S | Oglethorpe to Railroad | Hull Ends","West Boundary, S",Oglethorpe,Railroad,10,8,0.8,2,0,0,one corner only,other cross street not found meeting it today,32.07964,-81.102507,,
-"West Boundary, S | Railroad to Jones","West Boundary, S",Railroad,Jones,18,17,0.944,0,0,0,one corner only,other cross street not found meeting it today,32.075313,-81.104138,,
+"West Boundary, S | Railroad to Jones","West Boundary, S",Railroad,Jones,18,17,0.944,0,0,0,block drawn from 1916 map,,32.070619,-81.105798,32.07519,-81.104155
 "West Boundary, S | Jones to Berrien","West Boundary, S",Jones,Berrien,3,3,1.0,0,0,1,block drawn,,32.075313,-81.104138,32.074619,-81.104394
 "West Boundary, S | Berrien to Walker","West Boundary, S",Berrien,Walker,9,9,1.0,0,0,3,block drawn from 1916 map,,32.074638,-81.10437,32.074085,-81.104586
 "West Boundary, S | Walker to Cohen","West Boundary, S",Walker,Cohen,9,9,1.0,1,1,1,block drawn from 1916 map,,32.074085,-81.104586,32.073433,-81.104834
@@ -1961,8 +1961,8 @@ West Boundary Court | start to end,West Boundary Court,start,end,14,14,1.0,0,0,2
 "West Broad, S | Broughton to President | State Ends","West Broad, S",Broughton,President,0,0,,2,0,0,block drawn from 1916 map,,32.080217,-81.097296,32.079439,-81.097593
 "West Broad, S | President to York","West Broad, S",President,York,4,0,0.0,2,0,0,block drawn from 1916 map,,32.079439,-81.097593,32.079065,-81.097735
 "West Broad, S | York to Oglethorpe","West Broad, S",York,Oglethorpe,13,0,0.0,7,0,3,block drawn from 1916 map,,32.079065,-81.097735,32.078398,-81.09799
-"West Broad, S | Oglethorpe to Hull","West Broad, S",Oglethorpe,Hull,11,1,0.091,4,2,3,one corner only,other cross street not found meeting it today,32.078456,-81.097982,,
-"West Broad, S | Hull to end","West Broad, S",Hull,end,0,0,,1,0,0,not placed,neither cross street found meeting it today,,,,
+"West Broad, S | Oglethorpe to Hull","West Broad, S",Oglethorpe,Hull,11,1,0.091,4,2,3,block drawn from 1916 map,,32.078398,-81.09799,32.077558,-81.09831
+"West Broad, S | Hull to end","West Broad, S",Hull,end,0,0,,1,0,0,one corner only,block runs to the start or end of the street (1916 map),32.077558,-81.09831,,
 "West Broad, S | Hull to Perry | McDonough Ends","West Broad, S",Hull,Perry,2,0,0.0,2,0,0,one corner only,other cross street not found meeting it today,32.076843,-81.09858,,
 "West Broad, S | Perry to end","West Broad, S",Perry,end,6,0,0.0,3,0,0,one corner only,block runs to the start or end of the street,32.076843,-81.09858,,
 "West Broad, S | Perry to end | Liberty Ends","West Broad, S",Perry,end,4,0,0.0,1,0,0,one corner only,block runs to the start or end of the street,32.076843,-81.09858,,
@@ -1977,7 +1977,7 @@ West Boundary Court | start to end,West Boundary Court,start,end,14,14,1.0,0,0,2
 "West Broad, S | Roberts to Wayne | Tavlor Ends","West Broad, S",Roberts,Wayne,7,2,0.286,3,0,1,one corner only,other cross street not found meeting it today,32.072678,-81.100193,,
 "West Broad, S | Wayne to end","West Broad, S",Wayne,end,13,9,0.692,5,2,2,one corner only,block runs to the start or end of the street,32.072678,-81.100193,,
 "West Broad, S | Wayne to Gaston | Alice Ends","West Broad, S",Wayne,Gaston,6,5,0.833,6,1,2,block drawn,,32.072678,-81.100193,32.071596,-81.100606
-"West Broad, S | Gaston to Minis","West Broad, S",Gaston,Minis,14,6,0.429,8,5,2,block drawn from 1916 map,,32.07161,-81.100524,32.071013,-81.100739
+"West Broad, S | Gaston to Minis","West Broad, S",Gaston,Minis,14,6,0.429,8,5,2,block drawn from 1916 map,,32.071624,-81.100524,32.071013,-81.100739
 "West Broad, S | Minis to Huntingdon","West Broad, S",Minis,Huntingdon,5,5,1.0,5,5,2,block drawn from 1916 map,,32.071013,-81.100739,32.070623,-81.100895
 "West Broad, S | Huntingdon to end","West Broad, S",Huntingdon,end,3,2,0.667,1,0,0,one corner only,block runs to the start or end of the street,32.070636,-81.100959,,
 "West Broad, S | Huntingdon to end | Charles Begins","West Broad, S",Huntingdon,end,9,9,1.0,4,3,0,one corner only,block runs to the start or end of the street,32.070636,-81.100959,,
@@ -1992,8 +1992,8 @@ West Boundary Court | start to end,West Boundary Court,start,end,14,14,1.0,0,0,2
 "West Broad, S | Henry to Anderson","West Broad, S",Henry,Anderson,27,22,0.815,2,1,3,block drawn,,32.06464,-81.103181,32.063872,-81.10349
 "West Broad, S | Anderson to Thirty-first","West Broad, S",Anderson,Thirty-first,3,1,0.333,2,0,0,block drawn,,32.063872,-81.10349,32.063114,-81.103752
 "West Broad, S | Thirty-first to Thirty-second","West Broad, S",Thirty-first,Thirty-second,3,0,0.0,0,0,0,block drawn,,32.063114,-81.103752,32.062479,-81.10398
-"West Broad, S | Thirty-second to Thirty-third and Thirty-fourth","West Broad, S",Thirty-second,Thirty-third and Thirty-fourth,11,3,0.273,0,0,4,one corner only,other cross street not found meeting it today,32.062479,-81.10398,,
-"West Broad, S | Thirty-third and Thirty-fourth to Kline","West Broad, S",Thirty-third and Thirty-fourth,Kline,7,6,0.857,1,1,1,one corner only,other cross street not found meeting it today,32.060713,-81.104603,,
+"West Broad, S | Thirty-second to Thirty-third and Thirty-fourth","West Broad, S",Thirty-second,Thirty-third and Thirty-fourth,11,3,0.273,0,0,4,block drawn,,32.062479,-81.10398,32.061522,-81.104309
+"West Broad, S | Thirty-third and Thirty-fourth to Kline","West Broad, S",Thirty-third and Thirty-fourth,Kline,7,6,0.857,1,1,1,block drawn,,32.061522,-81.104309,32.060713,-81.104603
 "West Broad, S | Kline to Thirty-fifth","West Broad, S",Kline,Thirty-fifth,11,1,0.091,0,0,0,block drawn,,32.060713,-81.104603,32.060168,-81.104812
 "West Broad, S | Thirty-fifth to Thirty-seventh","West Broad, S",Thirty-fifth,Thirty-seventh,7,0,0.0,1,0,0,block drawn,,32.060168,-81.104812,32.058536,-81.105395
 "West Broad, S | Thirty-seventh to Thirty-eighth","West Broad, S",Thirty-seventh,Thirty-eighth,1,0,0.0,0,0,0,block drawn,,32.058536,-81.105395,32.057643,-81.105726
@@ -2021,8 +2021,8 @@ Wheaton | Harmon to end | Fifth Begins,Wheaton,Harmon,end,10,9,0.9,0,0,0,one cor
 Wheaton | Harmon to end | Sixth Begins,Wheaton,Harmon,end,18,10,0.556,0,0,0,one corner only,block runs to the start or end of the street,32.067362,-81.080729,,
 Wheaton | Harmon to end | Seventh Begins,Wheaton,Harmon,end,5,3,0.6,0,0,1,one corner only,block runs to the start or end of the street,32.067362,-81.080729,,
 Wheaton | Harmon to end | Ott Begins,Wheaton,Harmon,end,8,2,0.25,3,0,3,one corner only,block runs to the start or end of the street,32.067362,-81.080729,,
-"Whitaker, S | start to Bryan and St Julian","Whitaker, S",start,Bryan and St Julian,4,0,0.0,1,0,1,not placed,neither cross street found meeting it today,,,,
-"Whitaker, S | Bryan and St Julian to Congress","Whitaker, S",Bryan and St Julian,Congress,0,0,,1,0,0,one corner only,other cross street not found meeting it today,32.079922,-81.092802,,
+"Whitaker, S | start to Bryan and St Julian","Whitaker, S",start,Bryan and St Julian,4,0,0.0,1,0,1,one corner only,block runs to the start or end of the street,32.080407,-81.09262,,
+"Whitaker, S | Bryan and St Julian to Congress","Whitaker, S",Bryan and St Julian,Congress,0,0,,1,0,0,block drawn,,32.080407,-81.09262,32.079922,-81.092802
 "Whitaker, S | Congress to Broughton","Whitaker, S",Congress,Broughton,7,0,0.0,3,0,1,block drawn,,32.079922,-81.092802,32.079242,-81.093058
 "Whitaker, S | Broughton to State","Whitaker, S",Broughton,State,6,0,0.0,5,1,1,block drawn,,32.079242,-81.093058,32.078581,-81.093306
 "Whitaker, S | State to President","Whitaker, S",State,President,2,0,0.0,1,0,0,block drawn,,32.078581,-81.093306,32.078241,-81.093433
@@ -2079,6 +2079,6 @@ Wolf | start to end,Wolf,start,end,0,0,,1,1,0,not placed,neither cross street fo
 "York, W | Jefferson to Montgomery","York, W",Jefferson,Montgomery,13,0,0.0,0,0,0,block drawn,,32.078556,-81.09584,32.07878,-81.0967
 "York, W | Montgomery to West Broad","York, W",Montgomery,West Broad,13,0,0.0,1,0,1,one corner only,other cross street not found meeting it today,32.07878,-81.0967,,
 "York, W | West Broad to end","York, W",West Broad,end,64,58,0.906,3,3,0,one corner only,block runs to the start or end of the street (1916 map),32.079074,-81.097816,,
-"York, W | West Broad to Farm | York Court Begins","York, W",West Broad,Farm,22,22,1.0,1,1,0,block drawn from 1916 map,,32.079074,-81.097816,32.079806,-81.100518
-"York, W | Farm to end","York, W",Farm,end,27,27,1.0,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.079806,-81.100518,,
+"York, W | West Broad to Farm | York Court Begins","York, W",West Broad,Farm,22,22,1.0,1,1,0,block drawn from 1916 map,,32.079074,-81.097816,32.079832,-81.100616
+"York, W | Farm to end","York, W",Farm,end,27,27,1.0,0,0,0,one corner only,block runs to the start or end of the street (1916 map),32.079832,-81.100616,,
 Zubly Court | start to end,Zubly Court,start,end,9,7,0.778,0,0,1,not placed,street name not found today,,,,
