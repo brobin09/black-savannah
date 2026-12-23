@@ -8,9 +8,9 @@ html,body{margin:0;height:100%;font:14px/1.4 Helvetica,Arial,sans-serif;color:#1
 body{display:flex;flex-direction:column}
 header{padding:8px 12px;border-bottom:1px solid #ccc}
 h1{font-size:18px;margin:0} header p{margin:2px 0}
-.gap{border-left:4px solid #8b1a1a;padding-left:8px}
-#years button{font:bold 14px Helvetica,Arial,sans-serif;padding:5px 12px;margin-right:6px;border:1px solid #7f1010;background:#fff;color:#7f1010;border-radius:4px;cursor:pointer}
-#years button[aria-pressed=true]{background:#7f1010;color:#fff} header details{margin:4px 0;max-width:90ch}
+.gap{border-left:4px solid #BD460C;padding-left:8px}
+#years button{font:bold 14px Helvetica,Arial,sans-serif;padding:5px 12px;margin-right:6px;border:1px solid #BD460C;background:#fff;color:#BD460C;border-radius:4px;cursor:pointer}
+#years button[aria-pressed=true]{background:#BD460C;color:#fff} header details{margin:4px 0;max-width:90ch}
 @media (max-width:760px){header{max-height:38%;overflow:auto}}
 .key{display:flex;flex-wrap:wrap;column-gap:12px} .key span{white-space:nowrap}
 .sw{display:inline-block;width:18px;height:5px;margin-right:4px;vertical-align:middle}
@@ -27,25 +27,36 @@ nav button[aria-pressed=true]{border-color:#171717;font-weight:bold}
 small,.mute{color:#555} .item{margin:0 0 8px} button.link{border:0;background:none;padding:0;font:inherit;color:#0645ad;text-decoration:underline;cursor:pointer;text-align:left}
 input[type=search]{width:100%;box-sizing:border-box;padding:6px;font:inherit;margin-bottom:8px}
 @media (max-width:760px){main{flex-direction:column}#map{min-height:55%}aside{width:auto;height:45%;border-left:0;border-top:1px solid #ccc}}
-</style><style>.sitebar{flex:none;background:#f6f1e7;border-bottom:1px solid #ddd3c0;font:14px/1.2 Helvetica,Arial,sans-serif;letter-spacing:.02em}.sitebar nav{display:flex;flex-wrap:wrap;gap:0 22px;max-width:1040px;margin:0 auto;padding:4px 20px;border:0}.sitebar a{color:#1c1a17;text-decoration:none;padding:10px 0 8px;border-bottom:2px solid transparent;white-space:nowrap}.sitebar a:hover{color:#7f1010}.sitebar a[aria-current]{color:#7f1010;border-bottom-color:#7f1010;font-weight:bold}.sitebar a.send{margin-left:auto;color:#625c52}@media(max-width:600px){.sitebar{font-size:13px}.sitebar nav{gap:0 16px;padding:2px 12px}.sitebar a{padding:8px 0 6px}.sitebar a.send{margin-left:0}}</style><style>
+</style><style>.sitebar{flex:none;background:#f6f1e7;border-bottom:1px solid #ddd3c0;font:14px/1.2 Helvetica,Arial,sans-serif;letter-spacing:.02em}.sitebar nav{display:flex;flex-wrap:wrap;gap:0 22px;max-width:1040px;margin:0 auto;padding:4px 20px;border:0}.sitebar a{color:#1c1a17;text-decoration:none;padding:10px 0 8px;border-bottom:2px solid transparent;white-space:nowrap}.sitebar a:hover{color:#BD460C}.sitebar a[aria-current]{color:#BD460C;border-bottom-color:#BD460C;font-weight:bold}.sitebar a.send{margin-left:auto;color:#625c52}@media(max-width:600px){.sitebar{font-size:13px}.sitebar nav{gap:0 16px;padding:2px 12px}.sitebar a{padding:8px 0 6px}.sitebar a.send{margin-left:0}}</style><style>
 .sitebar nav{max-width:none}
 body{background:#fffdf8;color:#1c1a17;-webkit-font-smoothing:antialiased}
 header{background:#fffdf8;border-bottom:1px solid #ddd3c0;padding:10px 20px 12px}
 h1{font:bold 22px/1.2 Georgia,'Times New Roman',serif;margin:0 0 6px}
-header p,header details{margin:5px 0}a{color:#7f1010}
+header p,header details{margin:5px 0}a{color:#BD460C}
 aside,nav{border-color:#ddd3c0}
-#nav button[aria-pressed=true]{border-color:#7f1010;color:#7f1010}
+#nav button[aria-pressed=true]{border-color:#BD460C;color:#BD460C}
 #panel h2,#panel h3{font-family:Georgia,'Times New Roman',serif}#panel td,#panel th{border-color:#e8e0d0}
-#panel button.link{color:#7f1010}
+#panel button.link{color:#BD460C}
 @media(max-width:760px){
 html,body{height:auto}header{max-height:none;overflow:visible;padding:10px 12px}
 h1{font-size:19px}#years b{display:none}#years button{padding:7px 10px;margin-right:4px}
 .gap,.key{font-size:13px}
 main{display:block}#map{height:72vh;min-height:0}aside{height:auto}#panel{overflow:visible}}
-</style></head><body><div class="sitebar"><nav aria-label="Site"><a href="index.html">Home</a><a href="map-1918.html" aria-current=page>Map</a><a href="west-broad-1910.html">West Broad 1910</a><a href="institutions.html">Institution files</a><a href="terrain.html">3D</a><a href="updates.html">Updates</a><a class="send" href="https://github.com/brobin09/black-savannah/issues/new">Send a correction</a></nav></div>
+</style><link rel="stylesheet" href="exhibition.css"></head><body class="atlas"><div class="mast"><nav aria-label="Exhibition"><a href="index.html">Black <i>Savannah</i></a><button id="menuToggle" aria-expanded="false" aria-controls="destinations">Menu</button><div class="navitems" id="destinations"><a href="map-1918.html" aria-current="page">Block map</a><a href="west-broad-1910.html">West Broad 1910</a><a href="institutions.html">Institutions</a><a href="neighborhoods.html">Neighborhoods</a><a href="threads.html">Stories</a><a href="notebook.html">Notebook</a><a href="terrain.html">3D terrain</a><a href="updates.html">Project history</a></div><a class="lookup-link" href="index.html#archive">Search</a></nav></div>
+<script>
+(()=>{
+ const btn=document.getElementById('menuToggle'), links=document.getElementById('destinations');
+ function toggle(open){links.classList.toggle('open',open);btn.setAttribute('aria-expanded',open)}
+ btn.onclick=()=>toggle(!links.classList.contains('open'));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){toggle(false);btn.focus()}});
+ document.addEventListener('click',e=>{if(!e.target.closest('.mast'))toggle(false)});
+})();
+</script>
+<div class="atlashead"><div class="kicker">Savannah Directories &nbsp; / &nbsp; 1918–1942</div><h1>Savannah by <i>block</i></h1><button id="toggleHdr" type="button" aria-expanded="true">Hide controls</button></div>
 <header>
 <h1>Savannah, 1918–1942: where the directories put homes, businesses and institutions</h1>
 <p id="years" role="group" aria-label="Directory year"><b>Year:</b> </p>
+<div id="nbbar" class="nbbar" role="group" aria-label="Jump to neighborhood"><span>Neighborhood:</span></div>
 <p><b>Drafted by Claude (AI), unchecked.</b> Part of a project covering 1910 to about 1950.</p>
 <details><summary><b>Why the map looks this way</b></summary>
 <p>Each directory’s Street Guide lists addresses street by street, between cross streets. So the map shows blocks, not buildings, and colors each block by the share of its homes the publisher marked colored.</p>
@@ -54,7 +65,7 @@ main{display:block}#map{height:72vh;min-height:0}aside{height:auto}#panel{overfl
 <p>Be careful comparing years: each directory covered and marked addresses in its own way, and the text was read by machine. A difference between years is a lead to check, not proof of change.</p></details>
 <p class="gap" id="gap"></p>
 <p class="key">
-<span><i class="sw" style="background:#7f1010"></i>75% or more of homes marked colored</span>
+<span><i class="sw" style="background:#BD460C"></i>75% or more of homes marked colored</span>
 <span><i class="sw" style="background:#e8782a"></i>26–74%</span>
 <span><i class="sw" style="background:#8a8f98"></i>25% or less</span>
 <span>Dashed: position from the 1916 map</span><span>Thin dotted: under 5 homes</span><span>Ring: only one corner found</span><span>● Black business or institution (tap)</span>
@@ -200,7 +211,7 @@ const base = usgs('USGSTopo').addTo(map);
 const homes = L.layerGroup().addTo(map), corners = L.layerGroup().addTo(map), dots = L.layerGroup().addTo(map);
 L.control.layers({'Streets': base, 'Aerial photo': usgs('USGSImageryTopo')},
   {'Homes by block': homes, 'Blocks with one corner only': corners, 'Businesses and institutions': dots}, {collapsed: true}).addTo(map);
-const colour = s => s.col / s.res >= .75 ? '#7f1010' : s.col / s.res > .25 ? '#e8782a' : '#8a8f98';
+const colour = s => s.col / s.res >= .75 ? '#BD460C' : s.col / s.res > .25 ? '#e8782a' : '#8a8f98';
 function drawYear() {
   homes.clearLayers(); corners.clearLayers(); dots.clearLayers();
 for (const s of Y.segments) {
@@ -226,9 +237,59 @@ for (const b of Y.bodies) {
 function setYear(y) {
   year = y; Y = D.years[y]; P = Y.placing;
   for (const b of document.querySelectorAll('#years button')) b.setAttribute('aria-pressed', b.textContent === y);
-  gapText(); drawYear(); show('Numbers');
+  gapText(); drawYear(); show('Numbers'); if (typeof syncMapUrl === 'function') syncMapUrl();
 }
 for (const y of Object.keys(D.years)) { const b = add(document.getElementById('years'), 'button', y); b.type = 'button'; b.onclick = () => setYear(y); }
 setYear('1918');
-setTimeout(() => map.invalidateSize(), 0);
+
+const NB_VIEWS = [
+  {id:'', label:'All Savannah', c:[32.0635,-81.0955], z:13},
+  {id:'west-broad', label:'West Broad & Yamacraw', c:[32.0715,-81.1008], z:15},
+  {id:'cuyler-brownsville', label:'Cuyler-Brownsville', c:[32.0615,-81.1050], z:15},
+  {id:'eastside-beach', label:'Eastside & Beach Inst.', c:[32.0705,-81.0890], z:15},
+  {id:'old-fort-east-broad', label:'Old Fort & East Broad', c:[32.0710,-81.0855], z:15},
+  {id:'franklin-square', label:'Franklin Square', c:[32.0802,-81.0955], z:16}
+];
+const nbBar = document.getElementById('nbbar');
+let activeFocus = '';
+function syncMapUrl() {
+  if (location.protocol === 'file:') return;
+  const u = new URL(location.href);
+  if (year) u.searchParams.set('year', year);
+  if (activeFocus) u.searchParams.set('focus', activeFocus); else u.searchParams.delete('focus');
+  history.replaceState(null, '', u);
+}
+function focusNeighborhood(id) {
+  activeFocus = id || '';
+  const nb = NB_VIEWS.find(n => n.id === id) || NB_VIEWS[0];
+  if (nbBar) {
+    for (const b of nbBar.querySelectorAll('button')) b.setAttribute('aria-pressed', b.dataset.id === nb.id);
+  }
+  map.setView(nb.c, nb.z);
+  syncMapUrl();
+}
+if (nbBar) {
+  for (const nb of NB_VIEWS) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.textContent = nb.label; b.dataset.id = nb.id;
+    b.setAttribute('aria-pressed', nb.id === '' ? 'true' : 'false');
+    b.onclick = () => focusNeighborhood(nb.id);
+    nbBar.appendChild(b);
+  }
+}
+const hdrEl = document.querySelector('header');
+const togBtn = document.getElementById('toggleHdr');
+if (togBtn && hdrEl) {
+  togBtn.onclick = () => {
+    const h = hdrEl.hidden = !hdrEl.hidden;
+    togBtn.setAttribute('aria-expanded', !h);
+    togBtn.textContent = h ? 'Show controls' : 'Hide controls';
+    setTimeout(() => map.invalidateSize(), 40);
+  };
+}
+const qp = new URLSearchParams(location.search);
+if (qp.get('year') && D.years[qp.get('year')]) setYear(qp.get('year'));
+if (qp.get('focus')) focusNeighborhood(qp.get('focus'));
+setTimeout(() => map.invalidateSize(), 60);
+
 </script></body></html>

@@ -104,8 +104,18 @@ body{-webkit-font-smoothing:antialiased}h1,h2{font-family:Georgia,'Times New Rom
 .band{padding-top:32px}input[type=search],select,.chip:not([aria-pressed=true]){background:#fffdf8}
 body.inside .lede{display:none}body.inside h1{font-size:15px;font-family:inherit;color:var(--mute);letter-spacing:0}
 @media(max-width:600px){.band{padding-top:20px}.lede{font-size:15px}.warn{font-size:13px}}
-</style></head>
-<body><div class="sitebar"><nav aria-label="Site"><a href="index.html">Home</a><a href="map-1918.html">Map</a><a href="west-broad-1910.html">West Broad 1910</a><a href="institutions.html" aria-current=page>Institution files</a><a href="terrain.html">3D</a><a href="updates.html">Updates</a><a class="send" href="https://github.com/brobin09/black-savannah/issues/new">Send a correction</a></nav></div>
+</style><link rel="stylesheet" href="exhibition.css"></head>
+<body class="register"><div class="mast"><nav aria-label="Exhibition"><a href="index.html">Black <i>Savannah</i></a><button id="menuToggle" aria-expanded="false" aria-controls="destinations">Menu</button><div class="navitems" id="destinations"><a href="map-1918.html">Block map</a><a href="west-broad-1910.html">West Broad 1910</a><a href="institutions.html" aria-current="page">Institutions</a><a href="neighborhoods.html">Neighborhoods</a><a href="threads.html">Stories</a><a href="notebook.html">Notebook</a><a href="terrain.html">3D terrain</a><a href="updates.html">Project history</a></div><a class="lookup-link" href="index.html#archive">Search</a></nav></div>
+<script>
+(()=>{
+ const btn=document.getElementById('menuToggle'), links=document.getElementById('destinations');
+ function toggle(open){links.classList.toggle('open',open);btn.setAttribute('aria-expanded',open)}
+ btn.onclick=()=>toggle(!links.classList.contains('open'));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){toggle(false);btn.focus()}});
+ document.addEventListener('click',e=>{if(!e.target.closest('.mast'))toggle(false)});
+})();
+</script>
+<div class="opening"><div class="open-inner"><div><div class="kicker">Savannah Archive &nbsp; / &nbsp; 1910–1954</div><h1>Institution <i>files</i></h1><p>Churches, schools, lodges, hospitals, clubs, and businesses traced across seven city directories, the <i>Savannah Tribune</i>, and four editions of the <i>Green Book</i>.</p></div><div class="folio"><strong>350</strong>Institution files</div></div></div>
 <div class="band"><div class="wrap">
   <h1>Black Savannah institution files</h1>
   <p class="lede">Churches, schools, lodges, homes, halls, clubs and businesses of Black Savannah, from the city directories of 1910, 1918, 1924, 1926, 1937, 1942 and 1954. Each file holds the directory listings, the Savannah Tribune stories that name the institution, and outside history from markers, books and websites. The files begin with what the 1910 directory marks colored and add the named bodies found in later directories; many single small shops are left out.</p>
@@ -299,5 +309,7 @@ window.addEventListener("hashchange",route);
 route();
 })();
 </script>
+
+<div class="endnav"><a href="index.html">← Exhibition home</a><a href="map-1918.html">Open block map ↗</a><a href="#">Back to top ↑</a></div>
 </body>
 </html>

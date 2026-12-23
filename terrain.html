@@ -169,8 +169,19 @@
     #loading.done { opacity: 0; pointer-events: none; }
   #file-link{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);z-index:16;display:none;background:rgba(244,242,237,.92);color:#7f1010;border:1px solid rgba(28,27,25,.2);border-radius:8px;padding:8px 14px;font:600 13px -apple-system,Helvetica,Arial,sans-serif;text-decoration:none;max-width:86vw;text-align:center}#file-link.on{display:block}
   #site-back{position:fixed;left:22px;top:62px;z-index:16;font:12px ui-monospace,Menlo,monospace}#site-back a{color:#1c1a17}</style>
-</head>
-<body>
+<link rel="stylesheet" href="exhibition.css"></head>
+<body class="sculpt">
+<div class="mast"><nav aria-label="Exhibition"><a href="index.html">Black <i>Savannah</i></a><button id="menuToggle" aria-expanded="false" aria-controls="destinations">Menu</button><div class="navitems" id="destinations"><a href="map-1918.html">Block map</a><a href="west-broad-1910.html">West Broad 1910</a><a href="institutions.html">Institutions</a><a href="neighborhoods.html">Neighborhoods</a><a href="threads.html">Stories</a><a href="notebook.html">Notebook</a><a href="terrain.html" aria-current="page">3D terrain</a><a href="updates.html">Project history</a></div><a class="lookup-link" href="index.html#archive">Search</a></nav></div>
+<script>
+(()=>{
+ const btn=document.getElementById('menuToggle'), links=document.getElementById('destinations');
+ function toggle(open){links.classList.toggle('open',open);btn.setAttribute('aria-expanded',open)}
+ btn.onclick=()=>toggle(!links.classList.contains('open'));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){toggle(false);btn.focus()}});
+ document.addEventListener('click',e=>{if(!e.target.closest('.mast'))toggle(false)});
+})();
+</script>
+
   <div id="loading">Sculpting Black Savannah…</div>
   <div id="canvas-wrap"></div>
   <div id="tilt-shift-overlay"></div>
@@ -896,6 +907,6 @@ window.__SAVANNAH_DATA = {
       console.error(err);
     });
   </script>
-<div id="site-back"><a href="index.html">← Black Savannah home</a> · <a href="institutions.html">Institution files</a> · <a href="map-1918.html">Map</a></div>
+
 </body>
 </html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Black Savannah — Historian Research Notebook</title>
+<link rel="stylesheet" href="exhibition.css">
+<style>
+body{margin:0;font:16px/1.55 Georgia,'Times New Roman',serif;-webkit-font-smoothing:antialiased}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+label{display:block}
+input,select,textarea{width:100%}
+textarea{resize:vertical}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+button{font:bold 13.5px Helvetica,Arial,sans-serif;cursor:pointer}
+button.del{background:none;border:1px solid #B7BFC9;color:#4F5661;padding:4px 10px;font-size:12px}
+button.del:hover{border-color:var(--orange);color:var(--orange)}
+.note-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.note-meta{font:12.5px Helvetica,Arial,sans-serif;color:var(--mute);margin-bottom:8px}
+</style>
+</head>
+<body class="reading">
+<div class="mast"><nav aria-label="Exhibition"><a href="index.html">Black <i>Savannah</i></a><button id="menuToggle" aria-expanded="false" aria-controls="destinations">Menu</button><div class="navitems" id="destinations"><a href="map-1918.html">Block map</a><a href="west-broad-1910.html">West Broad 1910</a><a href="institutions.html">Institutions</a><a href="neighborhoods.html">Neighborhoods</a><a href="threads.html">Stories</a><a href="notebook.html" aria-current="page">Notebook</a><a href="terrain.html">3D terrain</a><a href="updates.html">Project history</a></div><a class="lookup-link" href="index.html#archive">Search</a></nav></div>
+<script>
+(()=>{
+ const btn=document.getElementById('menuToggle'), links=document.getElementById('destinations');
+ function toggle(open){links.classList.toggle('open',open);btn.setAttribute('aria-expanded',open)}
+ btn.onclick=()=>toggle(!links.classList.contains('open'));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){toggle(false);btn.focus()}});
+ document.addEventListener('click',e=>{if(!e.target.closest('.mast'))toggle(false)});
+})();
+</script>
+
+<div class="opening"><div class="open-inner"><div><div class="kicker">Research room &nbsp; / &nbsp; Personal collection</div><h1>Research <i>notebook</i></h1><p>Keep a record of the addresses, directory lines, and questions you find across Black Savannah. Notes stay in this browser. Export Markdown or JSON before clearing your browsing data.</p></div><div class="folio"><strong id="total">–</strong>Saved notes</div></div></div>
+
+<main>
+<h2>New note</h2>
+<section class="composer">
+  <div class="grid">
+    <div><label for="ntitle">Title / Topic</label><input id="ntitle" placeholder="e.g. 458–469 West Broad block — Wage Earners &amp; Tribune"></div>
+    <div><label for="nstatus">Verification status</label>
+      <select id="nstatus">
+        <option value="Checked Finding">Checked Finding (scan verified)</option>
+        <option value="Provisional Pattern">Provisional Pattern</option>
+        <option value="Lead">Lead (needs scan check)</option>
+      </select>
+    </div>
+    <div><label for="nplace">Place / Street / Institution</label><input id="nplace" placeholder="e.g. 462 W. Broad St · Savannah Tribune"></div>
+    <div><label for="nsrc">Source and page or issue date</label><input id="nsrc" placeholder="e.g. 1910 Directory PDF p. 843; Tribune 1911-07-01 p. 4"></div>
+  </div>
+  <label for="nbody">Research notes</label>
+  <textarea id="nbody" placeholder="What did you find? What still needs checking on the original page?"></textarea>
+  <div class="actions">
+    <button type="button" id="btn-save">Save Note</button>
+    <button type="button" class="sec" id="btn-export-md">Export Markdown (.md)</button>
+    <button type="button" class="sec" id="btn-export-json">Backup JSON</button>
+  </div>
+</section>
+
+<h2>Saved notes</h2>
+<section id="notes-list"></section>
+</main>
+
+<script>
+const KEY = 'black_savannah_historian_notebook_v1';
+const SEED = [
+  {
+    id: 'seed-1',
+    date: '2026-12-08',
+    title: '1918 Directory Scan Missing Printed Pages 137–144',
+    status: 'Checked Finding',
+    place: '1918 Savannah City Directory Street Guide',
+    src: '1918 Savannah Directory scan audit (see Updates log)',
+    body: 'The surviving 1918 directory scan lacks printed pages 137 to 144. Do not treat missing streets in that alphabetical span as zero Black residents when comparing 1918 against 1924, 1926, 1937, and 1942.'
+  },
+  {
+    id: 'seed-2',
+    date: '2026-12-09',
+    title: '1916 Sanborn Key-Map Recovery & Unplaced Blocks',
+    status: 'Provisional Pattern',
+    place: 'Savannah mapped blocks (1918–1942)',
+    src: '1916 Sanborn key maps + directory street guides',
+    body: 'Reading historical streets from the 1916 Sanborn key maps and correcting OCR street-name misspellings raised marked-colored home placement from 20% to 46–52%. Still, 12–19% of marked-colored home listings remain unplaced, so blank map areas do not mean no Black residents.'
+  },
+  {
+    id: 'seed-3',
+    date: '2026-12-09',
+    title: '458–469 West Broad Block Cluster & Officer Ties',
+    status: 'Lead',
+    place: '458–469 West Broad St. (Wage Earners Bank, Savannah Tribune)',
+    src: '1910–1942 City Directories & Savannah Tribune catalogue',
+    body: 'Twenty-three institution files appear in the 458–469 West Broad block, and 29 officers connect two or more institutions across the city. Verify original directory scans and Tribune issues before drawing conclusions about institutional governance.'
+  }
+];
+
+function loadNotes() {
+  try { const raw = localStorage.getItem(KEY); return raw ? JSON.parse(raw) : SEED; }
+  catch { return SEED; }
+}
+function saveNotes(arr) { localStorage.setItem(KEY, JSON.stringify(arr)); }
+
+let notes = loadNotes();
+const list = document.getElementById('notes-list');
+
+function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+function render() {
+  document.getElementById('total').textContent = String(notes.length).padStart(2,'0');
+  list.innerHTML = '';
+  if (!notes.length) { list.innerHTML = '<p style="color:#4F5661">No notes yet.</p>'; return; }
+  for (const n of notes) {
+    const cls = n.status === 'Checked Finding' ? 'checked' : (n.status === 'Provisional Pattern' ? 'prov' : '');
+    const div = document.createElement('article');
+    div.className = 'note ' + cls;
+    div.innerHTML = `
+      <div class="note-head">
+        <strong>${esc(n.title)}</strong>
+        <div><span class="pill">${esc(n.status)}</span> <button class="del" data-id="${esc(n.id)}">Delete</button></div>
+      </div>
+      <div class="note-meta">${esc(n.date)} · ${esc(n.place)} · <i>${esc(n.src)}</i></div>
+      <div>${esc(n.body).replace(/\n/g,'<br>')}</div>
+    `;
+    div.querySelector('.del').onclick = () => {
+      notes = notes.filter(x => x.id !== n.id); saveNotes(notes); render();
+    };
+    list.appendChild(div);
+  }
+}
+
+document.getElementById('btn-save').onclick = () => {
+  const title = document.getElementById('ntitle').value.trim();
+  const body = document.getElementById('nbody').value.trim();
+  if (!title || !body) { alert('Please enter at least a title and research note.'); return; }
+  notes.unshift({
+    id: 'n-' + Date.now(),
+    date: new Date().toISOString().slice(0, 10),
+    title,
+    status: document.getElementById('nstatus').value,
+    place: document.getElementById('nplace').value.trim() || 'Savannah',
+    src: document.getElementById('nsrc').value.trim() || 'Unassigned source',
+    body
+  });
+  saveNotes(notes); render();
+  document.getElementById('ntitle').value = '';
+  document.getElementById('nplace').value = '';
+  document.getElementById('nsrc').value = '';
+  document.getElementById('nbody').value = '';
+};
+
+function download(filename, text, mime) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([text], {type: mime}));
+  a.download = filename; a.click();
+}
+
+document.getElementById('btn-export-md').onclick = () => {
+  const md = ['# Black Savannah — Historian Research Notebook\n']
+    .concat(notes.map(n => `## ${n.title} [${n.status}]\n- **Date:** ${n.date}\n- **Place/Institution:** ${n.place}\n- **Source:** ${n.src}\n\n${n.body}\n`))
+    .join('\n---\n\n');
+  download('black_savannah_research_notebook.md', md, 'text/markdown');
+};
+document.getElementById('btn-export-json').onclick = () => {
+  download('black_savannah_notebook.json', JSON.stringify(notes, null, 2), 'application/json');
+};
+render();
+</script>
+<div class="endnav"><a href="index.html">← Exhibition home</a><a href="https://github.com/brobin09/black-savannah/issues/new">Send a correction ↗</a><a href="#">Back to top ↑</a></div>
+</body></html>

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neighborhood histories · Black Savannah</title>
+<link rel="stylesheet" href="exhibition.css">
+<style>
+body{margin:0;font:18px/1.6 Georgia,serif}
+.profile{display:grid;grid-template-columns:1fr 1.6fr;gap:6%;padding:44px 0;border-bottom:1px solid var(--edge)}
+.profile p:first-child{margin-top:0}
+.profile details{border-block:1px solid var(--edge);margin:20px 0;padding:16px 0}
+.profile summary{cursor:pointer;color:var(--blue);font:bold 16px Arial,sans-serif}
+.visit{display:inline-block;background:var(--orange);color:#fff;padding:14px 18px;text-decoration:none;font:bold 14px Arial,sans-serif;margin-top:10px}
+.visit:hover{background:var(--blue);color:#fff;text-decoration:none}
+.profile:target .kicker{text-decoration:underline;text-underline-offset:5px}
+.jump a{white-space:normal}.jump{margin-bottom:18px}
+main .warn{margin-top:20px}
+@media(max-width:760px){.profile{display:block;padding:30px 0}.visit{margin-bottom:20px}.opening h1{font-size:clamp(34px,10vw,48px)}}
+</style>
+</head>
+<body class="reading">
+<div class="mast"><nav aria-label="Exhibition"><a href="index.html">Black <i>Savannah</i></a><button id="menuToggle" aria-expanded="false" aria-controls="destinations">Menu</button><div class="navitems" id="destinations"><a href="map-1918.html">Block map</a><a href="west-broad-1910.html">West Broad 1910</a><a href="institutions.html">Institutions</a><a href="neighborhoods.html" aria-current="page">Neighborhoods</a><a href="threads.html">Stories</a><a href="notebook.html">Notebook</a><a href="terrain.html">3D terrain</a><a href="updates.html">Project history</a></div><a class="lookup-link" href="index.html#archive">Search</a></nav></div>
+<script>
+(()=>{
+ const btn=document.getElementById('menuToggle'), links=document.getElementById('destinations');
+ function toggle(open){links.classList.toggle('open',open);btn.setAttribute('aria-expanded',open)}
+ btn.onclick=()=>toggle(!links.classList.contains('open'));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){toggle(false);btn.focus()}});
+ document.addEventListener('click',e=>{if(!e.target.closest('.mast'))toggle(false)});
+})();
+</script>
+
+<div class="opening"><div class="open-inner"><div><div class="kicker">Black Savannah &nbsp; / &nbsp; 1910–1954</div><h1>Neighborhood <i>histories</i></h1><p>A bank and a newspaper on one block of West Broad, a Freedmen’s Bureau school on Price Street, a college near Thunderbolt. Start with a neighborhood and follow its addresses across the directories.</p></div><div class="folio"><strong>06</strong>Neighborhoods</div></div></div>
+
+<main>
+  <div class="jump">
+    <span>Jump to</span>
+    <a href="#west-broad">West Broad &amp; Yamacraw</a>
+    <a href="#cuyler-brownsville">Cuyler-Brownsville</a>
+    <a href="#eastside-beach">Eastside &amp; Beach Institute</a>
+    <a href="#thunderbolt-ssu">Thunderbolt &amp; Savannah State</a>
+    <a href="#old-fort-east-broad">Old Fort &amp; East Broad</a>
+    <a href="#franklin-square">Franklin Square &amp; Montgomery</a>
+  </div>
+  <p class="warn"><b>Draft.</b> These AI-assisted profiles draw on Savannah city directories (1910–1954), the <i>Savannah Tribune</i> catalogue, and linked outside records. Map views are approximate and do not define formal neighborhood boundaries. Missing blocks reflect gaps in directory coverage or street matching.</p>
+
+  <article id="west-broad" class="profile">
+    <div>
+      <div class="kicker">West Broad &amp; Yamacraw</div>
+      <h2>The spine of Black commerce</h2>
+      <a class="visit" href="map-1918.html?focus=west-broad&amp;year=1918">Explore the 1918 map →</a>
+    </div>
+    <div>
+      <p>Running south from Bay Street to 36th Street, West Broad Street anchored Black business, journalism, worship, and entertainment in Savannah. In the 1910 directory alone, 355 of 362 listings along the corridor could be placed on today’s map, including all 47 marked colored.</p>
+      <p>The 458–469 West Broad block holds twenty-three separate institution files in this archive, from Wage Earners’ Savings Bank (460–468) and the <i>Savannah Tribune</i> (462 in 1910, later 1009 W. Broad) to Acme Bicycle Store (463). Farther south, St. Philip’s A.M.E. (613–617 W. Broad) and the Pekin Theatre (625 W. Broad, opened Thanksgiving 1909) anchored the 600 block.</p>
+      <details open><summary>Trace the directory entries</summary>
+        <p>1910 · <i>Savannah Tribune</i>, 462 W. Broad (S. C. Johnson, editor); Wage Earners’ Loan &amp; Investment Co., 468 W. Broad; St. Philip’s A.M.E. Church, 617 W. Broad; Pekin Theatre, 625 W. Broad.</p>
+        <p>1918 · Wage Earners’ Savings Bank, 460 W. Broad (L. E. Williams pres., S. C. Johnson v-pres.); <i>Savannah Tribune</i> listed at both 462 and 1009 W. Broad; First Bryan Baptist Church at 557–559 W. Bryan.</p>
+        <p>1942 · <i>Savannah Tribune</i> continues at 1009 West Broad with Sol C. Johnson as editor.</p>
+      </details>
+      <p><a href="west-broad-1910.html">Walk West Broad Street, 1910 →</a> &nbsp;·&nbsp; <a href="institutions.html#wage-earners-loan-investment-co">Wage Earners’ Bank →</a> &nbsp;·&nbsp; <a href="institutions.html#pekin-theatre">Pekin Theatre →</a></p>
+    </div>
+  </article>
+
+  <article id="cuyler-brownsville" class="profile">
+    <div>
+      <div class="kicker">Cuyler-Brownsville</div>
+      <h2>Schools, hospital, and homes</h2>
+      <a class="visit" href="map-1918.html?focus=cuyler-brownsville&amp;year=1942">Explore the 1942 map →</a>
+    </div>
+    <div>
+      <p>South and west of West Broad Street, the blocks along Cuyler, Burroughs, West Anderson, and West 36th Streets formed one of Savannah’s largest Black residential and institutional districts — growing steadily between the 1918 and 1942 directory editions.</p>
+      <p>Two landmark institutions anchored the neighborhood: Charity Hospital and Training School for Nurses at 644 West 36th Street, and Cuyler Street School along Burroughs and West Anderson, where the school board appointed John W. Hubert principal in 1914 and later moved upper grades from East Broad and West Broad schools.</p>
+      <details><summary>Trace the directory entries</summary>
+        <p>1910 · Charity Hospital and Training School for Nurses, 644 W. 36th St. (Mary W. Long, matron).</p>
+        <p>1918 · Charity Hospital, 644 W. 36th St. (P. A. Denegall, president; W. C. Blackman, supt.); Cuyler Street School at 1301–29 Burroughs and 602–28 W. Anderson (Jno. W. Hubert, prin.).</p>
+        <p>1924 · Cuyler Street School listed at 618 W. Anderson (J. W. Hubert, prin.).</p>
+      </details>
+      <p><a href="institutions.html#cuyler-street-school">Cuyler Street School →</a> &nbsp;·&nbsp; <a href="institutions.html#charity-hospital">Charity Hospital →</a></p>
+    </div>
+  </article>
+
+  <article id="eastside-beach" class="profile">
+    <div>
+      <div class="kicker">Eastside &amp; Beach Institute</div>
+      <h2>School, church, and library</h2>
+      <a class="visit" href="map-1918.html?focus=eastside-beach&amp;year=1918">Explore the 1918 map →</a>
+    </div>
+    <div>
+      <p>Along Price, Habersham, Harris, and East Henry Streets stood a dense cluster of Black educational, religious, and cultural institutions. The American Missionary Association founded Beach Institute at 320 Price Street in 1867 in a Freedmen’s Bureau building; two years later, First Congregational Church was organized at the school.</p>
+      <p>Nearby stood St. Stephen’s Episcopal Church (organized 1855; 315 E. Harris in 1910, 321–331 Habersham in 1918–1924) and the Colored Public Library / Carnegie Library — listed at 516 Price Street in 1910 before moving to 537 East Henry Street under librarian P. A. Denegall.</p>
+      <details><summary>Trace the directory entries</summary>
+        <p>1910 · Beach Institute, 320 Price; First Congregational Church, Taylor &amp; Habersham; Colored Public Library, 516 Price (C. A. McDowell, librarian); St. Stephen’s Episcopal, 315 E. Harris.</p>
+        <p>1918 · Beach Institute, 320 Price; First Congregational Church, 423 Habersham; Carnegie Library, 537 E. Henry (P. A. Denegall, librarian).</p>
+        <p>1924 · Beach Institute (320 Price), First Congregational (423 Habersham), and Carnegie Library (537 E. Henry) all remain marked colored.</p>
+      </details>
+      <p><a href="institutions.html#beach-institute">Beach Institute →</a> &nbsp;·&nbsp; <a href="institutions.html#first-congregational">First Congregational →</a> &nbsp;·&nbsp; <a href="institutions.html#colored-public-library">Carnegie Library →</a></p>
+    </div>
+  </article>
+
+  <article id="thunderbolt-ssu" class="profile">
+    <div>
+      <div class="kicker">Thunderbolt &amp; Savannah State</div>
+      <h2>A campus in the Tribune</h2>
+      <a class="visit" href="institutions.html#georgia-state-industrial-college">Open the college file →</a>
+    </div>
+    <div>
+      <p>East of the downtown grid near Thunderbolt, the Georgia General Assembly created Georgia State Industrial College for Colored Youth in November 1890, moving it to its coastal campus in 1891 under founding president Richard R. Wright. Today it is Savannah State University.</p>
+      <p>Although its campus sat outside the downtown block-map grid, the college is the single most-covered institution in the <i>Savannah Tribune</i> archive (404 catalogued stories). President Wright’s public ties connect the campus directly to First Bryan Baptist and First African Baptist downtown.</p>
+      <details><summary>Trace the directory entries</summary>
+        <p>1910 · Georgia Industrial College for Colored Youths — Near Thunderbolt. R. R. Wright, c, president (Industrial Schools list, PDF p. 15).</p>
+        <p>1918 · Georgia State Industrial College, R. R. Wright, c, prin., Industrial College, Ga., tel. 5770.</p>
+        <p>1924–1926 · Georgia State Industrial College, C. G. Wiley pres., Thunderbolt, tel. 577r.</p>
+      </details>
+      <p><a href="institutions.html#georgia-state-industrial-college">Georgia State Industrial College →</a> &nbsp;·&nbsp; <a href="institutions.html#connections">Officer network (R. R. Wright) →</a></p>
+    </div>
+  </article>
+
+  <article id="old-fort-east-broad" class="profile">
+    <div>
+      <div class="kicker">Old Fort &amp; East Broad</div>
+      <h2>Eastern blocks and schools</h2>
+      <a class="visit" href="map-1918.html?focus=old-fort-east-broad&amp;year=1924">Explore the 1924 map →</a>
+    </div>
+    <div>
+      <p>Along East Broad Street and the eastern edge of downtown, directories show dense clusters of Black households alongside major schools and churches. In 1888 a newspaper report counted over 600 Black pupils turned away while Savannah awaited a new East Broad Street School.</p>
+      <p>Principal R. W. Gadsden led East Broad Street School at East Broad and Gaston (509 E. Broad) across decades of directory listings, while St. Benedict’s and nearby blocks linked eastern Savannah residents to downtown institutions including Georgia Infirmary (1909–1910 Lincoln / Abercorn).</p>
+      <details><summary>Trace the directory entries</summary>
+        <p>1910 · East Broad Street School — East Broad, corner Gaston St. (R. W. Gadsden, principal).</p>
+        <p>1924–1937 · East Broad Street School, 509 E. Broad (R. W. Gadsden, prin.); St. Benedict’s appears across 17 directory entries.</p>
+      </details>
+      <p><a href="institutions.html#east-broad-st-school">East Broad St. School →</a> &nbsp;·&nbsp; <a href="institutions.html#st-benedict-s">St. Benedict’s →</a> &nbsp;·&nbsp; <a href="institutions.html#georgia-infirmary">Georgia Infirmary →</a></p>
+    </div>
+  </article>
+
+  <article id="franklin-square" class="profile">
+    <div>
+      <div class="kicker">Franklin Square &amp; Montgomery</div>
+      <h2>Oldest congregations &amp; first public school</h2>
+      <a class="visit" href="map-1918.html?focus=franklin-square&amp;year=1918">Explore the 1918 map →</a>
+    </div>
+    <div>
+      <p>At the northern end of West Broad near Franklin Square and Montgomery Street stand two of the oldest institutions in Black Savannah. First African Baptist Church (19–23 Montgomery on Franklin Square, brick sanctuary completed 1859) traces its origins to George Leile’s 1773 congregation; First Bryan Baptist on West Bryan traces its history to Andrew Bryan in 1788.</p>
+      <p>Just nearby, the Board of Education opened West Broad Street School in 1878 inside the historic Scarbrough mansion (14–41 West Broad) as Savannah’s first public school for Black students, succeeding Beach Institute.</p>
+      <details><summary>Trace the directory entries</summary>
+        <p>1910 · First African Church, 19–23 Montgomery (plus branches at 817 W. Broad, 1200 E. Waldburg, and 311 E. 41st); West Broad Street School, 14 W. Broad (J. H. C. Butler, principal).</p>
+        <p>1924–1926 · West Broad Street School at West Broad and Congress / 41 West Broad (Ira S. Bryant, principal).</p>
+      </details>
+      <p><a href="institutions.html#first-african-baptist">First African Baptist →</a> &nbsp;·&nbsp; <a href="institutions.html#first-bryan-baptist">First Bryan Baptist →</a> &nbsp;·&nbsp; <a href="institutions.html#west-broad-st-school">West Broad St. School →</a></p>
+    </div>
+  </article>
+</main>
+
+<div class="endnav"><a href="index.html">← Exhibition home</a><a href="map-1918.html">Open block map ↗</a><a href="#">Back to top ↑</a></div>
+</body></html>
