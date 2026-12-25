@@ -268,6 +268,8 @@ function setYear(y) {
   show('Numbers'); if (typeof syncMapUrl === 'function') syncMapUrl();
 }
 for (const y of Object.keys(D.years)) { const b = add(document.getElementById('years'), 'button', y); b.type = 'button'; b.onclick = () => setYear(y); }
+// read the link before the first draw rewrites the address
+const qp = new URLSearchParams(location.search);
 setYear('1918');
 
 const NB_VIEWS = [
@@ -279,7 +281,7 @@ const NB_VIEWS = [
   {id:'franklin-square', label:'Franklin Square', c:[32.0802,-81.0955], z:16}
 ];
 const nbBar = document.getElementById('nbbar');
-let activeFocus = '';
+var activeFocus = '';  // var: the first setYear() runs before this line
 function syncMapUrl() {
   if (location.protocol === 'file:') return;
   const u = new URL(location.href);
@@ -315,7 +317,6 @@ if (togBtn && hdrEl) {
     setTimeout(() => map.invalidateSize(), 40);
   };
 }
-const qp = new URLSearchParams(location.search);
 if (qp.get('year') && D.years[qp.get('year')]) setYear(qp.get('year'));
 if (qp.get('focus')) focusNeighborhood(qp.get('focus'));
 setTimeout(() => map.invalidateSize(), 60);
